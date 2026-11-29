@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T23:17:58.281244+00:00",
+ "generated_at": "2026-11-29T03:48:14.105649+00:00",
  "sections": [
   {
    "id": "almanac",
@@ -10,12 +10,12 @@
    "more": 0,
    "items": [
     {
-     "title": "Slight Chance Rain Showers",
-     "phrase": "A one-in-three chance of rain between 6pm and 9pm.",
+     "title": "Cloudy",
+     "phrase": "Cloudy all day.",
      "detail": "It reaches 52\u00b0 today and falls to 36\u00b0 overnight. The sun is up from 7:04 until 4:22.",
      "url": "https://forecast.weather.gov/MapClick.php?lat=43.08&lon=-73.78",
      "source": "Saratoga Springs",
-     "temp": 42,
+     "temp": 41,
      "high": 52,
      "low": 36,
      "sunrise": "7:04",
@@ -64,15 +64,31 @@
    "more": 0,
    "items": [
     {
-     "title": "Macy\u2019s Thanksgiving Day Parade Hits 100 (Give or Take a Couple of Days)",
-     "url": "https://www.nytimes.com/2026/11/28/nyregion/macys-thanksgiving-day-parade-100-nyc.html",
-     "source": "New York Times",
-     "summary": "Severe weather bumped the parade from its usual schedule, but Saturday\u2019s procession went smoothly.",
-     "published": "2026-11-28T20:30:01+00:00",
-     "image": "https://static01.nyt.com/images/2026/11/28/28met-parade-visual-28641-cover/28met-parade-visual-28641-cover-mediumSquareAt3X.jpg",
+     "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+     "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
+     "published": "2026-11-28T23:14:55+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e29/live/615389e0-ea3f-11f1-9fc4-ef897a334b75.jpg",
      "kind": "article",
-     "id": "ba339fac6c87a14a",
-     "first_seen": "2026-11-28T23:17:58.281244+00:00",
+     "id": "7186a651a4665bbe",
+     "first_seen": "2026-11-29T03:48:14.105649+00:00",
+     "is_new": true,
+     "corroboration": 1,
+     "also_in": [],
+     "boosted": true,
+     "score": 4
+    },
+    {
+     "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
+     "url": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "summary": "Francesca Albanese, an outspoken critic of Israel's conduct in Gaza, was set to receive an honorary university doctorate, but was stopped at the airport.",
+     "published": "2026-11-28T20:57:51+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79ab/live/08daa260-eb3b-11f1-b514-bbaea63b50f5.png",
+     "kind": "article",
+     "id": "e773527599462934",
+     "first_seen": "2026-11-29T03:48:14.105649+00:00",
      "is_new": true,
      "corroboration": 1,
      "also_in": [],
@@ -122,39 +138,39 @@
    "more": 0,
    "items": [
     {
-     "title": "FARTing Packets Over the Mountains with LinHT SDR",
-     "url": "https://hackaday.com/2026/11/28/farting-packets-over-the-mountains-with-linht-sdr/",
+     "title": "Exploring the Nuts and Bolts of Pinball Machines",
+     "url": "https://hackaday.com/2026/11/28/exploring-the-nuts-and-bolts-of-pinball-machines/",
      "source": "Hackaday",
-     "summary": "Sometimes, you just have to play Quake over a handheld Linux software-defined radio \u2014 the LinHT, in the case of [Vlastimil Slint\u00e1k]. That SDR isn\u2019t set up for WiFi, so \u2026read more",
-     "published": "2026-11-28T21:00:51+00:00",
-     "image": "https://hackaday.com/wp-content/uploads/2026/11/fart-mokra-yagi-1536x864-1.jpg",
+     "summary": "If you predate the video game craze, you might remember annoying your parents by spending money on pinball machines. These days, you can play on a computer if you like. \u2026read more",
+     "published": "2026-11-29T00:00:06+00:00",
+     "image": "https://hackaday.com/wp-content/uploads/2026/11/pinball.png",
      "kind": "article",
-     "id": "90b275c03aef04fa",
-     "first_seen": "2026-11-28T23:17:58.281244+00:00",
+     "id": "8c68c61a9aee32bc",
+     "first_seen": "2026-11-29T03:48:14.105649+00:00",
      "is_new": true
     },
     {
-     "title": "Cellular Automata on WS2812 LED Matrix, Built in FPGA Logic",
-     "url": "https://www.hackster.io/yashsharda2006/cellular-automata-on-ws2812-led-matrix-built-in-fpga-logic-0d79dc",
+     "title": "iCE40 + ESP32-S3 Dev Board with Direct-Drive HDMI",
+     "url": "https://www.hackster.io/yashsharda2006/ice40-esp32-s3-dev-board-with-direct-drive-hdmi-67e8ed",
      "source": "Hackster",
-     "summary": "Four switches pick the rule: Rule 30, 90, 110 or 45. The FPGA computes each generation and drives a 4x4 RGB matrix live.",
-     "published": "2026-11-28T14:07:10+00:00",
-     "image": "https://hackster.imgix.net/uploads/attachments/2031364/_mZH3bKzXV5.blob",
+     "summary": "Custom board pairing an iCE40UP5K FPGA with an ESP32-S3, 16 MB PSRAM and HDMI driven straight from the FPGA pins.",
+     "published": "2026-11-28T16:26:07+00:00",
+     "image": "https://hackster.imgix.net/uploads/attachments/2031391/_0a9zLAcpfO.blob",
      "kind": "article",
-     "id": "3afe8f95fa54b18c",
-     "first_seen": "2026-11-28T23:17:58.281244+00:00",
+     "id": "5f8c3dee52f326b3",
+     "first_seen": "2026-11-29T03:48:14.105649+00:00",
      "is_new": true
     },
     {
-     "title": "RP2350B Based AI Env Kit",
-     "url": "https://www.hackster.io/abinantony/rp2350b-based-ai-env-kit-528835",
+     "title": "Moxi: The Companion Robot That Feels and Moves",
+     "url": "https://www.hackster.io/saka-adetayo-muhammed/moxi-the-companion-robot-that-feels-and-moves-e976cc",
      "source": "Hackster",
-     "summary": "An Edge AI environmental monitoring platform powered by Raspberry Pi RP2350B, integrating multiple environmental sensors, on-device TinyML,",
-     "published": "2026-11-27T12:11:28+00:00",
-     "image": "https://hackster.imgix.net/uploads/attachments/2031083/_CZP7D9kdZ4.blob",
+     "summary": "A mobile companion robot that reads your face, cheers you up, reminds you to take medicine and brings things to you.",
+     "published": "2026-11-28T15:27:27+00:00",
+     "image": "https://hackster.imgix.net/uploads/attachments/2031378/_k3CDXRwl7y.blob",
      "kind": "article",
-     "id": "88df433d97b45d18",
-     "first_seen": "2026-11-28T17:55:18.880563+00:00",
+     "id": "74d28d40000f0ab6",
+     "first_seen": "2026-11-29T03:48:14.105649+00:00",
      "is_new": true
     },
     {
@@ -254,16 +270,16 @@
      "score": 1
     },
     {
-     "title": "Louis Lampertsd\u00f6rfer of Mogada bespoke and MTM shoes, Germany",
-     "url": "https://www.permanentstyle.com/2026/11/louis-lampertsdorfer-of-mogada-bespoke-and-mtm-shoes-germany.html",
-     "source": "Permanent Style",
-     "summary": "By Bernard Roetzel. In 2025 I got in contact with German bespoke shoemaker Louis Lampertsd\u00f6rfer, whose company is called Mogada. He had just won the World Championship of Bespoke \u2026",
-     "published": "2026-11-27T09:00:18+00:00",
-     "image": "https://www.permanentstyle.com/wp-content/uploads/2026/10/L1590600.jpg",
+     "title": "Inside Track: November 15th \u2013 November 22nd Edition",
+     "url": "https://www.putthison.com/inside-track-november-15th-november-22nd-edition/",
+     "source": "Put This On",
+     "summary": "Here are our hand-selected favorites from eBay for this week, plus a heads-up on recommended sales. If you\u2019re a member... The post Inside Track: November 15th \u2013 November 22nd Edit\u2026",
+     "published": "2026-11-25T01:18:15+00:00",
+     "image": null,
      "kind": "article",
-     "id": "1da4951950fdb134",
-     "first_seen": "2026-11-27T19:19:14.557687+00:00",
-     "is_new": true,
+     "id": "4014fabc2bc24dd6",
+     "first_seen": "2026-11-25T03:43:14.736672+00:00",
+     "is_new": false,
      "corroboration": 1,
      "also_in": [],
      "boosted": false,
@@ -273,6 +289,7 @@
   }
  ],
  "errors": [
-  "Guardian: RuntimeError \u2014 https://www.theguardian.com/world/rss \u2192 HTTP 403"
+  "Guardian: RuntimeError \u2014 https://www.theguardian.com/world/rss \u2192 HTTP 403",
+  "Permanent Style: RuntimeError \u2014 https://www.permanentstyle.com/feed \u2192 HTTP 415"
  ]
 }
