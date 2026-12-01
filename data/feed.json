@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T23:05:16.420783+00:00",
+ "generated_at": "2026-12-01T11:54:07.592802+00:00",
  "sections": [
   {
    "id": "almanac",
@@ -10,16 +10,16 @@
    "more": 0,
    "items": [
     {
-     "title": "Mostly Cloudy",
-     "phrase": "Mostly Cloudy all day.",
-     "detail": "It reaches 42\u00b0 today and falls to 28\u00b0 overnight. The sun is up from 7:06 until 4:22.",
+     "title": "Sunny",
+     "phrase": "Sunny all day.",
+     "detail": "It reaches 43\u00b0 today and falls to 25\u00b0 overnight. The sun is up from 7:07 until 4:21.",
      "url": "https://forecast.weather.gov/MapClick.php?lat=43.08&lon=-73.78",
      "source": "Saratoga Springs",
-     "temp": 43,
-     "high": 42,
-     "low": 28,
-     "sunrise": "7:06",
-     "sunset": "4:22",
+     "temp": 30,
+     "high": 43,
+     "low": 25,
+     "sunrise": "7:07",
+     "sunset": "4:21",
      "id": "bb806d72c86dcec1",
      "first_seen": "2026-08-19T17:11:19.569450+00:00",
      "is_new": false
@@ -35,23 +35,23 @@
    "more": 0,
    "items": [
     {
-     "title": "Cut the asparagus down, turn the compost.",
-     "summary": "Cut the ferns once they've yellowed and not before \u2014 they're feeding the crowns until then. Brussels are sweeter now; frost does that.",
-     "kicker": "Zone 5b \u00b7 16\u201330 November",
+     "title": "Check what's stored.",
+     "summary": "Squash, onions, potatoes and sweet potato. Pull anything soft before it takes the crate with it.",
+     "kicker": "Zone 5b \u00b7 1\u201315 December",
      "plantings": [],
      "reading": [
       {
        "source": "Margaret Roach",
-       "title": "Growing, cooking and stashing asparagus: 12 don'ts",
-       "url": "https://awaytogarden.com/growing-cooking-stashing-asparagus-12-donts/"
+       "title": "How to store garden vegetables for winter",
+       "url": "https://awaytogarden.com/how-to-store-garden-vegetables-for-winter/"
       }
      ],
-     "url": "https://awaytogarden.com/growing-cooking-stashing-asparagus-12-donts/",
+     "url": "https://awaytogarden.com/how-to-store-garden-vegetables-for-winter/",
      "source": "Zone 5b",
      "kind": "garden",
-     "id": "79b0583a62723ef6",
-     "first_seen": "2026-11-16T01:21:24.611782+00:00",
-     "is_new": false
+     "id": "7cde4ee6e1973084",
+     "first_seen": "2026-12-01T11:54:07.592802+00:00",
+     "is_new": true
     }
    ]
   },
@@ -64,15 +64,15 @@
    "more": 0,
    "items": [
     {
-     "title": "Southern California Storm Threatens Flooding, Prompting L.A. Evacuation Warnings",
-     "url": "https://www.nytimes.com/2026/11/30/weather/la-rain-storm-forecast.html",
+     "title": "Anxious Israelis Watch for Which Comes First: New Government or Renewed War",
+     "url": "https://www.nytimes.com/2026/12/01/world/middleeast/israel-government-netanyahu-eisenkot.html",
      "source": "New York Times",
-     "summary": "Weather forecasters have issued one of their most intense rain warnings for Tuesday.",
-     "published": "2026-11-30T22:17:51+00:00",
-     "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30wea-castorms-wcbt/30wea-castorms-wcbt-mediumSquareAt3X.jpg",
+     "summary": "Prime Minister Benjamin Netanyahu is trying to push for a new attack on Iran. Gadi Eisenkot is trying to oust Mr. Netanyahu before he can.",
+     "published": "2026-12-01T11:20:20+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-israel-race-01-pgmb/01int-israel-race-01-pgmb-mediumSquareAt3X.jpg",
      "kind": "article",
-     "id": "2312ef6cbff14e3c",
-     "first_seen": "2026-11-30T23:05:16.420783+00:00",
+     "id": "fe92775aa442c8f0",
+     "first_seen": "2026-12-01T11:54:07.592802+00:00",
      "is_new": true,
      "corroboration": 1,
      "also_in": [],
@@ -80,15 +80,15 @@
      "score": 4
     },
     {
-     "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
-     "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "summary": "Alberto N\u00fa\u00f1ez Feij\u00f3o's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
-     "published": "2026-11-30T15:46:43+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba17/live/1999d790-ecbe-11f1-99a1-253766e7ad8b.jpg",
+     "title": "The Bond Market Is Flashing a New Warning on AI",
+     "url": "https://www.wsj.com/finance/investing/the-bond-market-is-flashing-a-new-warning-on-ai-dc4572d0?mod=rss_markets_main",
+     "source": "WSJ",
+     "summary": "Seemingly calm credit markets are concealing underlying troubles.",
+     "published": "2026-12-01T10:30:00+00:00",
+     "image": "https://images.wsj.net/im-20378411",
      "kind": "article",
-     "id": "b476f8de440dded1",
-     "first_seen": "2026-11-30T23:05:16.420783+00:00",
+     "id": "97eb50be6c45d008",
+     "first_seen": "2026-12-01T11:54:07.592802+00:00",
      "is_new": true,
      "corroboration": 1,
      "also_in": [],
@@ -96,15 +96,31 @@
      "score": 4
     },
     {
-     "title": "Dems' coming border war",
-     "url": "https://www.axios.com/2026/11/30/democrats-border-immigration-asylum",
-     "source": "Axios",
-     "summary": "Democrats are desperate to keep the party's 2028 presidential hopefuls from blowing it on the border as badly as their last two presidential nominees.Why it matters: Immigration e\u2026",
-     "published": "2026-11-30T10:20:05+00:00",
-     "image": "https://images.axios.com/WBeQIhd4lM2VuajWFGbfb49EOa0=/0x0:1920x1080/1366x768/2026/11/20/1795184589763.jpeg",
+     "title": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose",
+     "url": "https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html",
+     "source": "New York Times",
+     "summary": "The Silicon Valley A.I. chip maker favored business as usual over U.S. policies designed to limit China, according to an examination by The New York Times.",
+     "published": "2026-12-01T10:04:04+00:00",
+     "image": "https://static01.nyt.com/images/2026/11/28/multimedia/BIZ-NVIDIA-COMPLIANCE-1-01-ghzp/BIZ-NVIDIA-COMPLIANCE-1-01-ghzp-mediumSquareAt3X.jpg",
      "kind": "article",
-     "id": "aa07535bc47910d0",
-     "first_seen": "2026-11-30T23:05:16.420783+00:00",
+     "id": "b4253bec739ebb3e",
+     "first_seen": "2026-12-01T11:54:07.592802+00:00",
+     "is_new": true,
+     "corroboration": 1,
+     "also_in": [],
+     "boosted": true,
+     "score": 4
+    },
+    {
+     "title": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
+     "url": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
+     "source": "New York Times",
+     "summary": "Hackers apparently using \u201cA.I.-enabled tools\u201d have been compromising online government services and sites for several weeks, the government said.",
+     "published": "2026-12-01T06:07:08+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-canada-hacked-qclh/01int-canada-hacked-qclh-mediumSquareAt3X-v2.jpg",
+     "kind": "article",
+     "id": "bf9e968866a48de7",
+     "first_seen": "2026-12-01T11:54:07.592802+00:00",
      "is_new": true,
      "corroboration": 1,
      "also_in": [],
@@ -122,15 +138,15 @@
    "more": 0,
    "items": [
     {
-     "title": "Prius Air Conditioner Compressor Drives Cable Winch",
-     "url": "https://hackaday.com/2026/11/30/prius-air-conditioner-compressor-drives-cable-winch/",
+     "title": "Repairing a Much-Abused Sony Zoom Lens",
+     "url": "https://hackaday.com/2026/12/01/repairing-a-much-abused-sony-zoom-lens/",
      "source": "Hackaday",
-     "summary": "In addition to its fuel efficiency and legendary reliability, the Toyota Prius has a number of things going for it that make it an extremely useful car to own. It \u2026read more",
-     "published": "2026-11-30T21:00:09+00:00",
-     "image": "https://hackaday.com/wp-content/uploads/2026/11/jeep-winch-main.png",
+     "summary": "Although lenses for DSLRs and similar cameras are pretty hefty and solid, they\u2019re also amazingly fragile if you happen to drop one on a hard surface. Case in point the \u2026read more",
+     "published": "2026-12-01T09:00:06+00:00",
+     "image": "https://hackaday.com/wp-content/uploads/2026/11/camera_repair_evan_monsma_youtube.jpg",
      "kind": "article",
-     "id": "7d480e746aa08f80",
-     "first_seen": "2026-11-30T23:05:16.420783+00:00",
+     "id": "06bebfc7146ab840",
+     "first_seen": "2026-12-01T11:54:07.592802+00:00",
      "is_new": true
     },
     {
@@ -190,34 +206,7 @@
    "lead_image": false,
    "row_detail": false,
    "more": 0,
-   "items": [
-    {
-     "title": "Silk Bow Tie in Malcom Woven Tartan",
-     "url": "https://shopmashburn.com/products/sid-mashburn-silk-bow-tie-malcom-woven-tartan-s82101",
-     "source": "Sid Mashburn",
-     "summary": "Sid Bow Ties",
-     "published": "2026-11-30T11:54:32-05:00",
-     "image": "https://cdn.shopify.com/s/files/1/0414/4532/6999/files/S82101_0056.jpg?v=1795814267",
-     "price": "$90",
-     "kind": "product",
-     "id": "fa21f95409fff686",
-     "first_seen": "2026-11-30T23:05:16.420783+00:00",
-     "is_new": true
-    },
-    {
-     "title": "Chamula Red Navajo Diamond Shawl Collar Cardigan",
-     "url": "https://us.drakes.com/products/chamula-red-navajo-diamond-shawl-collar-cardigan",
-     "source": "Drake's",
-     "summary": "Knitwear",
-     "published": "2026-11-30T10:17:55-05:00",
-     "image": "https://cdn.shopify.com/s/files/1/0649/6603/3653/files/DR2A3D26953-01701-1.jpg?v=1796051611",
-     "price": "$925",
-     "kind": "product",
-     "id": "f47addfe6bf41480",
-     "first_seen": "2026-11-30T23:05:16.420783+00:00",
-     "is_new": true
-    }
-   ]
+   "items": []
   },
   {
    "id": "dispatches",
@@ -265,15 +254,15 @@
      "score": 2
     },
     {
-     "title": "A weekend outfit: Chinos and chore",
-     "url": "https://www.permanentstyle.com/2026/11/a-weekend-outfit-chinos-and-chore.html",
-     "source": "Permanent Style",
-     "summary": "It's a while since we've done a detailed post about a single outfit \u2013 why I like it, what the pieces are, what suggestions it holds for dressing and buying Before we start, I shou\u2026",
-     "published": "2026-11-30T09:00:08+00:00",
-     "image": "https://www.permanentstyle.com/wp-content/uploads/2026/11/GREY-VEST-LOOKS-10-copy.jpg",
+     "title": "Inside Track: November 22nd \u2013 November 28th Edition",
+     "url": "https://www.putthison.com/inside-track-november-22nd-november-28th-edition-2/",
+     "source": "Put This On",
+     "summary": "Here are our hand-selected favorites from eBay for this week, plus a heads-up on recommended sales. If you\u2019re a member... The post Inside Track: November 22nd \u2013 November 28th Edit\u2026",
+     "published": "2026-12-01T05:30:58+00:00",
+     "image": null,
      "kind": "article",
-     "id": "ec39581a1666ff53",
-     "first_seen": "2026-11-30T23:05:16.420783+00:00",
+     "id": "43a96711c02cf3da",
+     "first_seen": "2026-12-01T11:54:07.592802+00:00",
      "is_new": true,
      "corroboration": 1,
      "also_in": [],
@@ -281,15 +270,15 @@
      "score": 1
     },
     {
-     "title": "The Print Edition World Tour",
-     "url": "https://www.acl.news/p/the-print-edition-world-tour",
-     "source": "A Continuous Lean",
-     "summary": "Previewing Holiday and Upcoming Events",
-     "published": "2026-11-29T13:03:52+00:00",
-     "image": "https://substackcdn.com/image/fetch/$s_!uyON!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcc4e7f0a-e138-42e8-bd21-4a8d8728b9d0_1092x1632.jpeg",
+     "title": "Pocket These For The Holidays!",
+     "url": "https://www.putthison.com/pocket-these-for-the-holidays/",
+     "source": "Put This On",
+     "summary": "Hi everyone, it\u2019s your Shopkeeping Sprite Brynna with a feature on some of our favorite things for the holiday season.... The post Pocket These For The Holidays! appeared first on\u2026",
+     "published": "2026-12-01T01:00:05+00:00",
+     "image": null,
      "kind": "article",
-     "id": "7eaf71fa982e4837",
-     "first_seen": "2026-11-29T18:28:21.578218+00:00",
+     "id": "36d43806bc6ea09b",
+     "first_seen": "2026-12-01T11:54:07.592802+00:00",
      "is_new": true,
      "corroboration": 1,
      "also_in": [],
