@@ -8710,5 +8710,32 @@
   "price": "$925",
   "published": "2026-11-30T10:17:55-05:00",
   "first_seen": "2026-11-30T23:05:16.420783+00:00"
+ },
+ "ac7cbd85f1039831": {
+  "title": "Franklin Full Zip Fleece",
+  "url": "https://www.tracksmith.com/products/m-franklin-fleece?sku=MO407401N",
+  "source": "Tracksmith",
+  "image": "https://cdn-image.tracksmith.com/1795570709-tracksmith_em_nov1426_vt_00124.jpg?auto=format,compress&crop=faces&dpr=2&fit=crop&h=560&w=420",
+  "price": "$200",
+  "published": null,
+  "first_seen": "2026-12-02T10:01:41.922879+00:00"
+ },
+ "654571794980e676": {
+  "title": "Tobacco Canvas Welder Pant",
+  "url": "https://us.drakes.com/products/tobacco-canvas-welder-pant",
+  "source": "Drake's",
+  "image": "https://cdn.shopify.com/s/files/1/0649/6603/3653/files/26565.jpg?v=1790180616",
+  "price": "$495",
+  "published": "2026-12-01T07:43:26-05:00",
+  "first_seen": "2026-12-02T10:01:41.922879+00:00"
+ },
+ "dc74783c4e87d3fe": {
+  "title": "Indigo Selvedge Denim Welder Pant",
+  "url": "https://us.drakes.com/products/indigo-selvedge-denim-welder-pant",
+  "source": "Drake's",
+  "image": "https://cdn.shopify.com/s/files/1/0649/6603/3653/files/26561.jpg?v=1790180560",
+  "price": "$495",
+  "published": "2026-12-01T07:26:20-05:00",
+  "first_seen": "2026-12-02T10:01:41.922879+00:00"
  }
 }
