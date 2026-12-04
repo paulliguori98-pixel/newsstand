@@ -6249,7 +6249,7 @@
   "title": "Thermal Long Sleeve",
   "url": "https://www.tracksmith.com/products/m-thermal-long-sleeve?sku=7788659376215:cabernet__XS",
   "source": "Tracksmith",
-  "image": "https://cdn-image.tracksmith.com/1790631897-plp-rollover.jpg?auto=format,compress&crop=faces&dpr=2&fit=crop&h=560&w=420",
+  "image": "https://cdn-image.tracksmith.com/1795569526-tracksmith_em_nov1426_vt_02290.jpg?auto=format,compress&crop=faces&dpr=2&fit=crop&h=560&w=420",
   "price": "$85",
   "published": null,
   "first_seen": "2026-10-30T16:30:38.120565+00:00"
@@ -8980,5 +8980,23 @@
   "price": "$15",
   "published": "2026-11-12T11:41:56-05:00",
   "first_seen": "2026-12-04T08:09:25.426686+00:00"
+ },
+ "f0690f38a05690fd": {
+  "title": "Fells Tights",
+  "url": "https://www.tracksmith.com/products/m-fells-tights?sku=MB322602VIR",
+  "source": "Tracksmith",
+  "image": "https://cdn-image.tracksmith.com/1730210548-fells-tights-m.jpg?auto=format,compress&crop=faces&dpr=2&fit=crop&h=560&w=420",
+  "price": "$160",
+  "published": null,
+  "first_seen": "2026-12-04T18:39:35.097950+00:00"
+ },
+ "5443d924423e56a6": {
+  "title": "Session Quarter Zip",
+  "url": "https://www.tracksmith.com/products/m-session-quarter-zip?sku=7261941858391:black__XS",
+  "source": "Tracksmith",
+  "image": "https://cdn-image.tracksmith.com/1770942820-plp-rollover-image.png?auto=format,compress&crop=faces&dpr=2&fit=crop&h=560&w=420",
+  "price": "$120",
+  "published": null,
+  "first_seen": "2026-12-04T18:39:35.097950+00:00"
  }
 }
