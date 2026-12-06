@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T18:36:06.745091+00:00",
+ "generated_at": "2026-12-06T00:32:31.877643+00:00",
  "sections": [
   {
    "id": "almanac",
@@ -10,14 +10,14 @@
    "more": 0,
    "items": [
     {
-     "title": "Slight Chance Light Rain",
-     "phrase": "Slight Chance Light Rain all day.",
-     "detail": "It reaches 60\u00b0 today and falls to 29\u00b0 overnight. The sun is up from 7:11 until 4:20.",
+     "title": "Partly Cloudy",
+     "phrase": "Partly Cloudy all day.",
+     "detail": "It reaches 45\u00b0 today and falls to 28\u00b0 overnight. The sun is up from 7:11 until 4:20.",
      "url": "https://forecast.weather.gov/MapClick.php?lat=43.08&lon=-73.78",
      "source": "Saratoga Springs",
-     "temp": 59,
-     "high": 60,
-     "low": 29,
+     "temp": 48,
+     "high": 45,
+     "low": 28,
      "sunrise": "7:11",
      "sunset": "4:20",
      "id": "bb806d72c86dcec1",
@@ -64,11 +64,27 @@
    "more": 0,
    "items": [
     {
+     "title": "Did Warren Buffett Say It? Take Our Quiz",
+     "url": "https://www.wsj.com/finance/investing/warren-buffett-berkshire-hathaway-quotes-quiz-06468644?mod=rss_markets_main",
+     "source": "WSJ",
+     "summary": "Legendary investor Warren Buffett, who died Tuesday at age 96, left behind a vast fortune and countless Buffett-isms.",
+     "published": "2026-12-06T00:00:00+00:00",
+     "image": "https://images.wsj.net/im-07094739",
+     "kind": "article",
+     "id": "5ee112f56bf84efe",
+     "first_seen": "2026-12-06T00:32:31.877643+00:00",
+     "is_new": true,
+     "corroboration": 1,
+     "also_in": [],
+     "boosted": true,
+     "score": 4
+    },
+    {
      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
      "source": "BBC",
      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-     "published": "2026-12-05T12:28:39+00:00",
+     "published": "2026-12-05T19:04:15+00:00",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
      "kind": "article",
      "id": "00d160a730dcb0e4",
@@ -88,22 +104,6 @@
      "image": null,
      "kind": "article",
      "id": "86a1855f68b82ccf",
-     "first_seen": "2026-12-05T18:36:06.745091+00:00",
-     "is_new": true,
-     "corroboration": 1,
-     "also_in": [],
-     "boosted": true,
-     "score": 4
-    },
-    {
-     "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-     "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-     "published": "2026-12-05T10:59:40+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg",
-     "kind": "article",
-     "id": "015b76a64ee3d963",
      "first_seen": "2026-12-05T18:36:06.745091+00:00",
      "is_new": true,
      "corroboration": 1,
@@ -138,15 +138,15 @@
    "more": 0,
    "items": [
     {
-     "title": "That\u2019s Not My Forearm, It\u2019s My Trackpad",
-     "url": "https://hackaday.com/2026/12/05/thats-not-my-forearm-its-my-trackpad/",
+     "title": "You Need Nitrous Oxide, But All You Have Is Urine",
+     "url": "https://hackaday.com/2026/12/05/you-need-nitrous-oxide-but-all-you-have-is-urine/",
      "source": "Hackaday",
-     "summary": "As personal technology progresses, so too must user interfaces evolve. EpiPad is an example of how unusual and interesting the early steps in experimental new directions can be. E\u2026",
-     "published": "2026-12-05T18:00:58+00:00",
-     "image": "https://hackaday.com/wp-content/uploads/2026/12/someone-dragging-their-finger-across-their-forearm-while-wearing-a-compact-transceiver-array-on-their-wrist-banner.png",
+     "summary": "The beautiful part about understanding chemistry is that not only will you have borderline magical skills in a post-apocalyptic era, but you\u2019ll also be able to perform great party\u2026",
+     "published": "2026-12-06T00:00:00+00:00",
+     "image": "https://hackaday.com/wp-content/uploads/2026/12/urea_nitrous_oxide_hyperspace_pirate_youtube.jpg",
      "kind": "article",
-     "id": "1dd51261a7499221",
-     "first_seen": "2026-12-05T18:36:06.745091+00:00",
+     "id": "4d5e436b47f447db",
+     "first_seen": "2026-12-06T00:32:31.877643+00:00",
      "is_new": true
     },
     {
@@ -206,21 +206,7 @@
    "lead_image": false,
    "row_detail": false,
    "more": 0,
-   "items": [
-    {
-     "title": "Fells Tights",
-     "url": "https://www.tracksmith.com/products/m-fells-tights?sku=MB322604VIR",
-     "source": "Tracksmith",
-     "summary": "",
-     "published": null,
-     "image": "https://cdn-image.tracksmith.com/1730210548-fells-tights-m.jpg?auto=format,compress&crop=faces&dpr=2&fit=crop&h=560&w=420",
-     "price": "$160",
-     "kind": "product",
-     "id": "8d407ea7ece23d22",
-     "first_seen": "2026-12-05T18:36:06.745091+00:00",
-     "is_new": true
-    }
-   ]
+   "items": []
   },
   {
    "id": "dispatches",
