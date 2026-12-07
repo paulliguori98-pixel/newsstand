@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T18:29:18.805444+00:00",
+ "generated_at": "2026-12-07T00:35:52.257371+00:00",
  "sections": [
   {
    "id": "almanac",
@@ -10,14 +10,14 @@
    "more": 0,
    "items": [
     {
-     "title": "Partly Sunny",
-     "phrase": "Rain is near certain between 9pm and 6am.",
-     "detail": "It reaches 45\u00b0 today and falls to 38\u00b0 overnight. The sun is up from 7:12 until 4:20.",
+     "title": "Cloudy",
+     "phrase": "Rain is near certain between 9pm and 12pm.",
+     "detail": "It reaches 58\u00b0 today and falls to 39\u00b0 overnight. The sun is up from 7:12 until 4:20.",
      "url": "https://forecast.weather.gov/MapClick.php?lat=43.08&lon=-73.78",
      "source": "Saratoga Springs",
-     "temp": 43,
-     "high": 45,
-     "low": 38,
+     "temp": 40,
+     "high": 58,
+     "low": 39,
      "sunrise": "7:12",
      "sunset": "4:20",
      "id": "bb806d72c86dcec1",
@@ -64,23 +64,19 @@
    "more": 0,
    "items": [
     {
-     "title": "Chuck Schumer won't seek reelection in 2028",
-     "url": "https://www.axios.com/2026/12/06/chuck-schumer-retire-2028",
-     "source": "Axios",
-     "summary": "Incoming Senate Majority Leader Chuck Schumer (D-N.Y.) will not seek reelection in 2028, he told The New York Times in an interview published early Sunday morning.Why it matters: \u2026",
-     "published": "2026-12-06T18:08:12+00:00",
-     "image": "https://images.axios.com/l8_mjkdFbiqpVHX1j8Z4IK12qOE=/0x0:6668x3751/1366x768/2026/12/06/1796553382510.jpeg",
+     "title": "U.S. to Buy Delaney Hall Detention Center in Newark, Records Show",
+     "url": "https://www.nytimes.com/2026/12/06/nyregion/newark-nj-delaney-hall-detention-center-sale.html",
+     "source": "New York Times",
+     "summary": "Some politicians fear the purchase of the privately run center from the Geo Group could further hamper scrutiny of the troubled facility.",
+     "published": "2026-12-06T21:34:20+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06met-delaney-kvlp/06met-delaney-kvlp-mediumSquareAt3X.jpg",
      "kind": "article",
-     "id": "1a297094f3266b61",
-     "first_seen": "2026-12-06T18:29:18.805444+00:00",
+     "id": "61873173899c5f3f",
+     "first_seen": "2026-12-07T00:35:52.257371+00:00",
      "is_new": true,
-     "corroboration": 4,
-     "also_in": [
-      "BBC",
-      "NPR",
-      "New York Times"
-     ],
-     "boosted": false,
+     "corroboration": 1,
+     "also_in": [],
+     "boosted": true,
      "score": 4
     },
     {
@@ -92,22 +88,6 @@
      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06French-mbgv/06French-mbgv-mediumSquareAt3X.jpg",
      "kind": "article",
      "id": "db68ae11253255a3",
-     "first_seen": "2026-12-06T18:29:18.805444+00:00",
-     "is_new": true,
-     "corroboration": 1,
-     "also_in": [],
-     "boosted": true,
-     "score": 4
-    },
-    {
-     "title": "El Ni\u00f1o Is Weakening a Key Natural Defense Against Warming",
-     "url": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
-     "source": "New York Times",
-     "summary": "Drought, heat and wildfires linked to the Pacific weather pattern have sharply reduced the absorption of carbon dioxide by forests and soil.",
-     "published": "2026-12-06T16:46:39+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06cli-elnino-carbon-hvlc/06cli-elnino-carbon-hvlc-mediumSquareAt3X.jpg",
-     "kind": "article",
-     "id": "e0bb434e69ffa987",
      "first_seen": "2026-12-06T18:29:18.805444+00:00",
      "is_new": true,
      "corroboration": 1,
@@ -130,6 +110,22 @@
      "also_in": [],
      "boosted": true,
      "score": 4
+    },
+    {
+     "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+     "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "summary": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
+     "published": "2026-12-06T14:08:35+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f86/live/d6036060-f171-11f1-99a1-253766e7ad8b.jpg",
+     "kind": "article",
+     "id": "1c1774a721f86ce0",
+     "first_seen": "2026-12-06T18:29:18.805444+00:00",
+     "is_new": true,
+     "corroboration": 1,
+     "also_in": [],
+     "boosted": true,
+     "score": 4
     }
    ]
   },
@@ -142,15 +138,15 @@
    "more": 0,
    "items": [
     {
-     "title": "Open Firmware for Miniware Soldering Gear",
-     "url": "https://hackaday.com/2026/12/06/open-firmware-for-miniware-soldering-gear/",
+     "title": "Running a Clock Alphabetically",
+     "url": "https://hackaday.com/2026/12/06/running-a-clock-alphabetically/",
      "source": "Hackaday",
-     "summary": "For the price, Miniware\u2019s range of soldering irons and hot plates are solid enough pieces of hardware. But like so many gadgets today, their capabilities are arbitrarily limited b\u2026",
-     "published": "2026-12-06T18:00:00+00:00",
-     "image": "https://hackaday.com/wp-content/uploads/2026/12/openware_feat.jpg",
+     "summary": "The internet\u2019s great collection of memes can be a great place for finding inspiration. When [Torsten Martinsen] came across an edited image of an analog clock with the numbers ord\u2026",
+     "published": "2026-12-06T21:00:00+00:00",
+     "image": "https://hackaday.com/wp-content/uploads/2026/12/alphaclock-featured.jpg",
      "kind": "article",
-     "id": "ffdfd94f4ee58554",
-     "first_seen": "2026-12-06T18:29:18.805444+00:00",
+     "id": "0160fa45d0935b48",
+     "first_seen": "2026-12-07T00:35:52.257371+00:00",
      "is_new": true
     },
     {
