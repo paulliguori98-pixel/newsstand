@@ -8841,7 +8841,7 @@
   "title": "Drake\u2019s by Keiji Kaneko Indigo Denim Railroad Jacket",
   "url": "https://us.drakes.com/products/drakes-by-keiji-kaneko-indigo-denim-railroad-jacket",
   "source": "Drake's",
-  "image": "https://cdn.shopify.com/s/files/1/0649/6603/3653/files/26785.jpg?v=1796221548",
+  "image": "https://cdn.shopify.com/s/files/1/0649/6603/3653/files/DR2A1B26785-01250Kaneko-2.jpg?v=1796221930",
   "price": "$995",
   "published": "2026-12-03T04:00:02-05:00",
   "first_seen": "2026-12-03T12:40:34.745961+00:00"
@@ -9052,5 +9052,41 @@
   "price": "$90",
   "published": "2026-12-03T10:32:49-05:00",
   "first_seen": "2026-12-08T21:42:35.215902+00:00"
+ },
+ "2d05ae71ac955397": {
+  "title": "Epperson Mountaineering Green Leisure Tote",
+  "url": "https://us.drakes.com/products/epperson-mountaineering-green-leisure-tote",
+  "source": "Drake's",
+  "image": "https://cdn.shopify.com/s/files/1/0649/6603/3653/files/DR1AM224158-03401-1.jpg?v=1796742248",
+  "price": "$240",
+  "published": "2026-12-09T11:40:56-05:00",
+  "first_seen": "2026-12-10T00:33:08.604136+00:00"
+ },
+ "ec623018750538de": {
+  "title": "Chambray Two-Pocket Long Point Collar Shirt",
+  "url": "https://us.drakes.com/products/chambray-two-pocket-long-point-collar-shirt",
+  "source": "Drake's",
+  "image": "https://cdn.shopify.com/s/files/1/0649/6603/3653/files/26675.jpg?v=1787821477",
+  "price": "$425",
+  "published": "2026-12-09T11:37:33-05:00",
+  "first_seen": "2026-12-10T00:33:08.604136+00:00"
+ },
+ "169f1414ec0097bf": {
+  "title": "Denim Raglan Work Coat",
+  "url": "https://us.drakes.com/products/denim-raglan-work-coat",
+  "source": "Drake's",
+  "image": "https://cdn.shopify.com/s/files/1/0649/6603/3653/files/DR2A1B26580-01-250-1.jpg?v=1790763165",
+  "price": "$1,295",
+  "published": "2026-12-09T11:29:34-05:00",
+  "first_seen": "2026-12-10T00:33:08.604136+00:00"
+ },
+ "aae75a47399068b3": {
+  "title": "Navy Gingham Cotton Pyjama Set",
+  "url": "https://us.drakes.com/products/navy-gingham-cotton-pyjama-set",
+  "source": "Drake's",
+  "image": "https://cdn.shopify.com/s/files/1/0649/6603/3653/files/DR3AC027677-01253-1_3050f4c4-1f5c-44fa-9f63-08d75f30b820.jpg?v=1796739437",
+  "price": "$495",
+  "published": "2026-12-09T11:25:01-05:00",
+  "first_seen": "2026-12-10T00:33:08.604136+00:00"
  }
 }
