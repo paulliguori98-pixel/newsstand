@@ -5350,7 +5350,7 @@
   "url": "https://www.bestmadeco.com/products/lambswool-cpo-navy",
   "source": "Best Made",
   "image": "https://cdn.shopify.com/s/files/1/0674/2985/9558/files/WOOL-CPO-PDP-v2.jpg?v=1791934635",
-  "price": "$398",
+  "price": "$238.80",
   "published": "2026-10-14T09:18:19-04:00",
   "first_seen": "2026-10-14T14:51:31.870218+00:00"
  },
@@ -5646,7 +5646,7 @@
   "title": "Brighton Base Layer",
   "url": "https://www.tracksmith.com/products/m-brighton-base-layer-ls?sku=9672701642:earth-red__S",
   "source": "Tracksmith",
-  "image": "https://cdn-image.tracksmith.com/1787599960-plp-rollover-image.jpg?auto=format,compress&crop=faces&dpr=2&fit=crop&h=560&w=420",
+  "image": "https://cdn-image.tracksmith.com/1795568107-tracksmith_em_nov1426_vt_10840-1.jpg?auto=format,compress&crop=faces&dpr=2&fit=crop&h=560&w=420",
   "price": "$100",
   "published": null,
   "first_seen": "2026-10-16T18:19:26.370529+00:00"
@@ -5710,7 +5710,7 @@
   "url": "https://www.bestmadeco.com/products/black-sheep-cardigan",
   "source": "Best Made",
   "image": "https://cdn.shopify.com/s/files/1/0674/2985/9558/files/PDP-LAYOUTS-BS-CARDIGAN2.jpg?v=1792433443",
-  "price": "$368",
+  "price": "$220.80",
   "published": "2026-10-20T12:57:52-04:00",
   "first_seen": "2026-10-20T18:43:23.993800+00:00"
  },
@@ -5980,7 +5980,7 @@
   "url": "https://www.bestmadeco.com/products/lightweight-harley-sweater",
   "source": "Best Made",
   "image": "https://cdn.shopify.com/s/files/1/0674/2985/9558/files/HARLEY-LIGHT-1.jpg?v=1761603442",
-  "price": "$170",
+  "price": "$114",
   "published": "2026-10-27T11:02:26-04:00",
   "first_seen": "2026-10-27T15:41:36.085542+00:00"
  },
@@ -7952,7 +7952,7 @@
   "source": "Best Made",
   "image": "https://cdn.shopify.com/s/files/1/0674/2985/9558/files/PDP-LAYOUTS-GERMAN-FIGURINES12.jpg?v=1793989661",
   "price": "$32",
-  "published": "2026-11-17T17:23:22-05:00",
+  "published": "2026-12-10T18:31:34-05:00",
   "first_seen": "2026-11-18T01:29:03.153348+00:00"
  },
  "75d303a463f158a2": {
@@ -7961,7 +7961,7 @@
   "source": "Best Made",
   "image": "https://cdn.shopify.com/s/files/1/0674/2985/9558/files/PDP-LAYOUTS-GERMAN-FIGURINES7.jpg?v=1793989841",
   "price": "$32",
-  "published": "2026-11-17T17:23:00-05:00",
+  "published": "2026-12-10T18:31:33-05:00",
   "first_seen": "2026-11-18T01:29:03.153348+00:00"
  },
  "f8cf85c1d888b048": {
@@ -9088,5 +9088,113 @@
   "price": "$495",
   "published": "2026-12-09T11:25:01-05:00",
   "first_seen": "2026-12-10T00:33:08.604136+00:00"
+ },
+ "b91484fadedd11c6": {
+  "title": "NDO Tights",
+  "url": "https://www.tracksmith.com/products/m-ndo-tights?sku=MB326001BLK",
+  "source": "Tracksmith",
+  "image": "https://cdn-image.tracksmith.com/1796146115-tracksmith_ndo26_em-13647-1.jpg?auto=format,compress&crop=faces&dpr=2&fit=crop&h=560&w=420",
+  "price": "$225",
+  "published": null,
+  "first_seen": "2026-12-11T03:00:35.623395+00:00"
+ },
+ "901de9b10f6f474a": {
+  "title": "NDO Insulated Jacket",
+  "url": "https://www.tracksmith.com/products/m-ndo-insulated-jacket?sku=MO407001FIR",
+  "source": "Tracksmith",
+  "image": "https://cdn-image.tracksmith.com/1795998660-tracksmith_ndo26_em-13656.jpg?auto=format,compress&crop=faces&dpr=2&fit=crop&h=560&w=420",
+  "price": "$300",
+  "published": null,
+  "first_seen": "2026-12-11T03:00:35.623395+00:00"
+ },
+ "b711f2db0ee7f3df": {
+  "title": "Cashmere Sweater",
+  "url": "https://www.tracksmith.com/products/m-cashmere-sweater?sku=MT225001HGH",
+  "source": "Tracksmith",
+  "image": "https://cdn-image.tracksmith.com/1795551152-tracksmith_em_nov1426_vt_03569-1.jpg?auto=format,compress&crop=faces&dpr=2&fit=crop&h=560&w=420",
+  "price": "$298",
+  "published": null,
+  "first_seen": "2026-12-11T03:00:35.623395+00:00"
+ },
+ "56cf60ab59ea2392": {
+  "title": "Silk Print Tie in Brown/Camel/Lilac Foulard",
+  "url": "https://shopmashburn.com/products/sid-mashburn-silk-print-tie-brown-camel-lilac-foulard-s81946",
+  "source": "Sid Mashburn",
+  "image": "https://cdn.shopify.com/s/files/1/0414/4532/6999/files/S81946_0164.jpg?v=1796831292",
+  "price": "$155",
+  "published": "2026-12-10T11:06:46-05:00",
+  "first_seen": "2026-12-11T03:00:35.623395+00:00"
+ },
+ "99a32b9aa0ae7daa": {
+  "title": "Hand-Rolled Wool Print Tie in Brick/Seafoam/Gold Circle",
+  "url": "https://shopmashburn.com/products/sid-mashburn-wool-print-tie-brick-seafoam-gold-circle-s81935",
+  "source": "Sid Mashburn",
+  "image": "https://cdn.shopify.com/s/files/1/0414/4532/6999/files/S81935_0180.jpg?v=1796831184",
+  "price": "$155",
+  "published": "2026-12-10T11:06:46-05:00",
+  "first_seen": "2026-12-11T03:00:35.623395+00:00"
+ },
+ "a88da218dd990032": {
+  "title": "Hand-Rolled Mogador Tie in Forest/Navy/Red Stripe",
+  "url": "https://shopmashburn.com/products/sid-mashburn-silk-cotton-mogador-tie-forest-navy-red-stripe-s81939",
+  "source": "Sid Mashburn",
+  "image": "https://cdn.shopify.com/s/files/1/0414/4532/6999/files/S81939_0215.jpg?v=1796831243",
+  "price": "$155",
+  "published": "2026-12-10T11:06:45-05:00",
+  "first_seen": "2026-12-11T03:00:35.623395+00:00"
+ },
+ "e766eed8c419e7a6": {
+  "title": "Silk Print Tie in Hunter/Orange/Gold Foulard",
+  "url": "https://shopmashburn.com/products/sid-mashburn-silk-print-tie-hunter-orange-gold-foulard-s81938",
+  "source": "Sid Mashburn",
+  "image": "https://cdn.shopify.com/s/files/1/0414/4532/6999/files/S81938_0126.jpg?v=1796831219",
+  "price": "$155",
+  "published": "2026-12-10T11:06:45-05:00",
+  "first_seen": "2026-12-11T03:00:35.623395+00:00"
+ },
+ "4092649da37fef17": {
+  "title": "Hand-Rolled Silk Print Tie in Navy/Brick Floral Medallion",
+  "url": "https://shopmashburn.com/products/sid-mashburn-silk-print-tie-navy-brick-floral-medallion-s81941",
+  "source": "Sid Mashburn",
+  "image": "https://cdn.shopify.com/s/files/1/0414/4532/6999/files/S81941_0183.jpg?v=1796831263",
+  "price": "$155",
+  "published": "2026-12-10T11:06:45-05:00",
+  "first_seen": "2026-12-11T03:00:35.623395+00:00"
+ },
+ "21decb8a03a35685": {
+  "title": "Hand-Rolled Wool Print Tie in Olive/Red/River Square",
+  "url": "https://shopmashburn.com/products/sid-mashburn-wool-print-tie-olive-red-river-square-s81934",
+  "source": "Sid Mashburn",
+  "image": "https://cdn.shopify.com/s/files/1/0414/4532/6999/files/S81934_0155.jpg?v=1796831148",
+  "price": "$155",
+  "published": "2026-12-10T11:06:45-05:00",
+  "first_seen": "2026-12-11T03:00:35.623395+00:00"
+ },
+ "07412eabc3c55eca": {
+  "title": "Dawn Shadowplaid Mcgregor X Buck Mason Shetland Wool Hollywood Chore Jacket",
+  "url": "https://www.buckmason.com/products/dawn-shadowplaid-mcgregor-x-buck-mason-shetland-wool-hollywood-chore-jacket",
+  "source": "Buck Mason",
+  "image": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM17381.1780_MCGREGORXBUCKMASONSHETLANDWOOLHOLLYWOODCHOREJACKETDAWNSHADOWPLAID_1.jpg?v=1796840690",
+  "price": "$698",
+  "published": "2026-12-10T04:51:13+00:00",
+  "first_seen": "2026-12-11T03:00:35.623395+00:00"
+ },
+ "9f552435f618d5f2": {
+  "title": "Abyss Blue Mcgregor X Buck Mason Mohair Merino Cardigan",
+  "url": "https://www.buckmason.com/products/abyss-blue-mcgregor-x-buck-mason-mohair-merino-cardigan",
+  "source": "Buck Mason",
+  "image": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM16612.1757_MCGREGOR-X-BUCK-MASON-MOHAIR-MERINO-CARDIGAN-ABYSS-BLUE_1-_1.jpg?v=1796944142",
+  "price": "$328",
+  "published": "2026-12-10T04:50:56+00:00",
+  "first_seen": "2026-12-11T03:00:35.623395+00:00"
+ },
+ "13ac21dc30e2adfa": {
+  "title": "Ivory Seastack Wool Cable Crew",
+  "url": "https://www.buckmason.com/products/ivory-seastack-wool-cable-crew-1",
+  "source": "Buck Mason",
+  "image": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/CableKnitSweater_Cream.jpg?v=1792004558",
+  "price": "$288",
+  "published": "2026-10-05T19:09:04+00:00",
+  "first_seen": "2026-12-11T03:00:35.623395+00:00"
  }
 }
