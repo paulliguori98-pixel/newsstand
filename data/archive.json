@@ -9265,8 +9265,8 @@
   "url": "https://shopmashburn.com/products/sid-mashburn-printed-indian-bandana-orange-bone-s81450",
   "source": "Sid Mashburn",
   "image": "https://cdn.shopify.com/s/files/1/0414/4532/6999/files/S81450_0011.jpg?v=1796395444",
-  "price": null,
-  "published": "2026-12-10T16:06:46+00:00",
+  "price": "$30",
+  "published": "2026-12-10T11:06:46-05:00",
   "first_seen": "2026-12-12T03:00:32.638679+00:00"
  },
  "2dbca897843ebe03": {
@@ -9421,5 +9421,14 @@
   "price": "$90",
   "published": "2026-12-03T10:32:48-05:00",
   "first_seen": "2026-12-13T01:46:01.680420+00:00"
+ },
+ "eb53594418b84b67": {
+  "title": "\u201cStay Sharp\u201d Enamel Steel Sign",
+  "url": "https://www.bestmadeco.com/products/stay-sharp-english-enamel-steel-sign",
+  "source": "Best Made",
+  "image": "https://cdn.shopify.com/s/files/1/0674/2985/9558/files/BLADES-2026-3605_copy-v5.jpg?v=1767738433",
+  "price": "$52",
+  "published": "2026-12-13T15:36:08-05:00",
+  "first_seen": "2026-12-14T01:32:11.337522+00:00"
  }
 }
