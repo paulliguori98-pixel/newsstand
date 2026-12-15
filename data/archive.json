@@ -8373,9 +8373,9 @@
   "title": "Khaki / Natural Sierra Designs X Buck Mason Canvas Coal Tote",
   "url": "https://www.buckmason.com/products/khaki-natural-sierra-designs-x-buck-mason-canvas-coal-tote",
   "source": "Buck Mason",
-  "image": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM19241.1965_SIERRADESIGNSXBUCKMASONCANVASCOALTOTEKHAKINATURAL_2.jpg?v=1795463410",
+  "image": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM19241.1965_SIERRADESIGNSXBUCKMASONCANVASCOALTOTEKHAKINATURAL_1.jpg?v=1795463409",
   "price": "$148",
-  "published": "2026-11-23T23:21:09+00:00",
+  "published": "2026-07-16T18:32:54+00:00",
   "first_seen": "2026-11-24T05:43:36.259238+00:00"
  },
  "d1b328b1c9ccf44a": {
@@ -9274,8 +9274,8 @@
   "url": "https://shopmashburn.com/products/sid-mashburn-printed-indian-bandana-orchid-bone-s81448",
   "source": "Sid Mashburn",
   "image": "https://cdn.shopify.com/s/files/1/0414/4532/6999/files/S81448_0009.jpg?v=1796395408",
-  "price": null,
-  "published": "2026-12-10T16:06:46+00:00",
+  "price": "$30",
+  "published": "2026-12-10T11:06:46-05:00",
   "first_seen": "2026-12-12T03:00:32.638679+00:00"
  },
  "8860c7f72cdd7503": {
@@ -9430,5 +9430,32 @@
   "price": "$52",
   "published": "2026-12-13T15:36:08-05:00",
   "first_seen": "2026-12-14T01:32:11.337522+00:00"
+ },
+ "92b8285df75a4580": {
+  "title": "Men's Tracksmith Eliot NDO",
+  "url": "https://www.tracksmith.com/products/m-tracksmith-eliot-ndo?sku=FT1003070BLK",
+  "source": "Tracksmith",
+  "image": "https://cdn-image.tracksmith.com/1796149357-tracksmith_ndo26_em-13666.jpg?auto=format,compress&crop=faces&dpr=2&fit=crop&h=560&w=420",
+  "price": "$240",
+  "published": null,
+  "first_seen": "2026-12-15T07:16:57.066183+00:00"
+ },
+ "a195df2c68e26a2a": {
+  "title": "Navy Sierra Designs X Buck Mason Truck Stop Hat",
+  "url": "https://www.buckmason.com/products/navy-sierra-designs-x-buck-mason-truck-stop-hat",
+  "source": "Buck Mason",
+  "image": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM19242.1962_SIERRADESIGNSXBUCKMASONTRUCKSTOPHATNAVY_1.jpg?v=1795463213",
+  "price": "$78",
+  "published": "2026-07-16T18:32:54+00:00",
+  "first_seen": "2026-12-15T07:16:57.066183+00:00"
+ },
+ "ee5dd54cbc19e02f": {
+  "title": "Navy / Natural Sierra Designs X Buck Mason Canvas Coal Tote",
+  "url": "https://www.buckmason.com/products/navy-natural-sierra-designs-x-buck-mason-canvas-coal-tote",
+  "source": "Buck Mason",
+  "image": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM19241.1965_SIERRADESIGNSXBUCKMASONCANVASCOALTOTENAVYNATURAL_1.jpg?v=1795463326",
+  "price": "$148",
+  "published": "2026-07-16T18:32:54+00:00",
+  "first_seen": "2026-12-15T07:16:57.066183+00:00"
  }
 }
