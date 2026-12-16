@@ -6125,7 +6125,7 @@
   "source": "Buck Mason",
   "image": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM19215.763_LOFT-LITEMERINOBEANIEHEATHERGREYSTRIPE_1.jpg?v=1793221691",
   "price": "$88",
-  "published": "2026-10-28T21:30:15+00:00",
+  "published": "2026-07-16T18:32:52+00:00",
   "first_seen": "2026-10-29T01:03:16.097584+00:00"
  },
  "b57802582e2f2ac6": {
@@ -6134,7 +6134,7 @@
   "source": "Buck Mason",
   "image": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM19215.763_LOFT-LITEMERINOBEANIEDARKNAVYSTRIPE_1.jpg?v=1793221711",
   "price": "$88",
-  "published": "2026-10-28T21:30:14+00:00",
+  "published": "2026-07-16T18:32:52+00:00",
   "first_seen": "2026-10-29T01:03:16.097584+00:00"
  },
  "0d04c58ab78acb95": {
@@ -8267,7 +8267,7 @@
   "source": "Buck Mason",
   "image": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM19175.1283_Y_2LEATHERxBUCKMASONLEATHERZIPWALLETBROWN_2.jpg?v=1794865681",
   "price": "$198",
-  "published": "2026-11-19T02:52:23+00:00",
+  "published": "2026-07-16T18:32:52+00:00",
   "first_seen": "2026-11-19T18:48:50.348063+00:00"
  },
  "0ae67ecaf6f64e08": {
@@ -8276,7 +8276,7 @@
   "source": "Buck Mason",
   "image": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM19174.1283_Y_2LEATHERxBUCKMASONLEATHERTOTEBROWN_1.jpg?v=1794865591",
   "price": "$698",
-  "published": "2026-11-19T02:52:15+00:00",
+  "published": "2026-07-16T18:32:52+00:00",
   "first_seen": "2026-11-19T18:48:50.348063+00:00"
  },
  "e945038e312a5ef3": {
@@ -8303,7 +8303,7 @@
   "source": "Buck Mason",
   "image": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM19085.880_ITALIANSILKSCARFGREENPAISLEYPRINT_1.jpg?v=1795195323",
   "price": "$148",
-  "published": "2026-11-20T17:42:26+00:00",
+  "published": "2026-07-16T18:32:51+00:00",
   "first_seen": "2026-11-20T18:15:13.352525+00:00"
  },
  "c5994e8e35a5210a": {
@@ -8366,7 +8366,7 @@
   "source": "Buck Mason",
   "image": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM19242.1962_SIERRADESIGNSXBUCKMASONTRUCKSTOPHATOLIVE_1.jpg?v=1795463165",
   "price": "$78",
-  "published": "2026-11-23T23:21:51+00:00",
+  "published": "2026-07-16T18:32:54+00:00",
   "first_seen": "2026-11-24T05:43:36.259238+00:00"
  },
  "2bd57d6ac2bb7a53": {
@@ -9283,8 +9283,8 @@
   "url": "https://shopmashburn.com/products/sid-mashburn-printed-indian-bandana-natural-green-black-s81449",
   "source": "Sid Mashburn",
   "image": "https://cdn.shopify.com/s/files/1/0414/4532/6999/files/S81449_0010.jpg?v=1796395428",
-  "price": null,
-  "published": "2026-12-10T16:06:46+00:00",
+  "price": "$30",
+  "published": "2026-12-10T11:06:46-05:00",
   "first_seen": "2026-12-12T03:00:32.638679+00:00"
  },
  "70c16c4bf093eaf9": {
@@ -9457,5 +9457,50 @@
   "price": "$148",
   "published": "2026-07-16T18:32:54+00:00",
   "first_seen": "2026-12-15T07:16:57.066183+00:00"
+ },
+ "2cc3a49c3e72702b": {
+  "title": "New Balance 'Luxe Suede' Cocoa Made in UK 991v1 Trainers",
+  "url": "https://us.drakes.com/products/new-balance-luxe-suede-cocoa-made-in-uk-991v1-trainers",
+  "source": "Drake's",
+  "image": "https://cdn.shopify.com/s/files/1/0649/6603/3653/files/DR1AF226813-01300-1.jpg?v=1797334101",
+  "price": "$250",
+  "published": "2026-12-15T11:35:47-05:00",
+  "first_seen": "2026-12-16T04:38:24.101032+00:00"
+ },
+ "b3fe667dd64fd716": {
+  "title": "Epperson Mountaineering Sandstone and Coffee Large Climb Tote",
+  "url": "https://us.drakes.com/products/epperson-mountaineering-sandstone-and-coffee-large-climb-tote",
+  "source": "Drake's",
+  "image": "https://cdn.shopify.com/s/files/1/0649/6603/3653/files/DR1AM224156-05300-1_7b5b21b2-2538-488a-a1e4-5ddf3f023098.jpg?v=1797337258",
+  "price": "$220",
+  "published": "2026-12-15T11:34:25-05:00",
+  "first_seen": "2026-12-16T04:38:24.101032+00:00"
+ },
+ "0b2c2768e052a45c": {
+  "title": "Navy Tiny Dots Italian Silk Scarf",
+  "url": "https://www.buckmason.com/products/navy-tiny-dots-italian-silk-scarf",
+  "source": "Buck Mason",
+  "image": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM19085.880_ITALIANSILKSCARFNAVYTINYDOTS_1.jpg?v=1795195085",
+  "price": "$148",
+  "published": "2026-07-16T18:32:51+00:00",
+  "first_seen": "2026-12-16T04:38:24.101032+00:00"
+ },
+ "02f9330b60a8f5e1": {
+  "title": "Clove Donegal Donegal Tweed Balmacaan",
+  "url": "https://www.buckmason.com/products/clove-donegal-donegal-tweed-balmacaan",
+  "source": "Buck Mason",
+  "image": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM17339.1689_DONEGALTWEEDBALMACAANCLOVEDONEGAL_1.jpg?v=1794858115",
+  "price": "$898",
+  "published": "2026-07-16T18:32:41+00:00",
+  "first_seen": "2026-12-16T04:38:24.101032+00:00"
+ },
+ "3d0eca9926d19a17": {
+  "title": "Gunmetal Green Cloud Mountain-Down Hemingway Vest",
+  "url": "https://www.buckmason.com/products/gunmetal-green-cloud-mountain-down-hemingway-vest",
+  "source": "Buck Mason",
+  "image": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM17345.1708_CLOUDMOUNTAIN-DOWNHEMMINGWAYVESTGUNMETALGREEN_1.jpg?v=1794955516",
+  "price": "$288",
+  "published": "2026-07-16T18:32:41+00:00",
+  "first_seen": "2026-12-16T04:38:24.101032+00:00"
  }
 }
