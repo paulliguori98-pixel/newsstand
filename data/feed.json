@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T16:14:57.019999+00:00",
+ "generated_at": "2026-12-17T20:36:50.169159+00:00",
  "sections": [
   {
    "id": "almanac",
@@ -12,12 +12,12 @@
     {
      "title": "Sunny",
      "phrase": "Sunny all day.",
-     "detail": "It reaches 39\u00b0 today and falls to 22\u00b0 overnight. The sun is up from 7:21 until 4:21.",
+     "detail": "It reaches 38\u00b0 today and falls to 25\u00b0 overnight. The sun is up from 7:21 until 4:21.",
      "url": "https://forecast.weather.gov/MapClick.php?lat=43.08&lon=-73.78",
      "source": "Saratoga Springs",
-     "temp": 36,
-     "high": 39,
-     "low": 22,
+     "temp": 37,
+     "high": 38,
+     "low": 25,
      "sunrise": "7:21",
      "sunset": "4:21",
      "id": "bb806d72c86dcec1",
@@ -74,38 +74,6 @@
      "score": 4
     },
     {
-     "title": "Behind the Blockade",
-     "url": "https://www.nytimes.com/2026/12/17/briefing/cuba-in-crisis.html",
-     "source": "New York Times",
-     "summary": "We look at the dire situation in Cuba.",
-     "published": "2026-12-17T11:48:24+00:00",
-     "image": "https://static01.nyt.com/images/2026/07/27/multimedia/17themorning-int-cuba-depend-6-copy/17themorning-int-cuba-depend-6-copy-mediumSquareAt3X.jpg",
-     "kind": "article",
-     "id": "c6da7be194a2e5c3",
-     "first_seen": "2026-12-17T16:14:57.019999+00:00",
-     "is_new": true,
-     "corroboration": 1,
-     "also_in": [],
-     "boosted": true,
-     "score": 4
-    },
-    {
-     "title": "WATCH LIVE: Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
-     "url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
-     "source": "NPR",
-     "summary": "Lutnick will be questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surro\u2026",
-     "published": "2026-12-17T10:00:00+00:00",
-     "image": null,
-     "kind": "article",
-     "id": "d9bcdcf19ba94c10",
-     "first_seen": "2026-12-17T16:14:57.019999+00:00",
-     "is_new": true,
-     "corroboration": 1,
-     "also_in": [],
-     "boosted": true,
-     "score": 4
-    },
-    {
      "title": "\"Somebody's got to talk\": House Dems swarm ICE on four fronts",
      "url": "https://www.axios.com/2026/12/17/house-democrats-ice-markwayne-mullin",
      "source": "Axios",
@@ -120,6 +88,42 @@
      "also_in": [],
      "boosted": true,
      "score": 4
+    },
+    {
+     "title": "Lutnick Says Indictment Coming for Alice Huang Over Nvidia Scandal",
+     "url": "https://www.nytimes.com/2026/12/17/us/politics/alice-huang-indictment-nvidia-lutnick-blanche.html",
+     "source": "New York Times",
+     "summary": "Even as the commerce secretary made the disclosure during his Senate testimony, the attorney general remained noncommittal about the possibility.",
+     "published": "2026-12-17T19:49:58+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-live-alice-kang-indictment-fgzt/17lutnick-live-alice-kang-indictment-fgzt-mediumSquareAt3X.jpg",
+     "kind": "article",
+     "id": "b61b96773759dcb9",
+     "first_seen": "2026-12-17T20:36:50.169159+00:00",
+     "is_new": true,
+     "corroboration": 2,
+     "also_in": [
+      "Axios"
+     ],
+     "boosted": false,
+     "score": 2
+    },
+    {
+     "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+     "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
+     "source": "NPR",
+     "summary": "President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the sta\u2026",
+     "published": "2026-12-17T12:13:24+00:00",
+     "image": null,
+     "kind": "article",
+     "id": "0977c9c5ad6c8af5",
+     "first_seen": "2026-12-17T16:14:57.019999+00:00",
+     "is_new": true,
+     "corroboration": 2,
+     "also_in": [
+      "Axios"
+     ],
+     "boosted": false,
+     "score": 2
     }
    ]
   },
@@ -132,15 +136,15 @@
    "more": 0,
    "items": [
     {
-     "title": "Random Bits From Nuclear Decay Made Publicly Available",
-     "url": "https://hackaday.com/2026/12/17/random-bits-from-nuclear-decay-made-publicly-available/",
+     "title": "Useful USB Knob Built In Old Industrial Housing",
+     "url": "https://hackaday.com/2026/12/17/useful-usb-knob-built-in-old-industrial-housing/",
      "source": "Hackaday",
-     "summary": "There are plenty of ways to get pseudo-random numbers out of your computer. If you want something truly random, though, you probably want to go ahead and rely on some \u2026read more",
-     "published": "2026-12-17T12:00:50+00:00",
-     "image": "https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-155212-e1797483158592.png",
+     "summary": "These days, our computers have mice and keyboards as interface devices, but they seldom have any knobs. [Bas op ten Berg] decided to build just such a device for his computer, usi\u2026",
+     "published": "2026-12-17T18:00:53+00:00",
+     "image": "https://hackaday.com/wp-content/uploads/2026/12/Noodstop-wordt-Music-Controller-met-hidden-features-15-1536x1152-1-e1797481055340.jpeg",
      "kind": "article",
-     "id": "2f6381459377aee8",
-     "first_seen": "2026-12-17T16:14:57.019999+00:00",
+     "id": "c2a3cbbdaccac5c4",
+     "first_seen": "2026-12-17T20:36:50.169159+00:00",
      "is_new": true
     },
     {
@@ -153,6 +157,18 @@
      "kind": "article",
      "id": "8f122ec1b466d64d",
      "first_seen": "2026-12-17T16:14:57.019999+00:00",
+     "is_new": true
+    },
+    {
+     "title": "Glowing Snowflake Ornament",
+     "url": "https://learn.adafruit.com/glowing-snowflake-ornament",
+     "source": "Adafruit",
+     "summary": "Light up your tree with glowing LED snowflakesGet crafty with LED filaments. Use a snowflake filament and UV resin to create a glowing snowflake that's perfect to wear as a pendan\u2026",
+     "published": "2026-12-16T19:34:39+00:00",
+     "image": "https://cdn-learn.adafruit.com/guides/images/000/004/690/medium500/Handmade_glowing_resin_snowflake_ornament.png?1797456967",
+     "kind": "article",
+     "id": "eabe11be657335f5",
+     "first_seen": "2026-12-17T20:36:50.169159+00:00",
      "is_new": true
     },
     {
@@ -178,18 +194,6 @@
      "id": "5a1353febc8921e0",
      "first_seen": "2026-12-16T19:46:12.565224+00:00",
      "is_new": true
-    },
-    {
-     "title": "Illuminated Fairy Wings with n00ds",
-     "url": "https://learn.adafruit.com/illuminated-fairy-wings-with-n00ds",
-     "source": "Adafruit",
-     "summary": "Flutter by all day and all night too!Create a set of iridescent vinyl fairy wings with integrated lights in your choice of color. Adafruit's n00ds are incredibly flexy and bendy, \u2026",
-     "published": "2026-12-08T20:56:40+00:00",
-     "image": "https://cdn-learn.adafruit.com/guides/images/000/004/685/medium500thumb/wings.gif?1797285671",
-     "kind": "article",
-     "id": "ab461d4b2de7615e",
-     "first_seen": "2026-12-17T16:14:57.019999+00:00",
-     "is_new": true
     }
    ]
   },
@@ -199,7 +203,7 @@
    "kind": "goods",
    "lead_image": false,
    "row_detail": false,
-   "more": 0,
+   "more": 1,
    "items": [
     {
      "title": "Black Welterweight Broadleg Sweatpant",
@@ -211,6 +215,42 @@
      "kind": "product",
      "id": "1d04e98349559d88",
      "first_seen": "2026-12-17T01:16:24.064374+00:00",
+     "is_new": true
+    },
+    {
+     "title": "Off-White Featherweight Terry Quarter Zip",
+     "url": "https://www.buckmason.com/products/off-white-featherweight-terry-quarter-zip",
+     "source": "Buck Mason",
+     "image": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM15126.1298_FEATHERWEIGHTTERRYQUARTERZIPOFF-WHITE_1.jpg?v=1790361877",
+     "price": "$138",
+     "published": "2026-07-10T20:22:23+00:00",
+     "kind": "product",
+     "id": "788989d04d0db058",
+     "first_seen": "2026-12-17T20:36:50.169159+00:00",
+     "is_new": true
+    },
+    {
+     "title": "Dry Navy / Heather Oat Welterweight Afterhood Sweatshirt",
+     "url": "https://www.buckmason.com/products/dry-navy-heather-oat-welterweight-afterhood-sweatshirt",
+     "source": "Buck Mason",
+     "image": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM15115.1743_WELTERWEIGHTAFTERHOODSWEATSHIRTDRYNAVYHEATHEROAT_1.jpg?v=1795050324",
+     "price": "$158",
+     "published": "2026-07-10T20:22:21+00:00",
+     "kind": "product",
+     "id": "174fdbb5da78ca9d",
+     "first_seen": "2026-12-17T20:36:50.169159+00:00",
+     "is_new": true
+    },
+    {
+     "title": "Black Featherweight Terry Quarter Zip",
+     "url": "https://www.buckmason.com/products/black-featherweight-terry-quarter-zip",
+     "source": "Buck Mason",
+     "image": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM15126.1298_FEATHERWEIGHTTERRYQUARTERZIPBLACK_1.jpg?v=1790364890",
+     "price": "$138",
+     "published": "2026-07-10T20:22:21+00:00",
+     "kind": "product",
+     "id": "d6f10305cbddf1fb",
+     "first_seen": "2026-12-17T20:36:50.169159+00:00",
      "is_new": true
     }
    ]
