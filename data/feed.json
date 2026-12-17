@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T20:36:50.169159+00:00",
+ "generated_at": "2026-12-17T23:51:41.768134+00:00",
  "sections": [
   {
    "id": "almanac",
@@ -10,13 +10,13 @@
    "more": 0,
    "items": [
     {
-     "title": "Sunny",
-     "phrase": "Sunny all day.",
-     "detail": "It reaches 38\u00b0 today and falls to 25\u00b0 overnight. The sun is up from 7:21 until 4:21.",
+     "title": "Partly Cloudy",
+     "phrase": "Partly Cloudy all day.",
+     "detail": "It reaches 40\u00b0 today and falls to 25\u00b0 overnight. The sun is up from 7:21 until 4:21.",
      "url": "https://forecast.weather.gov/MapClick.php?lat=43.08&lon=-73.78",
      "source": "Saratoga Springs",
-     "temp": 37,
-     "high": 38,
+     "temp": 32,
+     "high": 40,
      "low": 25,
      "sunrise": "7:21",
      "sunset": "4:21",
@@ -58,6 +58,58 @@
    "more": 0,
    "items": [
     {
+     "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+     "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+     "published": "2026-12-17T23:45:51+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
+     "kind": "article",
+     "id": "e53ffe2366d71eb6",
+     "first_seen": "2026-12-17T23:51:41.768134+00:00",
+     "is_new": true,
+     "corroboration": 4,
+     "also_in": [
+      "Axios",
+      "NPR",
+      "New York Times"
+     ],
+     "boosted": false,
+     "score": 4
+    },
+    {
+     "title": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang",
+     "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
+     "source": "New York Times",
+     "summary": "Commerce Secretary Howard Lutnick faced a grilling from the Senate on Thursday over his treatment of Nvidia and technology sales his department oversees.",
+     "published": "2026-12-17T23:09:06+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17dc-lutnick-01-phqb/17c-lutnick-01-phqb-mediumSquareAt3X.jpg",
+     "kind": "article",
+     "id": "a28f0fe7a7cffda7",
+     "first_seen": "2026-12-17T23:51:41.768134+00:00",
+     "is_new": true,
+     "corroboration": 1,
+     "also_in": [],
+     "boosted": true,
+     "score": 4
+    },
+    {
+     "title": "Scoop: Trump hires \"true MAGA warrior\" Caroline Wren",
+     "url": "https://www.axios.com/2026/12/17/scoop-trump-hires-true-maga-warrior-caroline-wren",
+     "source": "Axios",
+     "summary": "President Trump is beefing up his senior White House staff by hiring longtime MAGA loyalist Caroline Wren as a top assistant, two sources told Axios Thursday.Why it matters: As as\u2026",
+     "published": "2026-12-17T20:55:34+00:00",
+     "image": "https://images.axios.com/8jLe61VY4zW3tHhwfOjg-pqNsZU=/0x0:3000x1688/1366x768/2026/12/17/1797539526232.jpeg",
+     "kind": "article",
+     "id": "a576a366ec880e45",
+     "first_seen": "2026-12-17T23:51:41.768134+00:00",
+     "is_new": true,
+     "corroboration": 1,
+     "also_in": [],
+     "boosted": true,
+     "score": 4
+    },
+    {
      "title": "Pilots were warned of bad weather before fatal Florida jet crash",
      "url": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
      "source": "BBC",
@@ -72,58 +124,6 @@
      "also_in": [],
      "boosted": true,
      "score": 4
-    },
-    {
-     "title": "\"Somebody's got to talk\": House Dems swarm ICE on four fronts",
-     "url": "https://www.axios.com/2026/12/17/house-democrats-ice-markwayne-mullin",
-     "source": "Axios",
-     "summary": "At least four committees are plotting new oversight efforts on Markwayne Mullin's Department of Homeland Security in 2027, with a particular focus on ICE.\"Somebody's got to talk,\"\u2026",
-     "published": "2026-12-17T00:42:50+00:00",
-     "image": "https://images.axios.com/JDS2c33x8kKuMCVcWzt5S0DD0ro=/0x0:4536x2552/1366x768/2026/12/16/1797461273424.jpeg",
-     "kind": "article",
-     "id": "e70bc431d859eaf0",
-     "first_seen": "2026-12-17T01:16:24.064374+00:00",
-     "is_new": true,
-     "corroboration": 1,
-     "also_in": [],
-     "boosted": true,
-     "score": 4
-    },
-    {
-     "title": "Lutnick Says Indictment Coming for Alice Huang Over Nvidia Scandal",
-     "url": "https://www.nytimes.com/2026/12/17/us/politics/alice-huang-indictment-nvidia-lutnick-blanche.html",
-     "source": "New York Times",
-     "summary": "Even as the commerce secretary made the disclosure during his Senate testimony, the attorney general remained noncommittal about the possibility.",
-     "published": "2026-12-17T19:49:58+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-live-alice-kang-indictment-fgzt/17lutnick-live-alice-kang-indictment-fgzt-mediumSquareAt3X.jpg",
-     "kind": "article",
-     "id": "b61b96773759dcb9",
-     "first_seen": "2026-12-17T20:36:50.169159+00:00",
-     "is_new": true,
-     "corroboration": 2,
-     "also_in": [
-      "Axios"
-     ],
-     "boosted": false,
-     "score": 2
-    },
-    {
-     "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
-     "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
-     "source": "NPR",
-     "summary": "President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the sta\u2026",
-     "published": "2026-12-17T12:13:24+00:00",
-     "image": null,
-     "kind": "article",
-     "id": "0977c9c5ad6c8af5",
-     "first_seen": "2026-12-17T16:14:57.019999+00:00",
-     "is_new": true,
-     "corroboration": 2,
-     "also_in": [
-      "Axios"
-     ],
-     "boosted": false,
-     "score": 2
     }
    ]
   },
@@ -136,15 +136,15 @@
    "more": 0,
    "items": [
     {
-     "title": "Useful USB Knob Built In Old Industrial Housing",
-     "url": "https://hackaday.com/2026/12/17/useful-usb-knob-built-in-old-industrial-housing/",
+     "title": "ESP32 SDR Breaks Into LTE \u2014 Just Beware the FCC",
+     "url": "https://hackaday.com/2026/12/17/esp32-sdr-breaks-into-lte-just-beware-the-fcc/",
      "source": "Hackaday",
-     "summary": "These days, our computers have mice and keyboards as interface devices, but they seldom have any knobs. [Bas op ten Berg] decided to build just such a device for his computer, usi\u2026",
-     "published": "2026-12-17T18:00:53+00:00",
-     "image": "https://hackaday.com/wp-content/uploads/2026/12/Noodstop-wordt-Music-Controller-met-hidden-features-15-1536x1152-1-e1797481055340.jpeg",
+     "summary": "Now that the ESP32 has given up its radio secrets and become a viable software defined radio (SDR) module, we\u2019ve been watching with great interest the projects it enables. This \u2026r\u2026",
+     "published": "2026-12-17T21:00:32+00:00",
+     "image": "https://hackaday.com/wp-content/uploads/2026/12/ESP32-S3-LTE-antenna.jpg",
      "kind": "article",
-     "id": "c2a3cbbdaccac5c4",
-     "first_seen": "2026-12-17T20:36:50.169159+00:00",
+     "id": "a5718eeee8ca76aa",
+     "first_seen": "2026-12-17T23:51:41.768134+00:00",
      "is_new": true
     },
     {
@@ -160,6 +160,18 @@
      "is_new": true
     },
     {
+     "title": "\"Meet Mango. Your very first pet!\"",
+     "url": "https://www.hackster.io/sharadhjyotsna007/meet-mango-your-very-first-pet-b2df12",
+     "source": "Hackster",
+     "summary": "Mango is a personal pet robot that is meant to teach responsibility before you take care of your very first real pet.",
+     "published": "2026-12-17T02:47:06+00:00",
+     "image": "https://hackster.imgix.net/uploads/attachments/2039712/_2tvcRTmrkg.blob",
+     "kind": "article",
+     "id": "4960720a3e593708",
+     "first_seen": "2026-12-17T23:51:41.768134+00:00",
+     "is_new": true
+    },
+    {
      "title": "Glowing Snowflake Ornament",
      "url": "https://learn.adafruit.com/glowing-snowflake-ornament",
      "source": "Adafruit",
@@ -169,18 +181,6 @@
      "kind": "article",
      "id": "eabe11be657335f5",
      "first_seen": "2026-12-17T20:36:50.169159+00:00",
-     "is_new": true
-    },
-    {
-     "title": "Project Pigeon",
-     "url": "https://www.hackster.io/roni-bandini/project-pigeon-401919",
-     "source": "Hackster",
-     "summary": "My NVR can't tell a person from a pigeon. So I built my own.",
-     "published": "2026-12-16T19:29:59+00:00",
-     "image": "https://hackster.imgix.net/uploads/attachments/2039297/_kh5n2dIEuN.blob",
-     "kind": "article",
-     "id": "ef34500321afd4f4",
-     "first_seen": "2026-12-17T01:16:24.064374+00:00",
      "is_new": true
     },
     {
@@ -203,7 +203,7 @@
    "kind": "goods",
    "lead_image": false,
    "row_detail": false,
-   "more": 1,
+   "more": 2,
    "items": [
     {
      "title": "Black Welterweight Broadleg Sweatpant",
