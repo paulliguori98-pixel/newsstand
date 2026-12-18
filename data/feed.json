@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T16:02:01.016827+00:00",
+ "generated_at": "2026-12-18T20:35:09.107757+00:00",
  "sections": [
   {
    "id": "almanac",
@@ -10,13 +10,13 @@
    "more": 0,
    "items": [
     {
-     "title": "Mostly Cloudy",
-     "phrase": "Mostly Cloudy all day.",
-     "detail": "It reaches 41\u00b0 today and falls to 26\u00b0 overnight. The sun is up from 7:22 until 4:22.",
+     "title": "Isolated Snow Showers",
+     "phrase": "A one-in-five chance of rain between 4pm and 5pm.",
+     "detail": "It reaches 38\u00b0 today and falls to 26\u00b0 overnight. The sun is up from 7:22 until 4:22.",
      "url": "https://forecast.weather.gov/MapClick.php?lat=43.08&lon=-73.78",
      "source": "Saratoga Springs",
-     "temp": 32,
-     "high": 41,
+     "temp": 37,
+     "high": 38,
      "low": 26,
      "sunrise": "7:22",
      "sunset": "4:22",
@@ -134,27 +134,39 @@
    "more": 0,
    "items": [
     {
-     "title": "Line Follower Uses Reinforcement Learning",
-     "url": "https://hackaday.com/2026/12/18/line-follower-uses-reinforcement-learning/",
+     "title": "Flippin\u2019 Awesome 50\u00d79 Display Only Needs 9 Solenoids and a Motor",
+     "url": "https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/",
      "source": "Hackaday",
-     "summary": "Line followers have been a popular project since the analog electronics days, through now in the digital era microcontrollers have largely taken the job over. Recently, [PeithonKi\u2026",
-     "published": "2026-12-18T12:00:28+00:00",
-     "image": "https://hackaday.com/wp-content/uploads/2026/12/My-Robot-Can-See-Only-ONE-Dot.-Can-It-Still-Drive_-_-Reinforcement-Learning-10-7-screenshot.png",
+     "summary": "Flip dot displays are great, but wiring up all those flip dots is a major PITA. What if you didn\u2019t have to? [griffotron] flips the whole idea of the electromechanical \u2026read more",
+     "published": "2026-12-18T19:30:00+00:00",
+     "image": "https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg",
      "kind": "article",
-     "id": "d89e68c08362b29f",
-     "first_seen": "2026-12-18T16:02:01.016827+00:00",
+     "id": "ebdebe1d5772f920",
+     "first_seen": "2026-12-18T20:35:09.107757+00:00",
      "is_new": true
     },
     {
-     "title": "Build a Private AI NVR with Frigate, Proxmox, and Coral",
-     "url": "https://www.hackster.io/fozman2/build-a-private-ai-nvr-with-frigate-proxmox-and-coral-d64916",
+     "title": "MerryMake Xmas Ring",
+     "url": "https://www.hackster.io/teamprof/merrymake-xmas-ring-79bd70",
      "source": "Hackster",
-     "summary": "Turn a small Proxmox host into a private, hardware-accelerated Frigate NVR using a Google Coral for fast local object detection.",
-     "published": "2026-12-18T08:01:00+00:00",
-     "image": "https://hackster.imgix.net/uploads/attachments/2039963/_dQyByQHyqa.blob",
+     "summary": "A countdown, a Christmas Day celebration and a Boxing Day gift in one ring",
+     "published": "2026-12-18T13:04:57+00:00",
+     "image": "https://hackster.imgix.net/uploads/attachments/2040104/_7TBMirrTg9.blob",
      "kind": "article",
-     "id": "b4423080d3a0e621",
-     "first_seen": "2026-12-18T16:02:01.016827+00:00",
+     "id": "1a39368f56c9d367",
+     "first_seen": "2026-12-18T20:35:09.107757+00:00",
+     "is_new": true
+    },
+    {
+     "title": "Right to Left, in Light: Arabic Meets an 8\u00d713 LED Matrix",
+     "url": "https://www.hackster.io/aula-jazmati/right-to-left-in-light-arabic-meets-an-8x13-led-matrix-7b603b",
+     "source": "Hackster",
+     "summary": "Type Arabic or English in your browser & watch it scroll across the Arduino UNO Q's built-in LED matrix. Made for World Arabic Language Day.",
+     "published": "2026-12-18T09:00:28+00:00",
+     "image": "https://hackster.imgix.net/uploads/attachments/2040137/arduino_uno_q_arabic_matrix_hackster_640(1)_grqXbr5LH1.gif",
+     "kind": "article",
+     "id": "e8d340ffc924b825",
+     "first_seen": "2026-12-18T20:35:09.107757+00:00",
      "is_new": true
     },
     {
@@ -166,18 +178,6 @@
      "image": "https://www.raspberrypi.com/app/uploads/2026/12/Tree-lit.jpg",
      "kind": "article",
      "id": "cde22bc27a59df14",
-     "first_seen": "2026-12-18T16:02:01.016827+00:00",
-     "is_new": true
-    },
-    {
-     "title": "Animated OLED Robot Eyes with Arduino, ESP32 & Python",
-     "url": "https://www.hackster.io/intellar/animated-oled-robot-eyes-with-arduino-esp32-python-6649e7",
-     "source": "Hackster",
-     "summary": "Lightweight procedural OLED eyes for Arduino & ESP32. 8 animations, U8g2/Adafruit GFX support, and Python USB serial control\u2014zero bitmaps.",
-     "published": "2026-12-17T22:09:35+00:00",
-     "image": "https://hackster.imgix.net/uploads/attachments/2039767/_9dLsg2E5VM.blob",
-     "kind": "article",
-     "id": "bfc96cf1cd41fcf8",
      "first_seen": "2026-12-18T16:02:01.016827+00:00",
      "is_new": true
     },
@@ -213,6 +213,18 @@
      "kind": "product",
      "id": "87b5f790615c5dff",
      "first_seen": "2026-12-18T16:02:01.016827+00:00",
+     "is_new": true
+    },
+    {
+     "title": "Oatmeal Nailhead Pacific Twill Flannel One Pocket Shirt",
+     "url": "https://www.buckmason.com/products/oatmeal-nailhead-pacific-twill-flannel-one-pocket-shirt",
+     "source": "Buck Mason",
+     "image": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/x_d3fc3593-cf4a-46bc-8278-28c1b5e52531.jpg?v=1796837753",
+     "price": "$158",
+     "published": "2026-07-10T20:21:54+00:00",
+     "kind": "product",
+     "id": "66a97a687e00e1b3",
+     "first_seen": "2026-12-18T20:35:09.107757+00:00",
      "is_new": true
     }
    ]
