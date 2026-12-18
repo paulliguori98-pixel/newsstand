@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T20:35:09.107757+00:00",
+ "generated_at": "2026-12-18T23:52:26.997806+00:00",
  "sections": [
   {
    "id": "almanac",
@@ -11,12 +11,12 @@
    "items": [
     {
      "title": "Isolated Snow Showers",
-     "phrase": "A one-in-five chance of rain between 4pm and 5pm.",
-     "detail": "It reaches 38\u00b0 today and falls to 26\u00b0 overnight. The sun is up from 7:22 until 4:22.",
+     "phrase": "Isolated Snow Showers all day.",
+     "detail": "It reaches 36\u00b0 today and falls to 26\u00b0 overnight. The sun is up from 7:22 until 4:22.",
      "url": "https://forecast.weather.gov/MapClick.php?lat=43.08&lon=-73.78",
      "source": "Saratoga Springs",
-     "temp": 37,
-     "high": 38,
+     "temp": 33,
+     "high": 36,
      "low": 26,
      "sunrise": "7:22",
      "sunset": "4:22",
@@ -58,6 +58,38 @@
    "more": 0,
    "items": [
     {
+     "title": "Democrats\u2019 First 100-Hour To-Do List: Medicaid, Iran and Tariffs",
+     "url": "https://www.nytimes.com/2026/12/18/us/politics/democrats-congress-agenda.html",
+     "source": "New York Times",
+     "summary": "Representative Hakeem Jeffries, the incoming speaker, said his party\u2019s first three bills will roll back Medicaid cuts, repeal President Trump\u2019s tariffs and direct him to end the w\u2026",
+     "published": "2026-12-18T23:08:19+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-dems-ptwj/18dc-dems-ptwj-mediumSquareAt3X.jpg",
+     "kind": "article",
+     "id": "06eba8bb95ab9d18",
+     "first_seen": "2026-12-18T23:52:26.997806+00:00",
+     "is_new": true,
+     "corroboration": 1,
+     "also_in": [],
+     "boosted": true,
+     "score": 4
+    },
+    {
+     "title": "Warning of \u2018Revolution,\u2019 Vance Tests Populist Themes With an Eye on 2028",
+     "url": "https://www.nytimes.com/2026/12/18/us/politics/vance-populism-economy.html",
+     "source": "New York Times",
+     "summary": "In challenging conservative orthodoxy, the vice president has prompted a ferocious debate inside his party over what it means to be a Republican as President Trump begins heading \u2026",
+     "published": "2026-12-18T17:27:15+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-vance-top-tqbk/18dc-vance-top-tqbk-mediumSquareAt3X.jpg",
+     "kind": "article",
+     "id": "cd278294bd30bd51",
+     "first_seen": "2026-12-18T23:52:26.997806+00:00",
+     "is_new": true,
+     "corroboration": 1,
+     "also_in": [],
+     "boosted": true,
+     "score": 4
+    },
+    {
      "title": "Soaring health costs are splitting up some couples' insurance coverage",
      "url": "https://www.axios.com/2026/12/18/health-coverage-cuts-spouses",
      "source": "Axios",
@@ -88,40 +120,6 @@
      "also_in": [],
      "boosted": true,
      "score": 4
-    },
-    {
-     "title": "Scoop: Trump hires \"true MAGA warrior\" Caroline Wren",
-     "url": "https://www.axios.com/2026/12/17/scoop-trump-hires-true-maga-warrior-caroline-wren",
-     "source": "Axios",
-     "summary": "President Trump is beefing up his senior White House staff by hiring longtime MAGA loyalist Caroline Wren as a top assistant, two sources told Axios Thursday.Why it matters: As as\u2026",
-     "published": "2026-12-17T20:55:34+00:00",
-     "image": "https://images.axios.com/8jLe61VY4zW3tHhwfOjg-pqNsZU=/0x0:3000x1688/1366x768/2026/12/17/1797539526232.jpeg",
-     "kind": "article",
-     "id": "a576a366ec880e45",
-     "first_seen": "2026-12-17T23:51:41.768134+00:00",
-     "is_new": true,
-     "corroboration": 1,
-     "also_in": [],
-     "boosted": true,
-     "score": 4
-    },
-    {
-     "title": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
-     "url": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
-     "source": "NPR",
-     "summary": "Congress voted to override a veto and pass a bill to compel the release of more Epstein documents. And, Luigi Mangione could face life in prison for the killing of Brian Thompson.",
-     "published": "2026-12-18T12:24:39+00:00",
-     "image": null,
-     "kind": "article",
-     "id": "af581b936312678b",
-     "first_seen": "2026-12-18T16:02:01.016827+00:00",
-     "is_new": true,
-     "corroboration": 2,
-     "also_in": [
-      "Axios"
-     ],
-     "boosted": false,
-     "score": 2
     }
    ]
   },
@@ -133,6 +131,18 @@
    "row_detail": true,
    "more": 0,
    "items": [
+    {
+     "title": "XO4 Basic Machine",
+     "url": "https://www.hackster.io/voske65/xo4-basic-machine-995b73",
+     "source": "Hackster",
+     "summary": "Create you Basic Machine in a 10Kle FPGA using MachXO4 and Lattice Prompt",
+     "published": "2026-12-18T19:38:45+00:00",
+     "image": "https://hackster.imgix.net/uploads/attachments/2040210/_cP8ldLpseA.blob",
+     "kind": "article",
+     "id": "184c17c693a9e8f6",
+     "first_seen": "2026-12-18T23:52:26.997806+00:00",
+     "is_new": true
+    },
     {
      "title": "Flippin\u2019 Awesome 50\u00d79 Display Only Needs 9 Solenoids and a Motor",
      "url": "https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/",
@@ -146,27 +156,15 @@
      "is_new": true
     },
     {
-     "title": "MerryMake Xmas Ring",
-     "url": "https://www.hackster.io/teamprof/merrymake-xmas-ring-79bd70",
+     "title": "This video player has a bigger screen",
+     "url": "https://www.hackster.io/dsnindustries/this-video-player-has-a-bigger-screen-8f1880",
      "source": "Hackster",
-     "summary": "A countdown, a Christmas Day celebration and a Boxing Day gift in one ring",
-     "published": "2026-12-18T13:04:57+00:00",
-     "image": "https://hackster.imgix.net/uploads/attachments/2040104/_7TBMirrTg9.blob",
+     "summary": "I was rebuild my old video player project. I switched screen from st7789 to ILI9341. Now it has bigger screen and smooth video playback",
+     "published": "2026-12-18T17:22:03+00:00",
+     "image": "https://hackster.imgix.net/uploads/attachments/2040184/_3MES2JCTtp.blob",
      "kind": "article",
-     "id": "1a39368f56c9d367",
-     "first_seen": "2026-12-18T20:35:09.107757+00:00",
-     "is_new": true
-    },
-    {
-     "title": "Right to Left, in Light: Arabic Meets an 8\u00d713 LED Matrix",
-     "url": "https://www.hackster.io/aula-jazmati/right-to-left-in-light-arabic-meets-an-8x13-led-matrix-7b603b",
-     "source": "Hackster",
-     "summary": "Type Arabic or English in your browser & watch it scroll across the Arduino UNO Q's built-in LED matrix. Made for World Arabic Language Day.",
-     "published": "2026-12-18T09:00:28+00:00",
-     "image": "https://hackster.imgix.net/uploads/attachments/2040137/arduino_uno_q_arabic_matrix_hackster_640(1)_grqXbr5LH1.gif",
-     "kind": "article",
-     "id": "e8d340ffc924b825",
-     "first_seen": "2026-12-18T20:35:09.107757+00:00",
+     "id": "36d88125ca4ddd95",
+     "first_seen": "2026-12-18T23:52:26.997806+00:00",
      "is_new": true
     },
     {
@@ -273,6 +271,22 @@
      "score": 3
     },
     {
+     "title": "More Holiday Shopping!",
+     "url": "https://www.putthison.com/more-holiday-shopping/",
+     "source": "Put This On",
+     "summary": "Hi everyone, it\u2019s your Shopkeeper Brynna. We may be past the deadlines for standard shipping but that doesn\u2019t mean you... The post More Holiday Shopping! appeared first on Put Thi\u2026",
+     "published": "2026-12-18T23:14:22+00:00",
+     "image": null,
+     "kind": "article",
+     "id": "61e786fc665d2595",
+     "first_seen": "2026-12-18T23:52:26.997806+00:00",
+     "is_new": true,
+     "corroboration": 1,
+     "also_in": [],
+     "boosted": false,
+     "score": 1
+    },
+    {
      "title": "A guide to the best belt brands",
      "url": "https://www.permanentstyle.com/2026/12/a-guide-to-the-best-belt-brands.html",
      "source": "Permanent Style",
@@ -282,22 +296,6 @@
      "kind": "article",
      "id": "79811dd7223da46a",
      "first_seen": "2026-12-18T16:02:01.016827+00:00",
-     "is_new": true,
-     "corroboration": 1,
-     "also_in": [],
-     "boosted": false,
-     "score": 1
-    },
-    {
-     "title": "The Gift Guide for Procrastinators",
-     "url": "https://www.acl.news/p/the-gift-guide-for-procrastinators",
-     "source": "A Continuous Lean",
-     "summary": "One week, one day or one hour out, there\u2019s still a good answer. Plus, 20 stocking stuffer ideas.",
-     "published": "2026-12-16T17:57:31+00:00",
-     "image": "https://substackcdn.com/image/fetch/$s_!dw7I!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F64764579-32c8-4e2b-922b-51da27fa39ca_1024x685.jpeg",
-     "kind": "article",
-     "id": "a77e0345e70344c8",
-     "first_seen": "2026-12-16T19:46:12.565224+00:00",
      "is_new": true,
      "corroboration": 1,
      "also_in": [],
