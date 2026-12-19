@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T19:10:16.706157+00:00",
+ "generated_at": "2026-12-19T22:15:13.424315+00:00",
  "sections": [
   {
    "id": "almanac",
@@ -15,7 +15,7 @@
      "detail": "It reaches 37\u00b0 today and falls to 20\u00b0 overnight. The sun is up from 7:22 until 4:22.",
      "url": "https://forecast.weather.gov/MapClick.php?lat=43.08&lon=-73.78",
      "source": "Saratoga Springs",
-     "temp": 36,
+     "temp": 34,
      "high": 37,
      "low": 20,
      "sunrise": "7:22",
@@ -74,22 +74,6 @@
      "score": 4
     },
     {
-     "title": "Warning of \u2018Revolution,\u2019 Vance Tests Populist Themes With an Eye on 2028",
-     "url": "https://www.nytimes.com/2026/12/18/us/politics/vance-populism-economy.html",
-     "source": "New York Times",
-     "summary": "In challenging conservative orthodoxy, the vice president has prompted a ferocious debate inside his party over what it means to be a Republican as President Trump begins heading \u2026",
-     "published": "2026-12-18T17:27:15+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-vance-top-tqbk/18dc-vance-top-tqbk-mediumSquareAt3X.jpg",
-     "kind": "article",
-     "id": "cd278294bd30bd51",
-     "first_seen": "2026-12-18T23:52:26.997806+00:00",
-     "is_new": true,
-     "corroboration": 1,
-     "also_in": [],
-     "boosted": true,
-     "score": 4
-    },
-    {
      "title": "Soaring health costs are splitting up some couples' insurance coverage",
      "url": "https://www.axios.com/2026/12/18/health-coverage-cuts-spouses",
      "source": "Axios",
@@ -120,6 +104,25 @@
      "also_in": [],
      "boosted": true,
      "score": 4
+    },
+    {
+     "title": "At Luigi Mangione\u2019s Federal Sentencing, Two Families \u2018Destroyed\u2019 by a Killing",
+     "url": "https://www.nytimes.com/2026/12/19/nyregion/at-mangiones-federal-sentencing-two-families-destroyed-by-a-killing.html",
+     "source": "New York Times",
+     "summary": "Several family members of Brian Thompson, the slain health care executive, all spoke publicly for the first time of their loss in the courtroom hearing.",
+     "published": "2026-12-19T16:46:29+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19met-mangione-ztqm/19met-mangione-ztqm-mediumSquareAt3X.jpg",
+     "kind": "article",
+     "id": "9f26a669a1b00bf3",
+     "first_seen": "2026-12-19T15:19:59.378515+00:00",
+     "is_new": true,
+     "corroboration": 3,
+     "also_in": [
+      "Axios",
+      "WSJ"
+     ],
+     "boosted": false,
+     "score": 3
     }
    ]
   },
@@ -144,15 +147,15 @@
      "is_new": true
     },
     {
-     "title": "IoT-Based Fire Extinguisher Monitoring Using KiwisIoT",
-     "url": "https://www.hackster.io/harispidy07/iot-based-fire-extinguisher-monitoring-using-kiwisiot-182cc7",
+     "title": "Papier for Pebble: centering bitmap digits in C",
+     "url": "https://www.hackster.io/norulab/papier-for-pebble-centering-bitmap-digits-in-c-fe3f7a",
      "source": "Hackster",
-     "summary": "Fire extinguishers are essential safety equipment in offices, factories, schools, hospitals, warehouses, and commercial buildings.",
-     "published": "2026-12-19T12:08:31+00:00",
-     "image": "https://hackster.imgix.net/uploads/attachments/2040395/_L6iK5AZwsd.blob",
+     "summary": "Build a Pebble watch face that handles the jump from 9:59 to 10:00. Check the same digits on round and rectangular screens.",
+     "published": "2026-12-19T14:42:41+00:00",
+     "image": "https://hackster.imgix.net/uploads/attachments/2040481/_lUrAUJYFhy.blob",
      "kind": "article",
-     "id": "d1b9e0bb4f8a5863",
-     "first_seen": "2026-12-19T19:10:16.706157+00:00",
+     "id": "e7d1d483af6f91c4",
+     "first_seen": "2026-12-19T22:15:13.424315+00:00",
      "is_new": true
     },
     {
@@ -199,7 +202,7 @@
    "kind": "goods",
    "lead_image": false,
    "row_detail": false,
-   "more": 0,
+   "more": 1,
    "items": [
     {
      "title": "Hand-Stitched Cashmere-Lined Gloves in Chestnut Carpincho",
@@ -240,16 +243,15 @@
      "is_new": true
     },
     {
-     "title": "Tartan Merino Scarf in Grey Stewart",
-     "url": "https://shopmashburn.com/products/sid-mashburn-tartan-merino-scarf-grey-stewart-s81106",
-     "source": "Sid Mashburn",
-     "summary": "Sid Scarves",
-     "published": "2026-12-03T10:32:51-05:00",
-     "image": "https://cdn.shopify.com/s/files/1/0414/4532/6999/files/S81106_818.jpg?v=1796226089",
-     "price": "$95",
+     "title": "Brick Minicheck Pacific Twill Flannel One Pocket Shirt",
+     "url": "https://www.buckmason.com/products/brick-minicheck-pacific-twill-flannel-one-pocket-shirt",
+     "source": "Buck Mason",
+     "image": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM13366.1769_PACIFICTWILLFLANNELBDSHIRTBRICKMINICHECK_1.jpg?v=1793734825",
+     "price": "$158",
+     "published": "2026-07-10T20:21:51+00:00",
      "kind": "product",
-     "id": "e997d88248c022e5",
-     "first_seen": "2026-12-19T19:10:16.706157+00:00",
+     "id": "3f0d3703dc17ee5c",
+     "first_seen": "2026-12-19T22:15:13.424315+00:00",
      "is_new": true
     }
    ]
