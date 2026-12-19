@@ -9211,8 +9211,8 @@
   "url": "https://shopmashburn.com/products/sid-mashburn-printed-indian-bandana-natural-navy-gold-s81451",
   "source": "Sid Mashburn",
   "image": "https://cdn.shopify.com/s/files/1/0414/4532/6999/files/S81451_0012.jpg?v=1796395466",
-  "price": null,
-  "published": "2026-12-10T16:06:47+00:00",
+  "price": "$30",
+  "published": "2026-12-10T11:06:47-05:00",
   "first_seen": "2026-12-12T03:00:32.638679+00:00"
  },
  "3e5ef1956a55263c": {
@@ -9664,5 +9664,41 @@
   "price": "$158",
   "published": "2026-07-10T20:21:54+00:00",
   "first_seen": "2026-12-18T20:35:09.107757+00:00"
+ },
+ "ace1cae4350ae4aa": {
+  "title": "Hand-Stitched Cashmere-Lined Gloves in Chestnut Carpincho",
+  "url": "https://shopmashburn.com/products/sid-mashburn-hand-stitched-cashmere-lined-gloves-chestnut-peccary-s81064",
+  "source": "Sid Mashburn",
+  "image": "https://cdn.shopify.com/s/files/1/0414/4532/6999/files/S81064_0022.jpg?v=1797345457",
+  "price": "$350",
+  "published": "2026-12-17T12:43:41-05:00",
+  "first_seen": "2026-12-19T19:10:16.706157+00:00"
+ },
+ "0bab0a1718e3ee5f": {
+  "title": "Cashmere Gauze Scarf in Red",
+  "url": "https://shopmashburn.com/products/sid-mashburn-cashmere-gauze-scarf-red-s81100",
+  "source": "Sid Mashburn",
+  "image": "https://cdn.shopify.com/s/files/1/0414/4532/6999/files/S81100_40.jpg?v=1796225985",
+  "price": "$125",
+  "published": "2026-12-03T10:32:52-05:00",
+  "first_seen": "2026-12-19T19:10:16.706157+00:00"
+ },
+ "e997d88248c022e5": {
+  "title": "Tartan Merino Scarf in Grey Stewart",
+  "url": "https://shopmashburn.com/products/sid-mashburn-tartan-merino-scarf-grey-stewart-s81106",
+  "source": "Sid Mashburn",
+  "image": "https://cdn.shopify.com/s/files/1/0414/4532/6999/files/S81106_818.jpg?v=1796226089",
+  "price": "$95",
+  "published": "2026-12-03T10:32:51-05:00",
+  "first_seen": "2026-12-19T19:10:16.706157+00:00"
+ },
+ "a677815caa09360a": {
+  "title": "Rust / Brown Gun Club Pacific Twill Flannel One Pocket Shirt",
+  "url": "https://www.buckmason.com/products/rust-brown-gun-club-pacific-twill-flannel-one-pocket-shirt",
+  "source": "Buck Mason",
+  "image": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/PacificTwillFlannelBDShirt2.jpg?v=1792004831",
+  "price": "$158",
+  "published": "2026-07-10T20:21:52+00:00",
+  "first_seen": "2026-12-19T19:10:16.706157+00:00"
  }
 }
