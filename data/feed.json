@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T01:03:58.033642+00:00",
+ "generated_at": "2026-12-20T15:31:18.228422+00:00",
  "sections": [
   {
    "id": "almanac",
@@ -11,15 +11,15 @@
    "items": [
     {
      "title": "Mostly Cloudy",
-     "phrase": "Mostly Cloudy all day.",
-     "detail": "It reaches 35\u00b0 today and falls to 20\u00b0 overnight. The sun is up from 7:22 until 4:22.",
+     "phrase": "Rain is likely between 10pm and 3am.",
+     "detail": "It reaches 35\u00b0 today and falls to 29\u00b0 overnight. The sun is up from 7:23 until 4:23.",
      "url": "https://forecast.weather.gov/MapClick.php?lat=43.08&lon=-73.78",
      "source": "Saratoga Springs",
-     "temp": 27,
+     "temp": 28,
      "high": 35,
-     "low": 20,
-     "sunrise": "7:22",
-     "sunset": "4:22",
+     "low": 29,
+     "sunrise": "7:23",
+     "sunset": "4:23",
      "id": "bb806d72c86dcec1",
      "first_seen": "2026-08-19T17:11:19.569450+00:00",
      "is_new": false
@@ -45,7 +45,7 @@
      "kind": "garden",
      "id": "d802dc06744fbda3",
      "first_seen": "2026-12-16T04:38:24.101032+00:00",
-     "is_new": true
+     "is_new": false
     }
    ]
   },
@@ -57,6 +57,22 @@
    "row_detail": false,
    "more": 0,
    "items": [
+    {
+     "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+     "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+     "source": "NPR",
+     "summary": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
+     "published": "2026-12-20T14:12:40+00:00",
+     "image": null,
+     "kind": "article",
+     "id": "77f7a126462ee3a2",
+     "first_seen": "2026-12-20T15:31:18.228422+00:00",
+     "is_new": true,
+     "corroboration": 1,
+     "also_in": [],
+     "boosted": true,
+     "score": 4
+    },
     {
      "title": "17 states shrink amid Trump's immigration crackdown, the most since World War II",
      "url": "https://www.axios.com/2026/12/19/us-population-shrinks-wwii-immigration-states",
@@ -74,53 +90,38 @@
      "score": 4
     },
     {
-     "title": "Soaring health costs are splitting up some couples' insurance coverage",
-     "url": "https://www.axios.com/2026/12/18/health-coverage-cuts-spouses",
-     "source": "Axios",
-     "summary": "Big-name companies are breaking up couples' health insurance plans next year.The big picture: Corporations are grappling with year-after-year spikes in medical costs, which they s\u2026",
-     "published": "2026-12-18T14:27:45+00:00",
-     "image": "https://images.axios.com/DThrSuR88C4ERr5o0hsx-kvo6dg=/1366x768/smart/2024/07/22/203124-1721680284541.jpg",
+     "title": "Congress Approves Landmark College Sports Bill, Sending It to Trump",
+     "url": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html",
+     "source": "New York Times",
+     "summary": "The Senate passed the legislation, clearing it for President Trump\u2019s signature, in an effort to stem what lawmakers described as chaos in the world of college sports.",
+     "published": "2026-12-20T14:53:39+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/19/multimedia/00dc-collegesports-twvl/00dc-collegesports-twvl-mediumSquareAt3X.jpg",
      "kind": "article",
-     "id": "b79bf6a7b290af4e",
-     "first_seen": "2026-12-18T16:02:01.016827+00:00",
+     "id": "03e26187681a08e7",
+     "first_seen": "2026-12-20T15:31:18.228422+00:00",
      "is_new": true,
-     "corroboration": 1,
-     "also_in": [],
-     "boosted": true,
-     "score": 4
-    },
-    {
-     "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
-     "url": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
-     "source": "NPR",
-     "summary": "Secretary of State Marco Rubio issued an order that labeled a cohort of Somali refugees in the U.S. as a foreign policy threat. The move targets more than 4,400 Somali nationals f\u2026",
-     "published": "2026-12-19T21:00:36+00:00",
-     "image": null,
-     "kind": "article",
-     "id": "545d38e47f042f93",
-     "first_seen": "2026-12-19T22:15:13.424315+00:00",
-     "is_new": true,
-     "corroboration": 2,
+     "corroboration": 3,
      "also_in": [
-      "BBC"
+      "Axios",
+      "NPR"
      ],
      "boosted": false,
-     "score": 2
+     "score": 3
     },
     {
-     "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
-     "url": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
-     "source": "NPR",
-     "summary": "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women.",
-     "published": "2026-12-18T23:47:40+00:00",
-     "image": null,
+     "title": "Vance calls out hecklers as he's booed at conservative conference",
+     "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+     "published": "2026-12-20T15:29:13+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0dc/live/052d4110-fc6e-11f1-83aa-1be806eb3ef7.jpg",
      "kind": "article",
-     "id": "07d3f0b97438441a",
-     "first_seen": "2026-12-19T15:19:59.378515+00:00",
+     "id": "41b01f79cffce73d",
+     "first_seen": "2026-12-20T15:31:18.228422+00:00",
      "is_new": true,
      "corroboration": 2,
      "also_in": [
-      "Axios"
+      "New York Times"
      ],
      "boosted": false,
      "score": 2
@@ -136,39 +137,39 @@
    "more": 0,
    "items": [
     {
-     "title": "A Private, Self-Hosted 5G Network On Consumer Hardware",
-     "url": "https://hackaday.com/2026/12/19/a-private-self-hosted-5g-network-on-consumer-hardware/",
+     "title": "Nothing Jingles Like Bells You Make Yourself",
+     "url": "https://hackaday.com/2026/12/20/nothing-jingles-like-bells-you-make-yourself/",
      "source": "Hackaday",
-     "summary": "Over the last few decades, cellular networks have allowed a large percentage of humanity to have always-on access to the world\u2019s information. Generally, these networks are built a\u2026",
-     "published": "2026-12-20T00:00:30+00:00",
-     "image": "https://hackaday.com/wp-content/uploads/2026/12/private-5g-main.jpg",
+     "summary": "Here\u2019s a simple, totally analog holiday project to get your hands dirty with: making your own sleigh bells out of brass sheet, with hand tools. It\u2019s easier than it looks \u2026read more",
+     "published": "2026-12-20T09:00:26+00:00",
+     "image": "https://hackaday.com/wp-content/uploads/2026/12/making-jingle-bells.jpg",
      "kind": "article",
-     "id": "cf18782be973beaf",
-     "first_seen": "2026-12-20T01:03:58.033642+00:00",
+     "id": "058b3c52ec245b97",
+     "first_seen": "2026-12-20T15:31:18.228422+00:00",
      "is_new": true
     },
     {
-     "title": "NPU Games: Six AI Chips Give a Humanoid Its Eyes in a Dodge",
-     "url": "https://www.hackster.io/559865/npu-games-six-ai-chips-give-a-humanoid-its-eyes-in-a-dodge-aa19bc",
+     "title": "VISAR 2.0 \u2013 AI-Powered Autonomous Inspection Rover",
+     "url": "https://www.hackster.io/stonecoldsteveaustinaries39/visar-2-0-ai-powered-autonomous-inspection-rover-ba1b69",
      "source": "Hackster",
-     "summary": "Six AI chips run a humanoid's eyes and legs. With one camera each, all dodge alike; with as many as each chip reads, six cameras win.",
-     "published": "2026-12-19T17:06:50+00:00",
-     "image": "https://hackster.imgix.net/uploads/attachments/2040499/dodgeball-hackster-4x3_zmOXuCEk2h.gif",
+     "summary": "An AI-powered rover that detects, measures and classifies structural cracks in real time through an intelligent ground control station.",
+     "published": "2026-12-20T05:06:23+00:00",
+     "image": "https://hackster.imgix.net/uploads/attachments/2040762/_MTSFUZ40l0.blob",
      "kind": "article",
-     "id": "11cb95d1161f851d",
-     "first_seen": "2026-12-20T01:03:58.033642+00:00",
+     "id": "716789b7f56ef878",
+     "first_seen": "2026-12-20T15:31:18.228422+00:00",
      "is_new": true
     },
     {
-     "title": "Papier for Pebble: centering bitmap digits in C",
-     "url": "https://www.hackster.io/norulab/papier-for-pebble-centering-bitmap-digits-in-c-fe3f7a",
+     "title": "Empowering DUNE: AXI Multichannel DMA on KR260 - Petalinux",
+     "url": "https://www.hackster.io/fabioc9675/empowering-dune-axi-multichannel-dma-on-kr260-petalinux-08fda9",
      "source": "Hackster",
-     "summary": "Build a Pebble watch face that handles the jump from 9:59 to 10:00. Check the same digits on round and rectangular screens.",
-     "published": "2026-12-19T14:42:41+00:00",
-     "image": "https://hackster.imgix.net/uploads/attachments/2040481/_lUrAUJYFhy.blob",
+     "summary": "Eight PL data sources, one multichannel DMA, eight buffers in DDR, and a user-space C program that keeps them flowing at 200 MB/s",
+     "published": "2026-12-19T22:11:52+00:00",
+     "image": "https://hackster.imgix.net/uploads/attachments/2040637/_ogsf8yg46p.blob",
      "kind": "article",
-     "id": "e7d1d483af6f91c4",
-     "first_seen": "2026-12-19T22:15:13.424315+00:00",
+     "id": "1ea05b90cc70bbe5",
+     "first_seen": "2026-12-20T15:31:18.228422+00:00",
      "is_new": true
     },
     {
@@ -204,7 +205,33 @@
    "lead_image": false,
    "row_detail": false,
    "more": 0,
-   "items": []
+   "items": [
+    {
+     "title": "Cashmere Gauze Scarf in Charcoal",
+     "url": "https://shopmashburn.com/products/sid-mashburn-cashmere-gauze-scarf-charcoal-s81103",
+     "source": "Sid Mashburn",
+     "summary": "Sid Scarves",
+     "published": "2026-12-03T10:32:52-05:00",
+     "image": "https://cdn.shopify.com/s/files/1/0414/4532/6999/files/S81103_13.jpg?v=1796226039",
+     "price": "$125",
+     "kind": "product",
+     "id": "fa7376efa33f343e",
+     "first_seen": "2026-12-20T15:31:18.228422+00:00",
+     "is_new": true
+    },
+    {
+     "title": "High Desert Shadow Plaid Pacific Twill Flannel One Pocket Shirt",
+     "url": "https://www.buckmason.com/products/high-desert-shadow-plaid-pacific-twill-flannel-one-pocket-shirt",
+     "source": "Buck Mason",
+     "image": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM13366.1767_PACIFICTWILLFLANNELBDSHIRTHIGHDESERTSHADOWPLAID_1.jpg?v=1791311471",
+     "price": "$158",
+     "published": "2026-07-10T20:21:50+00:00",
+     "kind": "product",
+     "id": "91cff6e27bfe7f7d",
+     "first_seen": "2026-12-20T15:31:18.228422+00:00",
+     "is_new": true
+    }
+   ]
   },
   {
    "id": "dispatches",
