@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T15:31:18.228422+00:00",
+ "generated_at": "2026-12-20T19:33:59.844257+00:00",
  "sections": [
   {
    "id": "almanac",
@@ -10,14 +10,14 @@
    "more": 0,
    "items": [
     {
-     "title": "Mostly Cloudy",
-     "phrase": "Rain is likely between 10pm and 3am.",
-     "detail": "It reaches 35\u00b0 today and falls to 29\u00b0 overnight. The sun is up from 7:23 until 4:23.",
+     "title": "Partly Sunny",
+     "phrase": "Rain is near certain between 12am and 5am.",
+     "detail": "It reaches 35\u00b0 today and falls to 28\u00b0 overnight. The sun is up from 7:23 until 4:23.",
      "url": "https://forecast.weather.gov/MapClick.php?lat=43.08&lon=-73.78",
      "source": "Saratoga Springs",
-     "temp": 28,
+     "temp": 34,
      "high": 35,
-     "low": 29,
+     "low": 28,
      "sunrise": "7:23",
      "sunset": "4:23",
      "id": "bb806d72c86dcec1",
@@ -58,6 +58,22 @@
    "more": 0,
    "items": [
     {
+     "title": "Axios interview: Sen. Elissa Slotkin warns of cyber 9/11, prods Congress to act",
+     "url": "https://www.axios.com/2026/12/20/elissa-slotkin-ai-911-congress-regulation",
+     "source": "Axios",
+     "summary": "Sen. Elissa Slotkin (D-Mich.), a former CIA analyst who'll be front and center in Washington's great AI debate when Democrats take control of Congress in 14 days, tells me America\u2026",
+     "published": "2026-12-20T16:02:21+00:00",
+     "image": "https://images.axios.com/-U5VVUPz_xR6G-iMWkqrvn3VMvI=/0x0:1920x1080/1366x768/2026/12/20/1797781727813.jpg",
+     "kind": "article",
+     "id": "720f7664409c0fb8",
+     "first_seen": "2026-12-20T19:33:59.844257+00:00",
+     "is_new": true,
+     "corroboration": 1,
+     "also_in": [],
+     "boosted": true,
+     "score": 4
+    },
+    {
      "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
      "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
      "source": "NPR",
@@ -90,38 +106,19 @@
      "score": 4
     },
     {
-     "title": "Congress Approves Landmark College Sports Bill, Sending It to Trump",
-     "url": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html",
-     "source": "New York Times",
-     "summary": "The Senate passed the legislation, clearing it for President Trump\u2019s signature, in an effort to stem what lawmakers described as chaos in the world of college sports.",
-     "published": "2026-12-20T14:53:39+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/19/multimedia/00dc-collegesports-twvl/00dc-collegesports-twvl-mediumSquareAt3X.jpg",
-     "kind": "article",
-     "id": "03e26187681a08e7",
-     "first_seen": "2026-12-20T15:31:18.228422+00:00",
-     "is_new": true,
-     "corroboration": 3,
-     "also_in": [
-      "Axios",
-      "NPR"
-     ],
-     "boosted": false,
-     "score": 3
-    },
-    {
-     "title": "Vance calls out hecklers as he's booed at conservative conference",
-     "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+     "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+     "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
      "source": "BBC",
-     "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
-     "published": "2026-12-20T15:29:13+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0dc/live/052d4110-fc6e-11f1-83aa-1be806eb3ef7.jpg",
+     "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+     "published": "2026-12-20T17:57:08+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
      "kind": "article",
-     "id": "41b01f79cffce73d",
+     "id": "0f99f101285dc624",
      "first_seen": "2026-12-20T15:31:18.228422+00:00",
      "is_new": true,
      "corroboration": 2,
      "also_in": [
-      "New York Times"
+      "NPR"
      ],
      "boosted": false,
      "score": 2
@@ -137,15 +134,27 @@
    "more": 0,
    "items": [
     {
-     "title": "Nothing Jingles Like Bells You Make Yourself",
-     "url": "https://hackaday.com/2026/12/20/nothing-jingles-like-bells-you-make-yourself/",
+     "title": "A Web Browser From Scratch, In 6000 Lines Of C",
+     "url": "https://hackaday.com/2026/12/20/a-web-browser-from-scratch-in-6000-lines-of-c/",
      "source": "Hackaday",
-     "summary": "Here\u2019s a simple, totally analog holiday project to get your hands dirty with: making your own sleigh bells out of brass sheet, with hand tools. It\u2019s easier than it looks \u2026read more",
-     "published": "2026-12-20T09:00:26+00:00",
-     "image": "https://hackaday.com/wp-content/uploads/2026/12/making-jingle-bells.jpg",
+     "summary": "It\u2019s a sad indictment of 2026 that when we see a seemingly impressive piece of work, our first instinct is to check to see how much it owes to an \u2026read more",
+     "published": "2026-12-20T18:00:11+00:00",
+     "image": "https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg",
      "kind": "article",
-     "id": "058b3c52ec245b97",
-     "first_seen": "2026-12-20T15:31:18.228422+00:00",
+     "id": "cea1709000fa38b4",
+     "first_seen": "2026-12-20T19:33:59.844257+00:00",
+     "is_new": true
+    },
+    {
+     "title": "Environmental-station",
+     "url": "https://www.hackster.io/maaz-shaikh/environmental-station-f850d6",
+     "source": "Hackster",
+     "summary": "Zephyr firmware for Nordic nRF7002DK and nRF9160DK that reads temperature, humidity, pressure and VOC/NOx gas levels.",
+     "published": "2026-12-20T09:37:58+00:00",
+     "image": "https://hackster.imgix.net/uploads/attachments/2040828/_N8vfyAnzfc.blob",
+     "kind": "article",
+     "id": "75010c18500da49f",
+     "first_seen": "2026-12-20T19:33:59.844257+00:00",
      "is_new": true
     },
     {
@@ -157,18 +166,6 @@
      "image": "https://hackster.imgix.net/uploads/attachments/2040762/_MTSFUZ40l0.blob",
      "kind": "article",
      "id": "716789b7f56ef878",
-     "first_seen": "2026-12-20T15:31:18.228422+00:00",
-     "is_new": true
-    },
-    {
-     "title": "Empowering DUNE: AXI Multichannel DMA on KR260 - Petalinux",
-     "url": "https://www.hackster.io/fabioc9675/empowering-dune-axi-multichannel-dma-on-kr260-petalinux-08fda9",
-     "source": "Hackster",
-     "summary": "Eight PL data sources, one multichannel DMA, eight buffers in DDR, and a user-space C program that keeps them flowing at 200 MB/s",
-     "published": "2026-12-19T22:11:52+00:00",
-     "image": "https://hackster.imgix.net/uploads/attachments/2040637/_ogsf8yg46p.blob",
-     "kind": "article",
-     "id": "1ea05b90cc70bbe5",
      "first_seen": "2026-12-20T15:31:18.228422+00:00",
      "is_new": true
     },
@@ -277,6 +274,22 @@
      "score": 3
     },
     {
+     "title": "Logbook No.08",
+     "url": "https://www.thisnicelife.com/p/logbook-no08",
+     "source": "This Nice Life",
+     "summary": "A Los Angeles Interlude, New Snowboard Picks, Best Newsletters I Read This Week and a cocktail for the season.",
+     "published": "2026-12-20T17:30:44+00:00",
+     "image": "https://substackcdn.com/image/fetch/$s_!8mLH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F13d69100-b433-42d7-adb4-31ee2c2128cd_4032x2688.jpeg",
+     "kind": "article",
+     "id": "1ed158ecad01607b",
+     "first_seen": "2026-12-20T19:33:59.844257+00:00",
+     "is_new": true,
+     "corroboration": 1,
+     "also_in": [],
+     "boosted": false,
+     "score": 1
+    },
+    {
      "title": "More Holiday Shopping!",
      "url": "https://www.putthison.com/more-holiday-shopping/",
      "source": "Put This On",
@@ -286,22 +299,6 @@
      "kind": "article",
      "id": "61e786fc665d2595",
      "first_seen": "2026-12-18T23:52:26.997806+00:00",
-     "is_new": true,
-     "corroboration": 1,
-     "also_in": [],
-     "boosted": false,
-     "score": 1
-    },
-    {
-     "title": "A guide to the best belt brands",
-     "url": "https://www.permanentstyle.com/2026/12/a-guide-to-the-best-belt-brands.html",
-     "source": "Permanent Style",
-     "summary": "Last week, we did an in-depth article on what makes quality in a belt , so readers know what they\u2019re buying. We were aware, though, that throughout what everyone would be thinking\u2026",
-     "published": "2026-12-18T09:00:38+00:00",
-     "image": "https://www.permanentstyle.com/wp-content/uploads/2026/12/BELT-SHOTS-1-1000x1250-1.jpg",
-     "kind": "article",
-     "id": "79811dd7223da46a",
-     "first_seen": "2026-12-18T16:02:01.016827+00:00",
      "is_new": true,
      "corroboration": 1,
      "also_in": [],
