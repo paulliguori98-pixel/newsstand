@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T19:33:59.844257+00:00",
+ "generated_at": "2026-12-20T22:47:00.471831+00:00",
  "sections": [
   {
    "id": "almanac",
@@ -134,15 +134,15 @@
    "more": 0,
    "items": [
     {
-     "title": "A Web Browser From Scratch, In 6000 Lines Of C",
-     "url": "https://hackaday.com/2026/12/20/a-web-browser-from-scratch-in-6000-lines-of-c/",
+     "title": "Camera Lens Changes Shape to Adjust Focus",
+     "url": "https://hackaday.com/2026/12/20/camera-lens-changes-shape-to-adjust-focus/",
      "source": "Hackaday",
-     "summary": "It\u2019s a sad indictment of 2026 that when we see a seemingly impressive piece of work, our first instinct is to check to see how much it owes to an \u2026read more",
-     "published": "2026-12-20T18:00:11+00:00",
-     "image": "https://hackaday.com/wp-content/uploads/2026/12/santra-browser-featured.jpg",
+     "summary": "The human eye is a remarkable piece of optical equipment, accomplishing with two organic lenses what generally takes a camera lens four or more precision-made elements to achieve.\u2026",
+     "published": "2026-12-20T21:00:56+00:00",
+     "image": "https://hackaday.com/wp-content/uploads/2026/12/deforming_lens.png",
      "kind": "article",
-     "id": "cea1709000fa38b4",
-     "first_seen": "2026-12-20T19:33:59.844257+00:00",
+     "id": "af3f23f6394eaba8",
+     "first_seen": "2026-12-20T22:47:00.471831+00:00",
      "is_new": true
     },
     {
@@ -226,6 +226,19 @@
      "kind": "product",
      "id": "91cff6e27bfe7f7d",
      "first_seen": "2026-12-20T15:31:18.228422+00:00",
+     "is_new": true
+    },
+    {
+     "title": "Handmade Sherpa-Lined Gloves in Espresso Brown Suede",
+     "url": "https://shopmashburn.com/products/sid-mashburn-handmade-sherpa-lined-gloves-espresso-brown-suede-s81062",
+     "source": "Sid Mashburn",
+     "summary": "Sid Gloves",
+     "published": "2026-12-03T10:32:52-05:00",
+     "image": "https://cdn.shopify.com/s/files/1/0414/4532/6999/files/S81062-6.jpg?v=1796225922",
+     "price": "$195",
+     "kind": "product",
+     "id": "6ccfad6c388a5447",
+     "first_seen": "2026-12-20T22:47:00.471831+00:00",
      "is_new": true
     }
    ]
