@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T22:47:00.471831+00:00",
+ "generated_at": "2026-12-21T01:47:46.610475+00:00",
  "sections": [
   {
    "id": "almanac",
@@ -10,14 +10,14 @@
    "more": 0,
    "items": [
     {
-     "title": "Partly Sunny",
-     "phrase": "Rain is near certain between 12am and 5am.",
-     "detail": "It reaches 35\u00b0 today and falls to 28\u00b0 overnight. The sun is up from 7:23 until 4:23.",
+     "title": "Mostly Cloudy",
+     "phrase": "Rain is near certain between 12am and 1pm.",
+     "detail": "It reaches 42\u00b0 today and falls to 27\u00b0 overnight. The sun is up from 7:23 until 4:23.",
      "url": "https://forecast.weather.gov/MapClick.php?lat=43.08&lon=-73.78",
      "source": "Saratoga Springs",
-     "temp": 34,
-     "high": 35,
-     "low": 28,
+     "temp": 27,
+     "high": 42,
+     "low": 27,
      "sunrise": "7:23",
      "sunset": "4:23",
      "id": "bb806d72c86dcec1",
@@ -58,6 +58,38 @@
    "more": 0,
    "items": [
     {
+     "title": "Asian Equities Rise Amid Improved Sentiment Toward Artificial Intelligence",
+     "url": "https://www.wsj.com/finance/stocks/asian-equities-rise-amid-improved-sentiment-toward-artificial-intelligence-1c3b1afd?mod=rss_markets_main",
+     "source": "WSJ",
+     "summary": "Asian equities advanced early Monday amid improved investor sentiment toward artificial intelligence.",
+     "published": "2026-12-21T01:40:00+00:00",
+     "image": "https://images.wsj.net/im-98798504",
+     "kind": "article",
+     "id": "8244e403fe06ba3e",
+     "first_seen": "2026-12-21T01:47:46.610475+00:00",
+     "is_new": true,
+     "corroboration": 1,
+     "also_in": [],
+     "boosted": true,
+     "score": 4
+    },
+    {
+     "title": "Trump Officials Celebrate Immigrant Exodus With an Eye Toward Accelerating It",
+     "url": "https://www.nytimes.com/2026/12/20/us/trump-immigration-economy.html",
+     "source": "New York Times",
+     "summary": "Officials including the White House chief of staff Stephen Miller exulted in news that more people had left the United States than arrived because of the recent immigration crackd\u2026",
+     "published": "2026-12-21T01:10:52+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20dc-immig-census-fhbp/20dc-immig-census-fhbp-mediumSquareAt3X.jpg",
+     "kind": "article",
+     "id": "297fe238957b0527",
+     "first_seen": "2026-12-21T01:47:46.610475+00:00",
+     "is_new": true,
+     "corroboration": 1,
+     "also_in": [],
+     "boosted": true,
+     "score": 4
+    },
+    {
      "title": "Axios interview: Sen. Elissa Slotkin warns of cyber 9/11, prods Congress to act",
      "url": "https://www.axios.com/2026/12/20/elissa-slotkin-ai-911-congress-regulation",
      "source": "Axios",
@@ -88,40 +120,6 @@
      "also_in": [],
      "boosted": true,
      "score": 4
-    },
-    {
-     "title": "17 states shrink amid Trump's immigration crackdown, the most since World War II",
-     "url": "https://www.axios.com/2026/12/19/us-population-shrinks-wwii-immigration-states",
-     "source": "Axios",
-     "summary": "Data: Census Bureau's Vintage 2026 population estimates; Chart: Russell Contreras/AxiosMore states lost residents in 2026 than in any year since World War II as more people left t\u2026",
-     "published": "2026-12-19T11:30:06+00:00",
-     "image": "https://graphics.axios.com/hermesv2/2026-12-17-1232-top-5-states/fallbacks/2026-12-17-1232-top-5-states-fallback.png",
-     "kind": "article",
-     "id": "9f8deffb94d00037",
-     "first_seen": "2026-12-19T15:19:59.378515+00:00",
-     "is_new": true,
-     "corroboration": 1,
-     "also_in": [],
-     "boosted": true,
-     "score": 4
-    },
-    {
-     "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-     "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-     "published": "2026-12-20T17:57:08+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
-     "kind": "article",
-     "id": "0f99f101285dc624",
-     "first_seen": "2026-12-20T15:31:18.228422+00:00",
-     "is_new": true,
-     "corroboration": 2,
-     "also_in": [
-      "NPR"
-     ],
-     "boosted": false,
-     "score": 2
     }
    ]
   },
@@ -146,6 +144,18 @@
      "is_new": true
     },
     {
+     "title": "I Love GENOA Pure 70s THT Animated LED Matrix Sign (No MCU!)",
+     "url": "https://www.hackster.io/green-bms/i-love-genoa-pure-70s-tht-animated-led-matrix-sign-no-mcu-051fd6",
+     "source": "Hackster",
+     "summary": "No-code 70s THT LED matrix sign (NE555 + 74HC595): customizable 5-letter words, per-matrix dimmers, USB-safe & great soldering practice kit.",
+     "published": "2026-12-20T18:25:33+00:00",
+     "image": "https://hackster.imgix.net/uploads/attachments/2040962/_WNyIczFX2p.blob",
+     "kind": "article",
+     "id": "b7b8695e538d4fcc",
+     "first_seen": "2026-12-21T01:47:46.610475+00:00",
+     "is_new": true
+    },
+    {
      "title": "Environmental-station",
      "url": "https://www.hackster.io/maaz-shaikh/environmental-station-f850d6",
      "source": "Hackster",
@@ -155,18 +165,6 @@
      "kind": "article",
      "id": "75010c18500da49f",
      "first_seen": "2026-12-20T19:33:59.844257+00:00",
-     "is_new": true
-    },
-    {
-     "title": "VISAR 2.0 \u2013 AI-Powered Autonomous Inspection Rover",
-     "url": "https://www.hackster.io/stonecoldsteveaustinaries39/visar-2-0-ai-powered-autonomous-inspection-rover-ba1b69",
-     "source": "Hackster",
-     "summary": "An AI-powered rover that detects, measures and classifies structural cracks in real time through an intelligent ground control station.",
-     "published": "2026-12-20T05:06:23+00:00",
-     "image": "https://hackster.imgix.net/uploads/attachments/2040762/_MTSFUZ40l0.blob",
-     "kind": "article",
-     "id": "716789b7f56ef878",
-     "first_seen": "2026-12-20T15:31:18.228422+00:00",
      "is_new": true
     },
     {
@@ -204,41 +202,15 @@
    "more": 0,
    "items": [
     {
-     "title": "Cashmere Gauze Scarf in Charcoal",
-     "url": "https://shopmashburn.com/products/sid-mashburn-cashmere-gauze-scarf-charcoal-s81103",
-     "source": "Sid Mashburn",
-     "summary": "Sid Scarves",
-     "published": "2026-12-03T10:32:52-05:00",
-     "image": "https://cdn.shopify.com/s/files/1/0414/4532/6999/files/S81103_13.jpg?v=1796226039",
-     "price": "$125",
-     "kind": "product",
-     "id": "fa7376efa33f343e",
-     "first_seen": "2026-12-20T15:31:18.228422+00:00",
-     "is_new": true
-    },
-    {
-     "title": "High Desert Shadow Plaid Pacific Twill Flannel One Pocket Shirt",
-     "url": "https://www.buckmason.com/products/high-desert-shadow-plaid-pacific-twill-flannel-one-pocket-shirt",
+     "title": "M093 Japanese Loomstate Selvedge Full Saddle Jean",
+     "url": "https://www.buckmason.com/products/m093-japanese-loomstate-selvedge-full-saddle-jean",
      "source": "Buck Mason",
-     "image": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM13366.1767_PACIFICTWILLFLANNELBDSHIRTHIGHDESERTSHADOWPLAID_1.jpg?v=1791311471",
-     "price": "$158",
-     "published": "2026-07-10T20:21:50+00:00",
+     "image": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM12126.789_JAPANESELOOMSTATESELVEDGEFULLSADDLEJEANM093_1.jpg?v=1796060721",
+     "price": "$278",
+     "published": "2026-07-10T20:21:45+00:00",
      "kind": "product",
-     "id": "91cff6e27bfe7f7d",
-     "first_seen": "2026-12-20T15:31:18.228422+00:00",
-     "is_new": true
-    },
-    {
-     "title": "Handmade Sherpa-Lined Gloves in Espresso Brown Suede",
-     "url": "https://shopmashburn.com/products/sid-mashburn-handmade-sherpa-lined-gloves-espresso-brown-suede-s81062",
-     "source": "Sid Mashburn",
-     "summary": "Sid Gloves",
-     "published": "2026-12-03T10:32:52-05:00",
-     "image": "https://cdn.shopify.com/s/files/1/0414/4532/6999/files/S81062-6.jpg?v=1796225922",
-     "price": "$195",
-     "kind": "product",
-     "id": "6ccfad6c388a5447",
-     "first_seen": "2026-12-20T22:47:00.471831+00:00",
+     "id": "4d08b024fa0fc40f",
+     "first_seen": "2026-12-21T01:47:46.610475+00:00",
      "is_new": true
     }
    ]
@@ -261,7 +233,7 @@
      "kind": "article",
      "id": "73b942510e463405",
      "first_seen": "2026-12-17T01:16:24.064374+00:00",
-     "is_new": true,
+     "is_new": false,
      "corroboration": 1,
      "also_in": [],
      "boosted": true,
