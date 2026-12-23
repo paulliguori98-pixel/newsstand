@@ -1758,7 +1758,7 @@
   "title": "Session Long Sleeve",
   "url": "https://www.tracksmith.com/products/m-session-long-sleeve?sku=MT210001NAR",
   "source": "Tracksmith",
-  "image": "https://cdn-image.tracksmith.com/1739470855-m-session-long-sleeve-hover.jpg?auto=format,compress&crop=faces&dpr=2&fit=crop&h=560&w=420",
+  "image": "https://cdn.shopify.com/s/files/1/1594/4353/files/Fall26-Mens-Session-Long-Sleeve-Narcissus_2b5a5c9f-9d8e-456e-a22d-d3ecb570d75a.png?v=1787596317&width=800&height=800&crop=center",
   "price": "$90",
   "published": null,
   "first_seen": "2026-08-28T01:31:34.864033+00:00"
@@ -7041,7 +7041,7 @@
   "title": "Session Shorts",
   "url": "https://www.tracksmith.com/products/m-session-shorts?sku=7261542482007:black__XS",
   "source": "Tracksmith",
-  "image": "https://cdn-image.tracksmith.com/1791299737-plp-rollover-image-1.png?auto=format,compress&crop=faces&dpr=2&fit=crop&h=560&w=420",
+  "image": "https://cdn.shopify.com/s/files/1/1594/4353/files/Fall24-Men_s-Session-Shorts-Black.png?v=1756920097&width=800&height=800&crop=center",
   "price": "$85",
   "published": null,
   "first_seen": "2026-11-06T22:09:22.136868+00:00"
@@ -9826,5 +9826,14 @@
   "price": "$75",
   "published": null,
   "first_seen": "2026-12-23T16:59:39.076106+00:00"
+ },
+ "716c5e471e8c85f5": {
+  "title": "Van Cortlandt Shorts",
+  "url": "https://www.tracksmith.com/products/m-van-cortlandt-shorts?sku=9672724554:navy__XS",
+  "source": "Tracksmith",
+  "image": "https://cdn-image.tracksmith.com/1772497242-plp-rollover-image.png?auto=format,compress&crop=faces&dpr=2&fit=crop&h=560&w=420",
+  "price": "$75",
+  "published": null,
+  "first_seen": "2026-12-23T21:52:29.828959+00:00"
  }
 }

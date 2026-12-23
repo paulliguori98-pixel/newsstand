@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T16:59:39.076106+00:00",
+ "generated_at": "2026-12-23T21:52:29.828959+00:00",
  "sections": [
   {
    "id": "almanac",
@@ -10,14 +10,14 @@
    "more": 0,
    "items": [
     {
-     "title": "Mostly Cloudy",
-     "phrase": "Rain is near certain between 7pm and 4am.",
-     "detail": "It reaches 54\u00b0 today and falls to 47\u00b0 overnight. The sun is up from 7:24 until 4:24.",
+     "title": "Cloudy",
+     "phrase": "Rain is near certain between 12am and 9am.",
+     "detail": "It reaches 51\u00b0 today and falls to 46\u00b0 overnight. The sun is up from 7:24 until 4:24.",
      "url": "https://forecast.weather.gov/MapClick.php?lat=43.08&lon=-73.78",
      "source": "Saratoga Springs",
-     "temp": 42,
-     "high": 54,
-     "low": 47,
+     "temp": 47,
+     "high": 51,
+     "low": 46,
      "sunrise": "7:24",
      "sunset": "4:24",
      "id": "bb806d72c86dcec1",
@@ -58,31 +58,15 @@
    "more": 0,
    "items": [
     {
-     "title": "These Two Haunted Republicans Are a Warning to Their Colleagues",
-     "url": "https://www.nytimes.com/2026/12/23/opinion/republicans-ernst-tillis-trump.html",
-     "source": "New York Times",
-     "summary": "For their fealty to Mr. Trump, they gained nothing.",
-     "published": "2026-12-23T14:55:57+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/23/opinion/23regrets-editorial/23regrets-editorial-mediumSquareAt3X-v3.jpg",
+     "title": "Exclusive: Zelensky says he warned Trump hours before massive Russian attack",
+     "url": "https://www.axios.com/2026/12/23/zelensky-warned-trump-russian-attack-ceasefire",
+     "source": "Axios",
+     "summary": "Ukrainian President Volodymyr Zelensky told Axios in an interview Wednesday that he warned President Trump that Russia was planning a massive attack against Ukraine ahead of a Chr\u2026",
+     "published": "2026-12-23T19:19:02+00:00",
+     "image": "https://images.axios.com/mbqRjlAkdMwXHcI_rMIToYZJ3io=/0x0:5529x3110/1366x768/2026/12/23/1798050103369.jpeg",
      "kind": "article",
-     "id": "6ba1f0535f4ca6ae",
-     "first_seen": "2026-12-23T16:59:39.076106+00:00",
-     "is_new": true,
-     "corroboration": 1,
-     "also_in": [],
-     "boosted": true,
-     "score": 4
-    },
-    {
-     "title": "Russian Intelligence Troops Creep Toward a Ukrainian City in the Kremlin\u2019s Sights",
-     "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
-     "source": "New York Times",
-     "summary": "The presence of members of Russia\u2019s military intelligence signals that Russia is turning its attention to Zaporizhzhia.",
-     "published": "2026-12-23T14:32:15+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23ukraine-zaporizhzhia-01-wvfh/23ukraine-zaporizhzhia-01-wvfh-mediumSquareAt3X.jpg",
-     "kind": "article",
-     "id": "344cc37ae9017c5d",
-     "first_seen": "2026-12-23T16:59:39.076106+00:00",
+     "id": "caebe15bbc4567b7",
+     "first_seen": "2026-12-23T21:52:29.828959+00:00",
      "is_new": true,
      "corroboration": 1,
      "also_in": [],
@@ -94,7 +78,7 @@
      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
      "source": "BBC",
      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-     "published": "2026-12-23T13:37:26+00:00",
+     "published": "2026-12-23T18:43:15+00:00",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
      "kind": "article",
      "id": "af5ddbcad48ba2aa",
@@ -106,14 +90,30 @@
      "score": 4
     },
     {
-     "title": "Trump warns China chip curbs could force trade war, hinting at veto",
-     "url": "https://www.axios.com/2026/12/23/trump-china-chips-veto",
-     "source": "Axios",
-     "summary": "President Trump warned that a new package of curbs on chip exports could hurt the stock market and cause a trade war with China, heavy hints that he might veto the bill in the com\u2026",
-     "published": "2026-12-23T12:34:04+00:00",
-     "image": "https://images.axios.com/CP3edCfbCmW9_YdNnuMZnFtHaAc=/0x622:7260x4705/1366x768/2026/12/23/1798026173639.jpeg",
+     "title": "As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward",
+     "url": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
+     "source": "New York Times",
+     "summary": "With the Trump administration squeezing Cuba, its deputy prime minister has taken a central role and has been pushed as a potential future leader.",
+     "published": "2026-12-23T18:41:29+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-cuba-castro-gtlz/23int-cuba-castro-gtlz-mediumSquareAt3X.jpg",
      "kind": "article",
-     "id": "775c1673458cb8c6",
+     "id": "0744d68c3f7fdb74",
+     "first_seen": "2026-12-23T21:52:29.828959+00:00",
+     "is_new": true,
+     "corroboration": 1,
+     "also_in": [],
+     "boosted": true,
+     "score": 4
+    },
+    {
+     "title": "These Two Haunted Republicans Are a Warning to Their Colleagues",
+     "url": "https://www.nytimes.com/2026/12/23/opinion/republicans-ernst-tillis-trump.html",
+     "source": "New York Times",
+     "summary": "For their fealty to Mr. Trump, they gained nothing.",
+     "published": "2026-12-23T14:55:57+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/23/opinion/23regrets-editorial/23regrets-editorial-mediumSquareAt3X-v3.jpg",
+     "kind": "article",
+     "id": "6ba1f0535f4ca6ae",
      "first_seen": "2026-12-23T16:59:39.076106+00:00",
      "is_new": true,
      "corroboration": 1,
@@ -131,6 +131,18 @@
    "row_detail": true,
    "more": 0,
    "items": [
+    {
+     "title": "ESP8266 Minimal IRAM Uploader: Learn MCU Internals",
+     "url": "https://www.hackster.io/boboacac/esp8266-minimal-iram-uploader-learn-mcu-internals-e321a6",
+     "source": "Hackster",
+     "summary": "An educational, minimal browser uploader that sends raw Xtensa machine bytes into ESP8266 IRAM via WebSerial\u2014no IDE, compiler, or flash risk",
+     "published": "2026-12-23T15:19:02+00:00",
+     "image": "https://hackster.imgix.net/uploads/attachments/2042447/_6Q6lWjaP1u.blob",
+     "kind": "article",
+     "id": "6a39c9680bb5dec8",
+     "first_seen": "2026-12-23T21:52:29.828959+00:00",
+     "is_new": true
+    },
     {
      "title": "A Flying Whale, Some Strings Attached",
      "url": "https://hackaday.com/2026/12/23/a-flying-whale-some-strings-attached/",
@@ -168,18 +180,6 @@
      "is_new": true
     },
     {
-     "title": "DeskBuddy \u2013 Air Quality Monitor Pet Robot",
-     "url": "https://www.hackster.io/e_s_c/deskbuddy-air-quality-monitor-pet-robot-f17a07",
-     "source": "Hackster",
-     "summary": "A UNIHIKER K10 desk pet robot that monitors TVOC, eCO2, temperature and humidity, and warns with sound and light when the air goes bad.",
-     "published": "2026-12-22T19:29:48+00:00",
-     "image": "https://hackster.imgix.net/uploads/attachments/2041972/_mlcGzRhYjB.blob",
-     "kind": "article",
-     "id": "0bd22015825ab4f6",
-     "first_seen": "2026-12-23T02:52:53.941274+00:00",
-     "is_new": true
-    },
-    {
      "title": "Glowing Snowflake Ornament",
      "url": "https://learn.adafruit.com/glowing-snowflake-ornament",
      "source": "Adafruit",
@@ -203,15 +203,15 @@
    "items": [
     {
      "title": "Van Cortlandt Shorts",
-     "url": "https://www.tracksmith.com/products/m-van-cortlandt-shorts?sku=MB311001AW",
+     "url": "https://www.tracksmith.com/products/m-van-cortlandt-shorts?sku=9672724554:navy__XS",
      "source": "Tracksmith",
      "summary": "",
      "published": null,
      "image": "https://cdn-image.tracksmith.com/1772497242-plp-rollover-image.png?auto=format,compress&crop=faces&dpr=2&fit=crop&h=560&w=420",
      "price": "$75",
      "kind": "product",
-     "id": "107e8047891c77b3",
-     "first_seen": "2026-12-23T16:59:39.076106+00:00",
+     "id": "716c5e471e8c85f5",
+     "first_seen": "2026-12-23T21:52:29.828959+00:00",
      "is_new": true
     }
    ]
