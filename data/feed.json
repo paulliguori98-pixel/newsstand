@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T21:52:29.828959+00:00",
+ "generated_at": "2026-12-24T02:12:08.035210+00:00",
  "sections": [
   {
    "id": "almanac",
@@ -11,12 +11,12 @@
    "items": [
     {
      "title": "Cloudy",
-     "phrase": "Rain is near certain between 12am and 9am.",
-     "detail": "It reaches 51\u00b0 today and falls to 46\u00b0 overnight. The sun is up from 7:24 until 4:24.",
+     "phrase": "Rain is near certain between 12am and 2pm.",
+     "detail": "It reaches 61\u00b0 today and falls to 46\u00b0 overnight. The sun is up from 7:24 until 4:24.",
      "url": "https://forecast.weather.gov/MapClick.php?lat=43.08&lon=-73.78",
      "source": "Saratoga Springs",
-     "temp": 47,
-     "high": 51,
+     "temp": 48,
+     "high": 61,
      "low": 46,
      "sunrise": "7:24",
      "sunset": "4:24",
@@ -90,15 +90,15 @@
      "score": 4
     },
     {
-     "title": "As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward",
-     "url": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
-     "source": "New York Times",
-     "summary": "With the Trump administration squeezing Cuba, its deputy prime minister has taken a central role and has been pushed as a potential future leader.",
-     "published": "2026-12-23T18:41:29+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-cuba-castro-gtlz/23int-cuba-castro-gtlz-mediumSquareAt3X.jpg",
+     "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
+     "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "summary": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
+     "published": "2026-12-23T14:08:12+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18e9/live/5bbd11d0-fed6-11f1-857b-116d6e26972c.jpg",
      "kind": "article",
-     "id": "0744d68c3f7fdb74",
-     "first_seen": "2026-12-23T21:52:29.828959+00:00",
+     "id": "568ed86c03a4bea6",
+     "first_seen": "2026-12-23T16:59:39.076106+00:00",
      "is_new": true,
      "corroboration": 1,
      "also_in": [],
@@ -106,14 +106,14 @@
      "score": 4
     },
     {
-     "title": "These Two Haunted Republicans Are a Warning to Their Colleagues",
-     "url": "https://www.nytimes.com/2026/12/23/opinion/republicans-ernst-tillis-trump.html",
-     "source": "New York Times",
-     "summary": "For their fealty to Mr. Trump, they gained nothing.",
-     "published": "2026-12-23T14:55:57+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/23/opinion/23regrets-editorial/23regrets-editorial-mediumSquareAt3X-v3.jpg",
+     "title": "Trump warns China chip curbs could force trade war, hinting at veto",
+     "url": "https://www.axios.com/2026/12/23/trump-china-chips-veto",
+     "source": "Axios",
+     "summary": "President Trump warned that a new package of curbs on chip exports could hurt the stock market and cause a trade war with China, heavy hints that he might veto the bill in the com\u2026",
+     "published": "2026-12-23T12:34:04+00:00",
+     "image": "https://images.axios.com/CP3edCfbCmW9_YdNnuMZnFtHaAc=/0x622:7260x4705/1366x768/2026/12/23/1798026173639.jpeg",
      "kind": "article",
-     "id": "6ba1f0535f4ca6ae",
+     "id": "775c1673458cb8c6",
      "first_seen": "2026-12-23T16:59:39.076106+00:00",
      "is_new": true,
      "corroboration": 1,
@@ -132,39 +132,27 @@
    "more": 0,
    "items": [
     {
-     "title": "ESP8266 Minimal IRAM Uploader: Learn MCU Internals",
-     "url": "https://www.hackster.io/boboacac/esp8266-minimal-iram-uploader-learn-mcu-internals-e321a6",
-     "source": "Hackster",
-     "summary": "An educational, minimal browser uploader that sends raw Xtensa machine bytes into ESP8266 IRAM via WebSerial\u2014no IDE, compiler, or flash risk",
-     "published": "2026-12-23T15:19:02+00:00",
-     "image": "https://hackster.imgix.net/uploads/attachments/2042447/_6Q6lWjaP1u.blob",
-     "kind": "article",
-     "id": "6a39c9680bb5dec8",
-     "first_seen": "2026-12-23T21:52:29.828959+00:00",
-     "is_new": true
-    },
-    {
-     "title": "A Flying Whale, Some Strings Attached",
-     "url": "https://hackaday.com/2026/12/23/a-flying-whale-some-strings-attached/",
+     "title": "Overengineering a Router to Show off to Friends",
+     "url": "https://hackaday.com/2026/12/23/overengineering-a-router-to-show-off-to-friends/",
      "source": "Hackaday",
-     "summary": "We expect animatronics to be machines that normally fit on the workbench, or at least beside the bench, but [uzupan] created a slick, sinuous cetacean 3.5 meters long. It\u2019s mostly\u2026",
-     "published": "2026-12-23T12:00:20+00:00",
-     "image": "https://hackaday.com/wp-content/uploads/2026/12/painted-whale.jpg",
+     "summary": "Routers are one of the most important aspects of home networking. Concerned by that the aging Google WiFi router would become unsupported [Made By Dennis] decided to get a new \u2026re\u2026",
+     "published": "2026-12-24T00:00:07+00:00",
+     "image": "https://hackaday.com/wp-content/uploads/2026/12/routerFeat.jpg",
      "kind": "article",
-     "id": "98ccdd7056c6fae6",
-     "first_seen": "2026-12-23T16:59:39.076106+00:00",
+     "id": "d9db997a450f2411",
+     "first_seen": "2026-12-24T02:12:08.035210+00:00",
      "is_new": true
     },
     {
-     "title": "GeoShake T1 Review & Live Test - Early Warning Sensor",
-     "url": "https://www.hackster.io/mircemk/geoshake-t1-review-live-test-early-warning-sensor-b0ee81",
+     "title": "Volumio Player on Raspberry Pi with ZK-502MT2.0",
+     "url": "https://www.hackster.io/sandrinmassimiliano/volumio-player-on-raspberry-pi-with-zk-502mt2-0-ec8b25",
      "source": "Hackster",
-     "summary": "Review and test the GeoShake Model T1 (Maker Edition)\u2014a palm-sized, open-source IoT seismic sensor",
-     "published": "2026-12-23T07:50:03+00:00",
-     "image": "https://hackster.imgix.net/uploads/attachments/2042210/_69vfUYT7ml.blob",
+     "summary": "Volumio on a Raspberry Pi 4 in a 3D printed bridge, with stereo amp, back-lit front and a guide to passive speakers.",
+     "published": "2026-12-23T18:10:02+00:00",
+     "image": "https://hackster.imgix.net/uploads/attachments/2042535/_vfwDUJbBcU.blob",
      "kind": "article",
-     "id": "cc01bde6054d04a6",
-     "first_seen": "2026-12-23T16:59:39.076106+00:00",
+     "id": "b28b607ea56a18d7",
+     "first_seen": "2026-12-24T02:12:08.035210+00:00",
      "is_new": true
     },
     {
@@ -177,6 +165,18 @@
      "kind": "article",
      "id": "4411813c82a351ad",
      "first_seen": "2026-12-23T16:59:39.076106+00:00",
+     "is_new": true
+    },
+    {
+     "title": "DeskBuddy \u2013 Air Quality Monitor Pet Robot",
+     "url": "https://www.hackster.io/e_s_c/deskbuddy-air-quality-monitor-pet-robot-f17a07",
+     "source": "Hackster",
+     "summary": "A UNIHIKER K10 desk pet robot that monitors TVOC, eCO2, temperature and humidity, and warns with sound and light when the air goes bad.",
+     "published": "2026-12-22T19:29:48+00:00",
+     "image": "https://hackster.imgix.net/uploads/attachments/2041972/_mlcGzRhYjB.blob",
+     "kind": "article",
+     "id": "0bd22015825ab4f6",
+     "first_seen": "2026-12-23T02:52:53.941274+00:00",
      "is_new": true
     },
     {
@@ -200,21 +200,7 @@
    "lead_image": false,
    "row_detail": false,
    "more": 0,
-   "items": [
-    {
-     "title": "Van Cortlandt Shorts",
-     "url": "https://www.tracksmith.com/products/m-van-cortlandt-shorts?sku=9672724554:navy__XS",
-     "source": "Tracksmith",
-     "summary": "",
-     "published": null,
-     "image": "https://cdn-image.tracksmith.com/1772497242-plp-rollover-image.png?auto=format,compress&crop=faces&dpr=2&fit=crop&h=560&w=420",
-     "price": "$75",
-     "kind": "product",
-     "id": "716c5e471e8c85f5",
-     "first_seen": "2026-12-23T21:52:29.828959+00:00",
-     "is_new": true
-    }
-   ]
+   "items": []
   },
   {
    "id": "dispatches",
