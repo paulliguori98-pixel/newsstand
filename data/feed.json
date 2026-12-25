@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T21:54:18.096339+00:00",
+ "generated_at": "2026-12-25T02:07:03.877913+00:00",
  "sections": [
   {
    "id": "almanac",
@@ -10,13 +10,13 @@
    "more": 0,
    "items": [
     {
-     "title": "Light Rain",
-     "phrase": "Rain is near certain between 4pm and 7am.",
-     "detail": "It reaches 61\u00b0 today and falls to 30\u00b0 overnight. The sun is up from 7:25 until 4:25.",
+     "title": "Rain",
+     "phrase": "Rain is near certain between 9pm and 7am.",
+     "detail": "It reaches 34\u00b0 today and falls to 30\u00b0 overnight. The sun is up from 7:25 until 4:25.",
      "url": "https://forecast.weather.gov/MapClick.php?lat=43.08&lon=-73.78",
      "source": "Saratoga Springs",
-     "temp": 60,
-     "high": 61,
+     "temp": 51,
+     "high": 34,
      "low": 30,
      "sunrise": "7:25",
      "sunset": "4:25",
@@ -58,11 +58,11 @@
    "more": 0,
    "items": [
     {
-     "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+     "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
      "source": "BBC",
      "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-     "published": "2026-12-24T21:22:33+00:00",
+     "published": "2026-12-25T01:21:15+00:00",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
      "kind": "article",
      "id": "853ba80b35da2e9b",
@@ -106,15 +106,15 @@
      "score": 4
     },
     {
-     "title": "In Today\u2019s Wars, Prohibition on Striking Civilians Targets is Eroding",
-     "url": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
-     "source": "New York Times",
-     "summary": "Decades-old laws to protect civilian life are circumvented as belligerents widen the definition of \u201cdual use\u201d targets, which might also have a military role.",
-     "published": "2026-12-24T14:43:45+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/06/multimedia/00IRAN-DUALUSETARGETS-01-wgzj/00IRAN-DUALUSETARGETS-01-wgzj-mediumSquareAt3X.jpg",
+     "title": "Demand for cash jumps in Canada after cyber-attack warning",
+     "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+     "published": "2026-12-24T19:16:27+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
      "kind": "article",
-     "id": "e2681e2ac4975ece",
-     "first_seen": "2026-12-24T21:54:18.096339+00:00",
+     "id": "0906188ab5b1745d",
+     "first_seen": "2026-12-25T02:07:03.877913+00:00",
      "is_new": true,
      "corroboration": 1,
      "also_in": [],
@@ -156,15 +156,15 @@
      "is_new": true
     },
     {
-     "title": "Jingle Tree: A Dancing, Glowing Christmas Tree",
-     "url": "https://www.hackster.io/rahul-jeyaraj/jingle-tree-a-dancing-glowing-christmas-tree-d589b0",
+     "title": "1947: The Transistor Signal Lab",
+     "url": "https://www.hackster.io/aula-jazmati/1947-the-transistor-signal-lab-e37005",
      "source": "Hackster",
-     "summary": "A Christmas tree that dances with bows, sways, turns and hops to its own carols and a light show.",
-     "published": "2026-12-24T06:33:46+00:00",
-     "image": "https://hackster.imgix.net/uploads/attachments/2042776/c_960_10_96_dUMoJPXKvr.gif",
+     "summary": "A tiny tribute to the invention that changed electronics \u2014 bringing history to life through light, sound, and Morse code.",
+     "published": "2026-12-24T09:53:42+00:00",
+     "image": "https://hackster.imgix.net/uploads/attachments/2043476/gemini_generated_gif_8e86a98b7f852a7f_pwITgdpbwX.gif",
      "kind": "article",
-     "id": "bf0b600672bafd05",
-     "first_seen": "2026-12-24T16:59:18.166310+00:00",
+     "id": "46667c3d0eb72f4d",
+     "first_seen": "2026-12-25T02:07:03.877913+00:00",
      "is_new": true
     },
     {
@@ -200,7 +200,32 @@
    "lead_image": false,
    "row_detail": false,
    "more": 0,
-   "items": []
+   "items": [
+    {
+     "title": "Clove Felted Shawl Coat",
+     "url": "https://www.buckmason.com/products/clove-felted-shawl-coat",
+     "source": "Buck Mason",
+     "image": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM17232.403_FELTED_SHAWL_COAT_CLOVE_80226_1.jpg?v=1790403879",
+     "price": "$298",
+     "published": "2026-07-16T18:32:33+00:00",
+     "kind": "product",
+     "id": "bba56614178d0ddc",
+     "first_seen": "2026-12-25T02:07:03.877913+00:00",
+     "is_new": true
+    },
+    {
+     "title": "Marled Trail Seastack Wool Crew",
+     "url": "https://www.buckmason.com/products/marled-trail-seastack-wool-tweed-crew",
+     "source": "Buck Mason",
+     "image": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM16610.1200_SEASTACKWOOLTWEEDCREWMARLEDTRAIL_1.jpg?v=1793301179",
+     "price": "$268",
+     "published": "2026-07-10T20:39:50+00:00",
+     "kind": "product",
+     "id": "7b65b37bf9e0bc9c",
+     "first_seen": "2026-12-25T02:07:03.877913+00:00",
+     "is_new": true
+    }
+   ]
   },
   {
    "id": "dispatches",

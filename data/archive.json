@@ -9185,7 +9185,7 @@
   "source": "Buck Mason",
   "image": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM16612.1757_MCGREGOR-X-BUCK-MASON-MOHAIR-MERINO-CARDIGAN-ABYSS-BLUE_1-_1.jpg?v=1796944142",
   "price": "$328",
-  "published": "2026-12-10T04:50:56+00:00",
+  "published": "2026-07-10T20:39:50+00:00",
   "first_seen": "2026-12-11T03:00:35.623395+00:00"
  },
  "13ac21dc30e2adfa": {
@@ -9835,5 +9835,23 @@
   "price": "$75",
   "published": null,
   "first_seen": "2026-12-23T21:52:29.828959+00:00"
+ },
+ "bba56614178d0ddc": {
+  "title": "Clove Felted Shawl Coat",
+  "url": "https://www.buckmason.com/products/clove-felted-shawl-coat",
+  "source": "Buck Mason",
+  "image": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM17232.403_FELTED_SHAWL_COAT_CLOVE_80226_1.jpg?v=1790403879",
+  "price": "$298",
+  "published": "2026-07-16T18:32:33+00:00",
+  "first_seen": "2026-12-25T02:07:03.877913+00:00"
+ },
+ "7b65b37bf9e0bc9c": {
+  "title": "Marled Trail Seastack Wool Crew",
+  "url": "https://www.buckmason.com/products/marled-trail-seastack-wool-tweed-crew",
+  "source": "Buck Mason",
+  "image": "https://cdn.shopify.com/s/files/1/0123/5065/2473/files/BM16610.1200_SEASTACKWOOLTWEEDCREWMARLEDTRAIL_1.jpg?v=1793301179",
+  "price": "$268",
+  "published": "2026-07-10T20:39:50+00:00",
+  "first_seen": "2026-12-25T02:07:03.877913+00:00"
  }
 }
