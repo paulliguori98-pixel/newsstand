@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T17:00:42.510943+00:00",
+ "generated_at": "2026-12-25T21:58:14.904769+00:00",
  "sections": [
   {
    "id": "almanac",
@@ -10,14 +10,14 @@
    "more": 0,
    "items": [
     {
-     "title": "Mostly Sunny",
-     "phrase": "Mostly Sunny all day.",
-     "detail": "It reaches 36\u00b0 today and falls to 25\u00b0 overnight. The sun is up from 7:25 until 4:25.",
+     "title": "Mostly Cloudy",
+     "phrase": "Mostly Cloudy all day.",
+     "detail": "It reaches 36\u00b0 today and falls to 26\u00b0 overnight. The sun is up from 7:25 until 4:25.",
      "url": "https://forecast.weather.gov/MapClick.php?lat=43.08&lon=-73.78",
      "source": "Saratoga Springs",
-     "temp": 35,
+     "temp": 34,
      "high": 36,
-     "low": 25,
+     "low": 26,
      "sunrise": "7:25",
      "sunset": "4:25",
      "id": "bb806d72c86dcec1",
@@ -58,6 +58,22 @@
    "more": 0,
    "items": [
     {
+     "title": "King Charles Warns of A.I. Dangers in Christmas Address",
+     "url": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
+     "source": "New York Times",
+     "summary": "The British monarch, in an eight-minute speech, said that technology should never \u201ceclipse the brightest flame of all, that light of humanity within us.\u201d",
+     "published": "2026-12-25T19:26:08+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-uk-king-message-tlkh/25int-uk-king-message-tlkh-mediumSquareAt3X.jpg",
+     "kind": "article",
+     "id": "13963d2a506299b3",
+     "first_seen": "2026-12-25T21:58:14.904769+00:00",
+     "is_new": true,
+     "corroboration": 1,
+     "also_in": [],
+     "boosted": true,
+     "score": 4
+    },
+    {
      "title": "The Premium Card War Is Coming With a Steep Price Tag for American Express",
      "url": "https://www.wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5?mod=rss_markets_main",
      "source": "WSJ",
@@ -83,22 +99,6 @@
      "kind": "article",
      "id": "90aff02431b9b9a7",
      "first_seen": "2026-12-25T17:00:42.510943+00:00",
-     "is_new": true,
-     "corroboration": 1,
-     "also_in": [],
-     "boosted": true,
-     "score": 4
-    },
-    {
-     "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-     "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-     "published": "2026-12-24T20:56:02+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b83/live/71de7e80-ffe0-11f1-857b-116d6e26972c.jpg",
-     "kind": "article",
-     "id": "ce86bfbe42188173",
-     "first_seen": "2026-12-24T21:54:18.096339+00:00",
      "is_new": true,
      "corroboration": 1,
      "also_in": [],
@@ -132,15 +132,15 @@
    "more": 0,
    "items": [
     {
-     "title": "Egg Boy Color Was Designed to Crack a Smile No Matter the Size",
-     "url": "https://hackaday.com/2026/12/25/egg-boy-color-was-designed-to-crack-a-smile-no-matter-the-size/",
+     "title": "It\u2019s a Christmas E-ink Bauble Miracle!",
+     "url": "https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/",
      "source": "Hackaday",
-     "summary": "For as long as handheld game systems have existed, sneaking a game session in the middle of class was always a kid\u2019s dream. Being able to do literally anything besides \u2026read more",
-     "published": "2026-12-25T15:00:49+00:00",
-     "image": "https://hackaday.com/wp-content/uploads/2026/12/Egg-Boy-Color-Leggo-My-Froggo-Header.jpeg",
+     "summary": "[Carl Bugeja] was on the quest to make a Christmas bauble for his wife, an avid bauble collector. What unfolded next on the journey was nothing short of a series \u2026read more",
+     "published": "2026-12-25T21:00:07+00:00",
+     "image": "https://hackaday.com/wp-content/uploads/2026/12/eink_bauble.jpg",
      "kind": "article",
-     "id": "28dbdc5157d7ad5f",
-     "first_seen": "2026-12-25T17:00:42.510943+00:00",
+     "id": "fd0a2015c899fab2",
+     "first_seen": "2026-12-25T21:58:14.904769+00:00",
      "is_new": true
     },
     {
@@ -156,14 +156,14 @@
      "is_new": true
     },
     {
-     "title": "Why Do Workbench Lights Turn Off When You Sit Still?",
-     "url": "https://www.hackster.io/DFRobotOfficial/why-do-workbench-lights-turn-off-when-you-sit-still-a1db90",
+     "title": "ESP32 Battery Monitoring for Electric Forklifts",
+     "url": "https://www.hackster.io/lnodari97/esp32-battery-monitoring-for-electric-forklifts-50eed6",
      "source": "Hackster",
-     "summary": "We logged a PIR and a mmWave sensor side by side in Home Assistant to see which one still notices a person sitting and reading.",
-     "published": "2026-12-25T07:30:06+00:00",
-     "image": "https://hackster.imgix.net/uploads/attachments/2043677/_k8fxAdSLpT.blob",
+     "summary": "Three electric stackers, ESP32 nodes on the packs, and a dashboard that reads charge by integrating current instead of guessing from volts.",
+     "published": "2026-12-24T15:41:25+00:00",
+     "image": "https://hackster.imgix.net/uploads/attachments/2043512/_lcOGqI4cBZ.blob",
      "kind": "article",
-     "id": "a4196abba0de4586",
+     "id": "6eb4f8b18032ed7e",
      "first_seen": "2026-12-25T17:00:42.510943+00:00",
      "is_new": true
     },
@@ -201,6 +201,19 @@
    "row_detail": false,
    "more": 0,
    "items": [
+    {
+     "title": "Tartan Merino Scarf in Royal Stewart",
+     "url": "https://shopmashburn.com/products/sid-mashburn-tartan-merino-scarf-royal-stewart-s81104",
+     "source": "Sid Mashburn",
+     "summary": "Sid Scarves",
+     "published": "2026-12-03T10:32:52-05:00",
+     "image": "https://cdn.shopify.com/s/files/1/0414/4532/6999/files/S81104_681.jpg?v=1796226056",
+     "price": "$95",
+     "kind": "product",
+     "id": "d152b152a64db264",
+     "first_seen": "2026-12-25T21:58:14.904769+00:00",
+     "is_new": true
+    },
     {
      "title": "Tan / Olive Houndstooth Mcgee Tweed Hollywood Chore Jacket",
      "url": "https://www.buckmason.com/products/tan-olive-houndstooth-mcgee-tweed-hollywood-chore-jacket",
