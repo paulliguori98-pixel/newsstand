@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T20:00:30.292752+00:00",
+ "generated_at": "2026-12-26T23:31:55.947065+00:00",
  "sections": [
   {
    "id": "almanac",
@@ -10,13 +10,13 @@
    "more": 0,
    "items": [
     {
-     "title": "Partly Sunny",
-     "phrase": "Partly Sunny all day.",
-     "detail": "It reaches 42\u00b0 today and falls to 28\u00b0 overnight. The sun is up from 7:26 until 4:26.",
+     "title": "Mostly Cloudy",
+     "phrase": "Mostly Cloudy all day.",
+     "detail": "It reaches 43\u00b0 today and falls to 28\u00b0 overnight. The sun is up from 7:26 until 4:26.",
      "url": "https://forecast.weather.gov/MapClick.php?lat=43.08&lon=-73.78",
      "source": "Saratoga Springs",
-     "temp": 41,
-     "high": 42,
+     "temp": 37,
+     "high": 43,
      "low": 28,
      "sunrise": "7:26",
      "sunset": "4:26",
@@ -132,15 +132,15 @@
    "more": 0,
    "items": [
     {
-     "title": "Excuse Me While I Boot My Font",
-     "url": "https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font/",
+     "title": "Open Source, Modern Vehicle Tracking",
+     "url": "https://hackaday.com/2026/12/26/open-source-modern-vehicle-tracking/",
      "source": "Hackaday",
-     "summary": "Want a portable Unix-like OS? You could download Shellvetica, which, as the name suggests, is only a font. As you might expect, there are some limitations. You can\u2019t type Enter, \u2026\u2026",
-     "published": "2026-12-26T18:00:07+00:00",
-     "image": "https://hackaday.com/wp-content/uploads/2026/12/fontsh.png",
+     "summary": "The ESP32 first released around a decade ago, unleashing an avalanche of low-power, wireless-enabled hacks and projects that would have been expensive, complicated, or impractical\u2026",
+     "published": "2026-12-26T21:00:22+00:00",
+     "image": "https://hackaday.com/wp-content/uploads/2026/12/lodestar-main.png",
      "kind": "article",
-     "id": "37dfcfdaa28383d9",
-     "first_seen": "2026-12-26T20:00:30.292752+00:00",
+     "id": "ca572e2aec6e4b7b",
+     "first_seen": "2026-12-26T23:31:55.947065+00:00",
      "is_new": true
     },
     {
