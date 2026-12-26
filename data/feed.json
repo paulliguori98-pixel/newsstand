@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T15:59:40.333024+00:00",
+ "generated_at": "2026-12-26T20:00:30.292752+00:00",
  "sections": [
   {
    "id": "almanac",
@@ -12,12 +12,12 @@
     {
      "title": "Partly Sunny",
      "phrase": "Partly Sunny all day.",
-     "detail": "It reaches 42\u00b0 today and falls to 26\u00b0 overnight. The sun is up from 7:26 until 4:26.",
+     "detail": "It reaches 42\u00b0 today and falls to 28\u00b0 overnight. The sun is up from 7:26 until 4:26.",
      "url": "https://forecast.weather.gov/MapClick.php?lat=43.08&lon=-73.78",
      "source": "Saratoga Springs",
-     "temp": 34,
+     "temp": 41,
      "high": 42,
-     "low": 26,
+     "low": 28,
      "sunrise": "7:26",
      "sunset": "4:26",
      "id": "bb806d72c86dcec1",
@@ -74,12 +74,12 @@
      "score": 4
     },
     {
-     "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+     "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
      "source": "BBC",
-     "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+     "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
      "published": "2026-12-26T13:05:14+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg",
      "kind": "article",
      "id": "c89fbb4aa13fe463",
      "first_seen": "2026-12-25T21:58:14.904769+00:00",
@@ -132,15 +132,27 @@
    "more": 0,
    "items": [
     {
-     "title": "Hiding DOOM Inside a .GIF of DOOM is Pretty Dope",
-     "url": "https://hackaday.com/2026/12/26/hiding-doom-inside-a-gif-of-doom-is-pretty-dope/",
+     "title": "Excuse Me While I Boot My Font",
+     "url": "https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font/",
      "source": "Hackaday",
-     "summary": "Once upon a time, bestselling games fit on a floppy disk or two \u2014 now we regularly share images that\u2019d need half a box of floppies. [ProgrammingAllar] may have been \u2026read more",
-     "published": "2026-12-26T15:00:40+00:00",
-     "image": "https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png",
+     "summary": "Want a portable Unix-like OS? You could download Shellvetica, which, as the name suggests, is only a font. As you might expect, there are some limitations. You can\u2019t type Enter, \u2026\u2026",
+     "published": "2026-12-26T18:00:07+00:00",
+     "image": "https://hackaday.com/wp-content/uploads/2026/12/fontsh.png",
      "kind": "article",
-     "id": "9112f292563d7b19",
-     "first_seen": "2026-12-26T15:59:40.333024+00:00",
+     "id": "37dfcfdaa28383d9",
+     "first_seen": "2026-12-26T20:00:30.292752+00:00",
+     "is_new": true
+    },
+    {
+     "title": "XIAO Noodle Tree: WiFi LED Christmas Tree with 3D Preview",
+     "url": "https://www.hackster.io/e_s_c/xiao-noodle-tree-wifi-led-christmas-tree-with-3d-preview-427edc",
+     "source": "Hackster",
+     "summary": "A 3D-printed spiral Christmas tree with 8 LED noodles and an RGB star, run by a XIAO ESP32S3 web app with a live 3D preview.",
+     "published": "2026-12-26T14:05:56+00:00",
+     "image": "https://hackster.imgix.net/uploads/attachments/2044347/_yDqJBfvMvF.blob",
+     "kind": "article",
+     "id": "07b672e90b6e8de8",
+     "first_seen": "2026-12-26T20:00:30.292752+00:00",
      "is_new": true
     },
     {
@@ -153,18 +165,6 @@
      "kind": "article",
      "id": "a201c64e5caac6e4",
      "first_seen": "2026-12-26T15:59:40.333024+00:00",
-     "is_new": true
-    },
-    {
-     "title": "Universal ESP32 Car Alarm with SMS, GPS and Web App",
-     "url": "https://www.hackster.io/sandrinmassimiliano/universal-esp32-car-alarm-with-sms-gps-and-web-app-df384b",
-     "source": "Hackster",
-     "summary": "Universal ESP32-S3 car alarm design with SMS, GPS, starter lock, local web app and four 3D printable cases.",
-     "published": "2026-12-25T16:06:04+00:00",
-     "image": "https://hackster.imgix.net/uploads/attachments/2043837/_k7vGi1e507.blob",
-     "kind": "article",
-     "id": "861d209652a50427",
-     "first_seen": "2026-12-26T02:05:17.381833+00:00",
      "is_new": true
     },
     {
@@ -245,6 +245,22 @@
      "score": 2
     },
     {
+     "title": "Taking Stock",
+     "url": "https://www.acl.news/p/taking-stock-0a8",
+     "source": "A Continuous Lean",
+     "summary": "Some hot takes. Ins and Outs for 2027",
+     "published": "2026-12-26T19:00:27+00:00",
+     "image": "https://substackcdn.com/image/fetch/$s_!sSA9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8b7651e8-3ea3-4cd3-9f86-747d5e58973f_1024x676.jpeg",
+     "kind": "article",
+     "id": "74d7669a1574c7cb",
+     "first_seen": "2026-12-26T20:00:30.292752+00:00",
+     "is_new": true,
+     "corroboration": 1,
+     "also_in": [],
+     "boosted": false,
+     "score": 1
+    },
+    {
      "title": "Merry Christmas everyone",
      "url": "https://www.permanentstyle.com/2026/12/merry-christmas-everyone-5.html",
      "source": "Permanent Style",
@@ -254,22 +270,6 @@
      "kind": "article",
      "id": "71d0ca447cfb5f5c",
      "first_seen": "2026-12-25T17:00:42.510943+00:00",
-     "is_new": true,
-     "corroboration": 1,
-     "also_in": [],
-     "boosted": false,
-     "score": 1
-    },
-    {
-     "title": "The Festive Season",
-     "url": "https://www.acl.news/p/the-festive-season-44c",
-     "source": "A Continuous Lean",
-     "summary": "Holiday Cheer",
-     "published": "2026-12-24T14:04:09+00:00",
-     "image": "https://substack-video.s3.amazonaws.com/video_upload/post/230670202/57064e54-53a9-4e7b-9c82-c7e03ba3d7a3/transcoded-1798077745.png",
-     "kind": "article",
-     "id": "da142b676c8f2019",
-     "first_seen": "2026-12-24T16:59:18.166310+00:00",
      "is_new": true,
      "corroboration": 1,
      "also_in": [],
