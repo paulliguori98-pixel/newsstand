@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T23:31:55.947065+00:00",
+ "generated_at": "2026-12-27T02:49:35.266656+00:00",
  "sections": [
   {
    "id": "almanac",
@@ -15,7 +15,7 @@
      "detail": "It reaches 43\u00b0 today and falls to 28\u00b0 overnight. The sun is up from 7:26 until 4:26.",
      "url": "https://forecast.weather.gov/MapClick.php?lat=43.08&lon=-73.78",
      "source": "Saratoga Springs",
-     "temp": 37,
+     "temp": 34,
      "high": 43,
      "low": 28,
      "sunrise": "7:26",
