@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T21:14:14.249299+00:00",
+ "generated_at": "2026-12-28T01:16:43.254317+00:00",
  "sections": [
   {
    "id": "almanac",
@@ -11,12 +11,12 @@
    "items": [
     {
      "title": "Cloudy",
-     "phrase": "Rain is likely between 5am and 9am.",
-     "detail": "It reaches 41\u00b0 today and falls to 32\u00b0 overnight. The sun is up from 7:26 until 4:27.",
+     "phrase": "Rain is near certain between 5am and 1pm.",
+     "detail": "It reaches 40\u00b0 today and falls to 32\u00b0 overnight. The sun is up from 7:26 until 4:27.",
      "url": "https://forecast.weather.gov/MapClick.php?lat=43.08&lon=-73.78",
      "source": "Saratoga Springs",
-     "temp": 39,
-     "high": 41,
+     "temp": 35,
+     "high": 40,
      "low": 32,
      "sunrise": "7:26",
      "sunset": "4:27",
@@ -58,15 +58,33 @@
    "more": 0,
    "items": [
     {
-     "title": "Exclusive: Trump warns chip bill could lead to World War III",
-     "url": "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion",
-     "source": "Axios",
-     "summary": "The White House is warning Republican members of Congress that legislation restricting chip exports could lead to World War III, according to the full text of a message sent on Tr\u2026",
-     "published": "2026-12-27T20:26:54+00:00",
-     "image": "https://images.axios.com/-I2t2YAyJXY_hHl9EWHiVrUKEMw=/0x146:3383x2049/1366x768/2026/12/26/1798320632025.jpeg",
+     "title": "Lawmakers Warn Trump Against Military Action in Cuba",
+     "url": "https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html",
+     "source": "New York Times",
+     "summary": "As the United States toils to find a way out of its war with Iran, Democrats and some Republicans say Cuba poses no immediate threat.",
+     "published": "2026-12-28T01:13:15+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27dc-cong-cuba-qlwc/27dc-cong-cuba-qlwc-mediumSquareAt3X.jpg",
      "kind": "article",
-     "id": "caea53361d6723ec",
-     "first_seen": "2026-12-27T21:14:14.249299+00:00",
+     "id": "e07de69d0dd39b1e",
+     "first_seen": "2026-12-28T01:16:43.254317+00:00",
+     "is_new": true,
+     "corroboration": 2,
+     "also_in": [
+      "NPR"
+     ],
+     "boosted": true,
+     "score": 5
+    },
+    {
+     "title": "Trump says he'll let chip export bill \"move forward\" but won't sign it",
+     "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
+     "source": "Axios",
+     "summary": "President Trump on Sunday said he will not sign an export control bill aimed at China, just days after saying that he would. But he did not say he plans to veto the bill, which me\u2026",
+     "published": "2026-12-27T21:49:17+00:00",
+     "image": "https://images.axios.com/y9Ei49m8YS3u0VxehIE7vdxggPM=/0x0:8256x4644/1366x768/2026/12/27/1798407801729.jpeg",
+     "kind": "article",
+     "id": "524c385a7857a008",
+     "first_seen": "2026-12-28T01:16:43.254317+00:00",
      "is_new": true,
      "corroboration": 1,
      "also_in": [],
@@ -104,22 +122,6 @@
      "also_in": [],
      "boosted": true,
      "score": 4
-    },
-    {
-     "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
-     "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
-     "source": "NPR",
-     "summary": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestin\u2026",
-     "published": "2026-12-27T04:25:20+00:00",
-     "image": null,
-     "kind": "article",
-     "id": "9dbf3fa7f6987f09",
-     "first_seen": "2026-12-27T16:46:47.200833+00:00",
-     "is_new": true,
-     "corroboration": 1,
-     "also_in": [],
-     "boosted": true,
-     "score": 4
     }
    ]
   },
@@ -132,15 +134,15 @@
    "more": 0,
    "items": [
     {
-     "title": "Hidden in the Noise: DIY Motorcycle IMU Learnings",
-     "url": "https://hackaday.com/2026/12/27/hidden-in-the-noise-diy-motorcycle-imu-learnings/",
+     "title": "Watching the Geminids By Radio",
+     "url": "https://hackaday.com/2026/12/27/watching-the-geminids-by-radio/",
      "source": "Hackaday",
-     "summary": "It\u2019s well known that modern cars and motorcycles incorporate inertial measurement units (IMUs) \u2014 these precise near real-time measurements allow the vehicles computer to assist wi\u2026",
-     "published": "2026-12-27T21:00:17+00:00",
-     "image": "https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-144539.png",
+     "summary": "Radio waves reflect off of a lot of things. Sometimes that\u2019s to our detriment, like trying to get good WiFi coverage in a big house or receive accurate GPS signals \u2026read more",
+     "published": "2026-12-28T00:00:11+00:00",
+     "image": "https://hackaday.com/wp-content/uploads/2026/12/meteor-bounce-main.jpg",
      "kind": "article",
-     "id": "bb4c5dbb1b654b58",
-     "first_seen": "2026-12-27T21:14:14.249299+00:00",
+     "id": "c208428f77a5a96d",
+     "first_seen": "2026-12-28T01:16:43.254317+00:00",
      "is_new": true
     },
     {
