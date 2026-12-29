@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T17:41:10.991062+00:00",
+ "generated_at": "2026-12-29T23:01:42.179083+00:00",
  "sections": [
   {
    "id": "almanac",
@@ -11,12 +11,12 @@
    "items": [
     {
      "title": "Mostly Cloudy",
-     "phrase": "An even chance of rain between 1am and 5am.",
-     "detail": "It reaches 40\u00b0 today and falls to 28\u00b0 overnight. The sun is up from 7:26 until 4:28.",
+     "phrase": "An even chance of rain between 1am and 10am.",
+     "detail": "It reaches 39\u00b0 today and falls to 28\u00b0 overnight. The sun is up from 7:26 until 4:28.",
      "url": "https://forecast.weather.gov/MapClick.php?lat=43.08&lon=-73.78",
      "source": "Saratoga Springs",
-     "temp": 38,
-     "high": 40,
+     "temp": 35,
+     "high": 39,
      "low": 28,
      "sunrise": "7:26",
      "sunset": "4:28",
@@ -90,27 +90,30 @@
      "score": 4
     },
     {
-     "title": "These Chip Stocks Offer AI Rewards Without All the Risk",
-     "url": "https://www.wsj.com/tech/these-chip-stocks-offer-ai-rewards-without-all-the-risk-d2676836?mod=rss_markets_main",
-     "source": "WSJ",
-     "summary": "The use of old-school, analog chips is growing fast in cars, medical devices and smartphones.",
-     "published": "2026-12-28T10:30:00+00:00",
-     "image": "https://images.wsj.net/im-46583208",
+     "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "summary": "UN Secretary General Ant\u00f3nio Guterres accused the US of breaching international law with the strike.",
+     "published": "2026-12-29T20:40:58+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg",
      "kind": "article",
-     "id": "82bfa97f381de08d",
-     "first_seen": "2026-12-28T20:35:51.202169+00:00",
+     "id": "7928b3009395ca7d",
+     "first_seen": "2026-12-29T23:01:42.179083+00:00",
      "is_new": true,
-     "corroboration": 1,
-     "also_in": [],
-     "boosted": true,
-     "score": 4
+     "corroboration": 3,
+     "also_in": [
+      "Axios",
+      "NPR"
+     ],
+     "boosted": false,
+     "score": 3
     },
     {
      "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
      "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
      "source": "New York Times",
      "summary": "In the first major hearing before the new Democratic-led House, lawmakers are set to grill tech executives in February as anxiety mounts over their technology.",
-     "published": "2026-12-29T16:27:25+00:00",
+     "published": "2026-12-29T21:31:26+00:00",
      "image": null,
      "kind": "article",
      "id": "6f68cda16aa0f41d",
@@ -134,15 +137,27 @@
    "more": 0,
    "items": [
     {
-     "title": "A USB WiFi Driver for Android Userspace",
-     "url": "https://hackaday.com/2026/12/29/a-usb-wifi-driver-for-android-userspace/",
+     "title": "How To Detect Microwave Popcorn Pops Reliably",
+     "url": "https://hackaday.com/2026/12/29/how-to-detect-microwave-popcorn-pops-reliably/",
      "source": "Hackaday",
-     "summary": "An Android phone has a cellular modem of whatever kind for its connectivity, as well as a WiFi interface built in. If you don\u2019t have a SIM then the Wi-Fi \u2026read more",
-     "published": "2026-12-29T15:00:14+00:00",
-     "image": "https://hackaday.com/wp-content/uploads/2026/12/android-usb-net-featured.jpg",
+     "summary": "The key to an ideal batch of microwave popcorn is knowing when to stop; the idea is to get the process as complete as possible without a risk of overheating. \u2026read more",
+     "published": "2026-12-29T21:00:08+00:00",
+     "image": "https://hackaday.com/wp-content/uploads/2026/10/popcorn-banner.png",
      "kind": "article",
-     "id": "acbcfd3ae9f7e99d",
-     "first_seen": "2026-12-29T17:41:10.991062+00:00",
+     "id": "37cdce14ce99e1d6",
+     "first_seen": "2026-12-29T23:01:42.179083+00:00",
+     "is_new": true
+    },
+    {
+     "title": "ESP32 Based wired MP3 Player",
+     "url": "https://www.hackster.io/theNeonTerminal/esp32-based-wired-mp3-player-9ae753",
+     "source": "Hackster",
+     "summary": "A small device featuring an ESP32, that plays all your favorite songs!",
+     "published": "2026-12-29T11:57:14+00:00",
+     "image": "https://hackster.imgix.net/uploads/attachments/2045842/_04sJcQQ8bh.blob",
+     "kind": "article",
+     "id": "ed3335c035c15551",
+     "first_seen": "2026-12-29T23:01:42.179083+00:00",
      "is_new": true
     },
     {
@@ -154,18 +169,6 @@
      "image": "https://hackster.imgix.net/uploads/attachments/2045800/_I6EyFoRpgi.blob",
      "kind": "article",
      "id": "88f2bb29d6145c2b",
-     "first_seen": "2026-12-29T17:41:10.991062+00:00",
-     "is_new": true
-    },
-    {
-     "title": "iDryer PIXEL: a 3D Printer Status Sign on ESP32-S3",
-     "url": "https://www.hackster.io/pavluchenkor/idryer-pixel-a-3d-printer-status-sign-on-esp32-s3-650e78",
-     "source": "Hackster",
-     "summary": "Reflash a commercial LED sign controller and read your printers' progress, time left and faults from across the room.",
-     "published": "2026-12-28T16:22:59+00:00",
-     "image": "https://hackster.imgix.net/uploads/attachments/2045488/_DcbPG0I0Ik.blob",
-     "kind": "article",
-     "id": "7aa3160ffeedafbf",
      "first_seen": "2026-12-29T17:41:10.991062+00:00",
      "is_new": true
     },
@@ -202,7 +205,21 @@
    "lead_image": false,
    "row_detail": false,
    "more": 0,
-   "items": []
+   "items": [
+    {
+     "title": "Fells Tights",
+     "url": "https://www.tracksmith.com/products/m-fells-tights?sku=MB322603VIR",
+     "source": "Tracksmith",
+     "summary": "",
+     "published": null,
+     "image": "https://cdn-image.tracksmith.com/1730210548-fells-tights-m.jpg?auto=format,compress&crop=faces&dpr=2&fit=crop&h=560&w=420",
+     "price": "$160",
+     "kind": "product",
+     "id": "7aa6948b0b8a19da",
+     "first_seen": "2026-12-29T23:01:42.179083+00:00",
+     "is_new": true
+    }
+   ]
   },
   {
    "id": "dispatches",

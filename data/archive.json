@@ -9925,5 +9925,14 @@
   "price": "$165",
   "published": "2026-12-28T10:41:31-05:00",
   "first_seen": "2026-12-28T20:35:51.202169+00:00"
+ },
+ "7aa6948b0b8a19da": {
+  "title": "Fells Tights",
+  "url": "https://www.tracksmith.com/products/m-fells-tights?sku=MB322603VIR",
+  "source": "Tracksmith",
+  "image": "https://cdn-image.tracksmith.com/1730210548-fells-tights-m.jpg?auto=format,compress&crop=faces&dpr=2&fit=crop&h=560&w=420",
+  "price": "$160",
+  "published": null,
+  "first_seen": "2026-12-29T23:01:42.179083+00:00"
  }
 }
