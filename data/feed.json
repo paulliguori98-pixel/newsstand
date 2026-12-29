@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T20:35:51.202169+00:00",
+ "generated_at": "2026-12-29T03:12:16.633445+00:00",
  "sections": [
   {
    "id": "almanac",
@@ -10,13 +10,13 @@
    "more": 0,
    "items": [
     {
-     "title": "Rain",
-     "phrase": "Rain is near certain between 3pm and 8am.",
-     "detail": "It reaches 40\u00b0 today and falls to 35\u00b0 overnight. The sun is up from 7:26 until 4:27.",
+     "title": "Light Rain",
+     "phrase": "Rain is near certain between 10pm and 9am.",
+     "detail": "It reaches 41\u00b0 today and falls to 35\u00b0 overnight. The sun is up from 7:26 until 4:27.",
      "url": "https://forecast.weather.gov/MapClick.php?lat=43.08&lon=-73.78",
      "source": "Saratoga Springs",
      "temp": 38,
-     "high": 40,
+     "high": 41,
      "low": 35,
      "sunrise": "7:26",
      "sunset": "4:27",
@@ -76,22 +76,6 @@
      "score": 5
     },
     {
-     "title": "Republicans in Texas Senate Debate the Future: Bipartisanship or Blockade?",
-     "url": "https://www.nytimes.com/2026/12/28/us/texas-legislature-republicans-democrats.html",
-     "source": "New York Times",
-     "summary": "The choice could shape the first year of Democratic power in Texas, which begins next month, and G.O.P. hopes for a comeback in 2028.",
-     "published": "2026-12-28T20:14:31+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24nat-tx-gopfuture-top-kpwh/24nat-tx-gopfuture-top-kpwh-mediumSquareAt3X.jpg",
-     "kind": "article",
-     "id": "e6c13cf90448eac2",
-     "first_seen": "2026-12-28T20:35:51.202169+00:00",
-     "is_new": true,
-     "corroboration": 1,
-     "also_in": [],
-     "boosted": true,
-     "score": 4
-    },
-    {
      "title": "These Chip Stocks Offer AI Rewards Without All the Risk",
      "url": "https://www.wsj.com/tech/these-chip-stocks-offer-ai-rewards-without-all-the-risk-d2676836?mod=rss_markets_main",
      "source": "WSJ",
@@ -122,6 +106,24 @@
      "also_in": [],
      "boosted": true,
      "score": 4
+    },
+    {
+     "title": "Trump\u2019s Attack on Cuba Is Illegal and Undisciplined",
+     "url": "https://www.nytimes.com/2026/12/28/opinion/cuba-attack-trump-congress.html",
+     "source": "New York Times",
+     "summary": "The president\u2019s chaotic foreign policy continues to undermine America\u2019s national interest.",
+     "published": "2026-12-28T21:04:48+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/29/multimedia/28cubaeditorial1-mpqt/28cubaeditorial1-mpqt-mediumSquareAt3X.jpg",
+     "kind": "article",
+     "id": "c4b984e5c7749496",
+     "first_seen": "2026-12-28T20:35:51.202169+00:00",
+     "is_new": true,
+     "corroboration": 2,
+     "also_in": [
+      "Axios"
+     ],
+     "boosted": false,
+     "score": 2
     }
    ]
   },
@@ -134,15 +136,15 @@
    "more": 0,
    "items": [
     {
-     "title": "Open-Source Laser Powder Bed Fusion Machine",
-     "url": "https://hackaday.com/2026/12/28/open-source-laser-powder-bed-fusion-machine/",
+     "title": "Measuring 20-Nanometer Displacements with an Opto-Interrupter",
+     "url": "https://hackaday.com/2026/12/28/measuring-20-nanometer-displacements-with-an-opto-interrupter/",
      "source": "Hackaday",
-     "summary": "Although research teams in various labs had been building proprietary 3D printers for commercial applications since the \u201980s, it wasn\u2019t until low-cost open-source 3D printing came\u2026",
-     "published": "2026-12-28T18:00:00+00:00",
-     "image": "https://hackaday.com/wp-content/uploads/2026/12/metal-printer-main.jpg",
+     "summary": "The hardest part of making a highly precise displacement sensor isn\u2019t getting the raw precision \u2013 a sensitive ADC makes that easy \u2013 but eliminating enough error to make that \u2026read\u2026",
+     "published": "2026-12-29T03:00:50+00:00",
+     "image": "https://hackaday.com/wp-content/uploads/2026/12/displacement_sensor.png",
      "kind": "article",
-     "id": "ade57d5c7ad59cf2",
-     "first_seen": "2026-12-28T20:35:51.202169+00:00",
+     "id": "0a63e367b26d5a98",
+     "first_seen": "2026-12-29T03:12:16.633445+00:00",
      "is_new": true
     },
     {
@@ -158,14 +160,14 @@
      "is_new": true
     },
     {
-     "title": "Patterflow: Raspberry Pi 5 Edition",
-     "url": "https://www.hackster.io/red_chilly/patterflow-raspberry-pi-5-edition-e1b0c2",
+     "title": "How We Gave Skydive a Robot Arm",
+     "url": "https://www.hackster.io/Elephant-Robotics-Official/how-we-gave-skydive-a-robot-arm-63e68e",
      "source": "Hackster",
-     "summary": "Open-source generative light patterns, running offline on a Pi 5 or CM5 touchscreen, played with four physical knobs.",
-     "published": "2026-12-28T10:27:05+00:00",
-     "image": "https://hackster.imgix.net/uploads/attachments/2045312/7a98a0b7-981e-4df2-9c12-234582d7479c_USCYvMOloD.gif",
+     "summary": "Give OpenAI Skydive 2 live cameras + simple movement buttons on a local webpage; watch it pick & place a cube with zero robot training.",
+     "published": "2026-12-28T08:05:12+00:00",
+     "image": "https://hackster.imgix.net/uploads/attachments/2045269/image_VXLYOprfGE.gif",
      "kind": "article",
-     "id": "d9a1167c3e910307",
+     "id": "29eb839c63f33dc7",
      "first_seen": "2026-12-28T20:35:51.202169+00:00",
      "is_new": true
     },
@@ -201,61 +203,8 @@
    "kind": "goods",
    "lead_image": false,
    "row_detail": false,
-   "more": 2,
-   "items": [
-    {
-     "title": "Silk Woven Tie in Navy/Crimson Dot",
-     "url": "https://shopmashburn.com/products/sid-mashburn-silk-woven-tie-navy-crimson-dot-s82117",
-     "source": "Sid Mashburn",
-     "summary": "Sid Ties",
-     "published": "2026-12-28T10:41:32-05:00",
-     "image": "https://cdn.shopify.com/s/files/1/0414/4532/6999/files/S82117_0068.jpg?v=1798040153",
-     "price": "$165",
-     "kind": "product",
-     "id": "2f411795891f2590",
-     "first_seen": "2026-12-28T20:35:51.202169+00:00",
-     "is_new": true
-    },
-    {
-     "title": "Silk Club Tie in Green Tree Of Life",
-     "url": "https://shopmashburn.com/products/sid-mashburn-silk-club-tie-green-tree-of-life-s82119",
-     "source": "Sid Mashburn",
-     "summary": "Sid Ties",
-     "published": "2026-12-28T10:41:31-05:00",
-     "image": "https://cdn.shopify.com/s/files/1/0414/4532/6999/files/S82119_0076.jpg?v=1798040188",
-     "price": "$165",
-     "kind": "product",
-     "id": "00e7efb5ce3db209",
-     "first_seen": "2026-12-28T20:35:51.202169+00:00",
-     "is_new": true
-    },
-    {
-     "title": "Silk Club Tie in Ink/Moss Crown and Swords",
-     "url": "https://shopmashburn.com/products/sid-mashburn-silk-club-tie-ink-moss-crown-and-swords-s82118",
-     "source": "Sid Mashburn",
-     "summary": "Sid Ties",
-     "published": "2026-12-28T10:41:31-05:00",
-     "image": "https://cdn.shopify.com/s/files/1/0414/4532/6999/files/S82118_0061.jpg?v=1798040170",
-     "price": "$165",
-     "kind": "product",
-     "id": "1012f58381df7411",
-     "first_seen": "2026-12-28T20:35:51.202169+00:00",
-     "is_new": true
-    },
-    {
-     "title": "Silk Woven Tie in Chocolate/Blue/Orange Triple Stripe",
-     "url": "https://shopmashburn.com/products/sid-mashburn-silk-woven-tie-chocolate-blue-orange-triple-stripe-s82113",
-     "source": "Sid Mashburn",
-     "summary": "Sid Ties",
-     "published": "2026-12-28T10:41:31-05:00",
-     "image": "https://cdn.shopify.com/s/files/1/0414/4532/6999/files/S82113_0070.jpg?v=1798040118",
-     "price": "$165",
-     "kind": "product",
-     "id": "fd01ee30a850d0f6",
-     "first_seen": "2026-12-28T20:35:51.202169+00:00",
-     "is_new": true
-    }
-   ]
+   "more": 0,
+   "items": []
   },
   {
    "id": "dispatches",
@@ -316,15 +265,15 @@
      "score": 1
     },
     {
-     "title": "Visiting Dayang \u2013 the biggest suit maker in the world",
-     "url": "https://www.permanentstyle.com/2026/12/visiting-dayang-the-biggest-suit-maker-in-the-world.html",
-     "source": "Permanent Style",
-     "summary": "There\u2019s still quite a lot of scepticism in the West about things made in China, despite the clear quality in areas such as technology. One of the reasons, I think, is that there i\u2026",
-     "published": "2026-12-28T09:00:41+00:00",
-     "image": "https://www.permanentstyle.com/wp-content/uploads/2026/12/TREE6439-copy.jpg",
+     "title": "Taking Stock",
+     "url": "https://www.acl.news/p/taking-stock-0a8",
+     "source": "A Continuous Lean",
+     "summary": "Some hot takes. Ins and Outs for 2027",
+     "published": "2026-12-26T19:00:27+00:00",
+     "image": "https://substackcdn.com/image/fetch/$s_!sSA9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8b7651e8-3ea3-4cd3-9f86-747d5e58973f_1024x676.jpeg",
      "kind": "article",
-     "id": "36579e827e099147",
-     "first_seen": "2026-12-28T20:35:51.202169+00:00",
+     "id": "74d7669a1574c7cb",
+     "first_seen": "2026-12-26T20:00:30.292752+00:00",
      "is_new": true,
      "corroboration": 1,
      "also_in": [],
@@ -335,6 +284,7 @@
   }
  ],
  "errors": [
-  "Guardian: RuntimeError \u2014 https://www.theguardian.com/world/rss \u2192 HTTP 403"
+  "Guardian: RuntimeError \u2014 https://www.theguardian.com/world/rss \u2192 HTTP 403",
+  "Permanent Style: RuntimeError \u2014 https://www.permanentstyle.com/feed \u2192 HTTP 415"
  ]
 }
