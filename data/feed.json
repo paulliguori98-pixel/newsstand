@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T03:12:16.633445+00:00",
+ "generated_at": "2026-12-29T17:41:10.991062+00:00",
  "sections": [
   {
    "id": "almanac",
@@ -10,16 +10,16 @@
    "more": 0,
    "items": [
     {
-     "title": "Light Rain",
-     "phrase": "Rain is near certain between 10pm and 9am.",
-     "detail": "It reaches 41\u00b0 today and falls to 35\u00b0 overnight. The sun is up from 7:26 until 4:27.",
+     "title": "Mostly Cloudy",
+     "phrase": "An even chance of rain between 1am and 5am.",
+     "detail": "It reaches 40\u00b0 today and falls to 28\u00b0 overnight. The sun is up from 7:26 until 4:28.",
      "url": "https://forecast.weather.gov/MapClick.php?lat=43.08&lon=-73.78",
      "source": "Saratoga Springs",
      "temp": 38,
-     "high": 41,
-     "low": 35,
+     "high": 40,
+     "low": 28,
      "sunrise": "7:26",
-     "sunset": "4:27",
+     "sunset": "4:28",
      "id": "bb806d72c86dcec1",
      "first_seen": "2026-08-19T17:11:19.569450+00:00",
      "is_new": false
@@ -58,22 +58,36 @@
    "more": 0,
    "items": [
     {
-     "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
-     "url": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
-     "source": "NPR",
-     "summary": "The Constitution gives Congress the authority to declare war. But it has often been hesitant to rein in presidents who expand their powers as \"commander in chief.\" A new congress \u2026",
-     "published": "2026-12-28T19:30:58+00:00",
-     "image": null,
+     "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+     "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
+     "published": "2026-12-29T11:22:35+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/57cc/live/e36e0c40-036f-11f2-b462-6bbda1ac84cb.png",
      "kind": "article",
-     "id": "b84ae4d27648d987",
-     "first_seen": "2026-12-28T20:35:51.202169+00:00",
+     "id": "2ed07183df615c8c",
+     "first_seen": "2026-12-29T17:41:10.991062+00:00",
      "is_new": true,
-     "corroboration": 2,
-     "also_in": [
-      "New York Times"
-     ],
+     "corroboration": 1,
+     "also_in": [],
      "boosted": true,
-     "score": 5
+     "score": 4
+    },
+    {
+     "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+     "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+     "published": "2026-12-29T01:41:10+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e046/live/4a9dc1c0-0326-11f2-a1dd-dbf9f6fdb878.jpg",
+     "kind": "article",
+     "id": "c4793b052bb97e45",
+     "first_seen": "2026-12-29T17:41:10.991062+00:00",
+     "is_new": true,
+     "corroboration": 1,
+     "also_in": [],
+     "boosted": true,
+     "score": 4
     },
     {
      "title": "These Chip Stocks Offer AI Rewards Without All the Risk",
@@ -92,31 +106,15 @@
      "score": 4
     },
     {
-     "title": "Exclusive: Trump warns chip bill could lead to World War III",
-     "url": "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion",
-     "source": "Axios",
-     "summary": "The White House is warning Republican members of Congress that legislation restricting chip exports could lead to World War III, according to the full text of a message sent on Pr\u2026",
-     "published": "2026-12-27T21:52:33+00:00",
-     "image": "https://images.axios.com/-I2t2YAyJXY_hHl9EWHiVrUKEMw=/0x146:3383x2049/1366x768/2026/12/26/1798320632025.jpeg",
-     "kind": "article",
-     "id": "caea53361d6723ec",
-     "first_seen": "2026-12-27T21:14:14.249299+00:00",
-     "is_new": true,
-     "corroboration": 1,
-     "also_in": [],
-     "boosted": true,
-     "score": 4
-    },
-    {
-     "title": "Trump\u2019s Attack on Cuba Is Illegal and Undisciplined",
-     "url": "https://www.nytimes.com/2026/12/28/opinion/cuba-attack-trump-congress.html",
+     "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+     "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
      "source": "New York Times",
-     "summary": "The president\u2019s chaotic foreign policy continues to undermine America\u2019s national interest.",
-     "published": "2026-12-28T21:04:48+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/29/multimedia/28cubaeditorial1-mpqt/28cubaeditorial1-mpqt-mediumSquareAt3X.jpg",
+     "summary": "In the first major hearing before the new Democratic-led House, lawmakers are set to grill tech executives in February as anxiety mounts over their technology.",
+     "published": "2026-12-29T16:27:25+00:00",
+     "image": null,
      "kind": "article",
-     "id": "c4b984e5c7749496",
-     "first_seen": "2026-12-28T20:35:51.202169+00:00",
+     "id": "6f68cda16aa0f41d",
+     "first_seen": "2026-12-29T17:41:10.991062+00:00",
      "is_new": true,
      "corroboration": 2,
      "also_in": [
@@ -136,39 +134,39 @@
    "more": 0,
    "items": [
     {
-     "title": "Measuring 20-Nanometer Displacements with an Opto-Interrupter",
-     "url": "https://hackaday.com/2026/12/28/measuring-20-nanometer-displacements-with-an-opto-interrupter/",
+     "title": "A USB WiFi Driver for Android Userspace",
+     "url": "https://hackaday.com/2026/12/29/a-usb-wifi-driver-for-android-userspace/",
      "source": "Hackaday",
-     "summary": "The hardest part of making a highly precise displacement sensor isn\u2019t getting the raw precision \u2013 a sensitive ADC makes that easy \u2013 but eliminating enough error to make that \u2026read\u2026",
-     "published": "2026-12-29T03:00:50+00:00",
-     "image": "https://hackaday.com/wp-content/uploads/2026/12/displacement_sensor.png",
+     "summary": "An Android phone has a cellular modem of whatever kind for its connectivity, as well as a WiFi interface built in. If you don\u2019t have a SIM then the Wi-Fi \u2026read more",
+     "published": "2026-12-29T15:00:14+00:00",
+     "image": "https://hackaday.com/wp-content/uploads/2026/12/android-usb-net-featured.jpg",
      "kind": "article",
-     "id": "0a63e367b26d5a98",
-     "first_seen": "2026-12-29T03:12:16.633445+00:00",
+     "id": "acbcfd3ae9f7e99d",
+     "first_seen": "2026-12-29T17:41:10.991062+00:00",
      "is_new": true
     },
     {
-     "title": "O-dot: Hands-Free Eye-Tracking Interface",
-     "url": "https://www.hackster.io/red_chilly/o-dot-hands-free-eye-tracking-interface-6f71c3",
+     "title": "EmotiDesk",
+     "url": "https://www.hackster.io/jaiadith42/emotidesk-186c5a",
      "source": "Hackster",
-     "summary": "O-dot is a hybrid hardware-software interface that replaces the traditional mouse using just your eyes and a smart ring",
-     "published": "2026-12-28T11:08:56+00:00",
-     "image": "https://hackster.imgix.net/uploads/attachments/2045332/_CBNXbSE8La.blob",
+     "summary": "An Expressive Robotic Study Buddy with WiFi Vision Emotion Detection and Lifelike Motion",
+     "published": "2026-12-29T10:28:54+00:00",
+     "image": "https://hackster.imgix.net/uploads/attachments/2045800/_I6EyFoRpgi.blob",
      "kind": "article",
-     "id": "b3e4239b5d3a10f1",
-     "first_seen": "2026-12-28T20:35:51.202169+00:00",
+     "id": "88f2bb29d6145c2b",
+     "first_seen": "2026-12-29T17:41:10.991062+00:00",
      "is_new": true
     },
     {
-     "title": "How We Gave Skydive a Robot Arm",
-     "url": "https://www.hackster.io/Elephant-Robotics-Official/how-we-gave-skydive-a-robot-arm-63e68e",
+     "title": "iDryer PIXEL: a 3D Printer Status Sign on ESP32-S3",
+     "url": "https://www.hackster.io/pavluchenkor/idryer-pixel-a-3d-printer-status-sign-on-esp32-s3-650e78",
      "source": "Hackster",
-     "summary": "Give OpenAI Skydive 2 live cameras + simple movement buttons on a local webpage; watch it pick & place a cube with zero robot training.",
-     "published": "2026-12-28T08:05:12+00:00",
-     "image": "https://hackster.imgix.net/uploads/attachments/2045269/image_VXLYOprfGE.gif",
+     "summary": "Reflash a commercial LED sign controller and read your printers' progress, time left and faults from across the room.",
+     "published": "2026-12-28T16:22:59+00:00",
+     "image": "https://hackster.imgix.net/uploads/attachments/2045488/_DcbPG0I0Ik.blob",
      "kind": "article",
-     "id": "29eb839c63f33dc7",
-     "first_seen": "2026-12-28T20:35:51.202169+00:00",
+     "id": "7aa3160ffeedafbf",
+     "first_seen": "2026-12-29T17:41:10.991062+00:00",
      "is_new": true
     },
     {
@@ -249,6 +247,22 @@
      "score": 2
     },
     {
+     "title": "One for the Road",
+     "url": "https://www.acl.news/p/year-in-review",
+     "source": "A Continuous Lean",
+     "summary": "Best Intentions",
+     "published": "2026-12-29T13:02:55+00:00",
+     "image": "https://substack-video.s3.amazonaws.com/video_upload/post/231053809/1330d655-ca2c-4b4e-95b2-82285e5fca06/transcoded-1798509614.png",
+     "kind": "article",
+     "id": "c748bff6b07eff6d",
+     "first_seen": "2026-12-29T17:41:10.991062+00:00",
+     "is_new": true,
+     "corroboration": 1,
+     "also_in": [],
+     "boosted": false,
+     "score": 1
+    },
+    {
      "title": "Christmas, Cocktails and Cole Porter\u2019s Piano",
      "url": "https://www.thisnicelife.com/p/christmas-cocktails-and-cole-porters",
      "source": "This Nice Life",
@@ -263,28 +277,11 @@
      "also_in": [],
      "boosted": false,
      "score": 1
-    },
-    {
-     "title": "Taking Stock",
-     "url": "https://www.acl.news/p/taking-stock-0a8",
-     "source": "A Continuous Lean",
-     "summary": "Some hot takes. Ins and Outs for 2027",
-     "published": "2026-12-26T19:00:27+00:00",
-     "image": "https://substackcdn.com/image/fetch/$s_!sSA9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8b7651e8-3ea3-4cd3-9f86-747d5e58973f_1024x676.jpeg",
-     "kind": "article",
-     "id": "74d7669a1574c7cb",
-     "first_seen": "2026-12-26T20:00:30.292752+00:00",
-     "is_new": true,
-     "corroboration": 1,
-     "also_in": [],
-     "boosted": false,
-     "score": 1
     }
    ]
   }
  ],
  "errors": [
-  "Guardian: RuntimeError \u2014 https://www.theguardian.com/world/rss \u2192 HTTP 403",
-  "Permanent Style: RuntimeError \u2014 https://www.permanentstyle.com/feed \u2192 HTTP 415"
+  "Guardian: RuntimeError \u2014 https://www.theguardian.com/world/rss \u2192 HTTP 403"
  ]
 }
