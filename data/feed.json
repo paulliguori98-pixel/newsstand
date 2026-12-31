@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T03:24:22.206499+00:00",
+ "generated_at": "2026-12-31T17:40:59.702734+00:00",
  "sections": [
   {
    "id": "almanac",
@@ -10,16 +10,16 @@
    "more": 0,
    "items": [
     {
-     "title": "Partly Cloudy",
-     "phrase": "Partly Cloudy all day.",
-     "detail": "It reaches 36\u00b0 today and falls to 20\u00b0 overnight. The sun is up from 7:27 until 4:29.",
+     "title": "Partly Sunny",
+     "phrase": "Partly Sunny all day.",
+     "detail": "It reaches 35\u00b0 today and falls to 17\u00b0 overnight. The sun is up from 7:27 until 4:30.",
      "url": "https://forecast.weather.gov/MapClick.php?lat=43.08&lon=-73.78",
      "source": "Saratoga Springs",
-     "temp": 24,
-     "high": 36,
-     "low": 20,
+     "temp": 32,
+     "high": 35,
+     "low": 17,
      "sunrise": "7:27",
-     "sunset": "4:29",
+     "sunset": "4:30",
      "id": "bb806d72c86dcec1",
      "first_seen": "2026-08-19T17:11:19.569450+00:00",
      "is_new": false
@@ -58,70 +58,72 @@
    "more": 0,
    "items": [
     {
-     "title": "N.S.A. Warns of A.I.\u2019s Threat to Encryption for Messaging, Banking and More",
-     "url": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html",
-     "source": "New York Times",
-     "summary": "Without security upgrades, officials fear, hackers could soon use A.I. to crack weaker encryption to steal secrets and siphon cash.",
-     "published": "2026-12-30T23:00:58+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30dc-encryption-tmkq/30dc-encryption-tmkq-mediumSquareAt3X.jpg",
-     "kind": "article",
-     "id": "ffe8a7607a1f3bef",
-     "first_seen": "2026-12-30T22:55:58.415988+00:00",
-     "is_new": true,
-     "corroboration": 1,
-     "also_in": [],
-     "boosted": true,
-     "score": 4
-    },
-    {
-     "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+     "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
      "source": "BBC",
-     "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-     "published": "2026-12-30T21:03:27+00:00",
+     "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+     "published": "2026-12-31T14:55:56+00:00",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
      "kind": "article",
      "id": "201de138a446744d",
      "first_seen": "2026-12-30T21:14:35.029367+00:00",
      "is_new": true,
-     "corroboration": 1,
-     "also_in": [],
+     "corroboration": 2,
+     "also_in": [
+      "NPR"
+     ],
      "boosted": true,
-     "score": 4
+     "score": 5
     },
     {
-     "title": "Trump signs ban on war and death bets on prediction markets",
-     "url": "https://www.axios.com/2026/12/30/trump-prediction-markets-war-death-bets-ban",
-     "source": "Axios",
-     "summary": "President Trump signed a bill into law Monday banning bets on war, death or terrorism on federally regulated prediction markets, the White House announced Tuesday evening. Why it \u2026",
-     "published": "2026-12-30T20:34:38+00:00",
-     "image": "https://images.axios.com/KTLYwOBKK_9w8bWP9kcIVZYlSDY=/0x522:8337x5212/1366x768/2026/12/30/1798661609325.jpg",
-     "kind": "article",
-     "id": "97de5d5d3f308871",
-     "first_seen": "2026-12-30T21:14:35.029367+00:00",
-     "is_new": true,
-     "corroboration": 1,
-     "also_in": [],
-     "boosted": true,
-     "score": 4
-    },
-    {
-     "title": "California's Rose Parade postponed for first time ever over relentless storm",
-     "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+     "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+     "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
      "source": "BBC",
-     "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
-     "published": "2026-12-31T02:19:56+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
+     "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+     "published": "2026-12-31T12:33:17+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b11e/live/8c8a9b50-053b-11f2-b462-6bbda1ac84cb.jpg",
      "kind": "article",
-     "id": "64abe42cc1cb332f",
-     "first_seen": "2026-12-30T21:14:35.029367+00:00",
+     "id": "fea2c35370b9a461",
+     "first_seen": "2026-12-31T17:40:59.702734+00:00",
      "is_new": true,
      "corroboration": 2,
      "also_in": [
       "New York Times"
      ],
-     "boosted": false,
-     "score": 2
+     "boosted": true,
+     "score": 5
+    },
+    {
+     "title": "Jump in Oil Prices Serves as Reminder of Iran War\u2019s Economic Toll",
+     "url": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
+     "source": "New York Times",
+     "summary": "Reports that President Trump is considering a resumption of attacks have jolted oil traders.",
+     "published": "2026-12-31T17:04:56+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31Biz-oil-01-lhck/31Biz-oil-01-lhck-mediumSquareAt3X.jpg",
+     "kind": "article",
+     "id": "03a5f6effd2e9f75",
+     "first_seen": "2026-12-31T17:40:59.702734+00:00",
+     "is_new": true,
+     "corroboration": 1,
+     "also_in": [],
+     "boosted": true,
+     "score": 4
+    },
+    {
+     "title": "Iran \u2018Ready for War,\u2019 Foreign Minister Says, as Trump Considers Renewed Strikes",
+     "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
+     "source": "New York Times",
+     "summary": "The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.",
+     "published": "2026-12-31T15:08:32+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-Iran-Reaction-gthz/31int-Iran-Reaction-gthz-mediumSquareAt3X.jpg",
+     "kind": "article",
+     "id": "e6628fd06bc9ac70",
+     "first_seen": "2026-12-31T17:40:59.702734+00:00",
+     "is_new": true,
+     "corroboration": 1,
+     "also_in": [],
+     "boosted": true,
+     "score": 4
     }
    ]
   },
@@ -134,15 +136,15 @@
    "more": 0,
    "items": [
     {
-     "title": "Can You Imagine a More Exciting PS2 Game Than Windows NT?",
-     "url": "https://hackaday.com/2026/12/30/can-you-imagine-a-more-exciting-ps2-game-than-windows-nt/",
+     "title": "Paper Cup Holds a Tune",
+     "url": "https://hackaday.com/2026/12/31/paper-cup-holds-a-tune/",
      "source": "Hackaday",
-     "summary": "Despite decades-long grumbling about the \u201cwin-tel monopoly\u201d, Windows isn\u2019t wedded entirely to the x86 architecture \u2014 or if it is, they\u2019re in something of an open marriage. Long be\u2026",
-     "published": "2026-12-30T21:00:37+00:00",
-     "image": "https://hackaday.com/wp-content/uploads/2026/12/ps2-NT-feat.jpg",
+     "summary": "Many of us may remember suspending a taut string between two paper cups or tin cans to make a string telephone. The back-and-forth motion of the transmitting cup\u2019s base is \u2026read m\u2026",
+     "published": "2026-12-31T15:00:58+00:00",
+     "image": "https://hackaday.com/wp-content/uploads/2026/12/stringraphy_3_pane.png",
      "kind": "article",
-     "id": "29c0592ee403c359",
-     "first_seen": "2026-12-30T21:14:35.029367+00:00",
+     "id": "336c8e45ce882d2a",
+     "first_seen": "2026-12-31T17:40:59.702734+00:00",
      "is_new": true
     },
     {
@@ -170,14 +172,14 @@
      "is_new": true
     },
     {
-     "title": "Sidedeck: A Pocket Cyberpunk City on an ESP32-S3",
-     "url": "https://www.hackster.io/hackelectro/sidedeck-a-pocket-cyberpunk-city-on-an-esp32-s3-569369",
+     "title": "BioVision Lock-your object becomes the \u201cVisual Key\u201d",
+     "url": "https://www.hackster.io/Thejas_AV/biovision-lock-your-object-becomes-the-visual-key-9871b1",
      "source": "Hackster",
-     "summary": "A take-anywhere cyberpunk gadget: play 23 games, split the bill, pick who pays and scan the airwaves from a living pixel city.",
-     "published": "2026-12-29T22:44:57+00:00",
-     "image": "https://hackster.imgix.net/uploads/attachments/2046129/_Q7XEgHqwhk.blob",
+     "summary": "AI-powered object recognition transforms personal objects into unique visual keys for secure, smart, and contactless access control.",
+     "published": "2026-12-29T20:57:15+00:00",
+     "image": "https://hackster.imgix.net/uploads/attachments/2046041/_tsEl1KtHcQ.blob",
      "kind": "article",
-     "id": "7a1a9983cab43129",
+     "id": "99b78da620990d15",
      "first_seen": "2026-12-30T21:14:35.029367+00:00",
      "is_new": true
     },
@@ -202,7 +204,32 @@
    "lead_image": false,
    "row_detail": false,
    "more": 0,
-   "items": []
+   "items": [
+    {
+     "title": "Silk Print Tie in Navy/Orange/Blue Leaf",
+     "url": "https://shopmashburn.com/products/sid-mashburn-silk-print-tie-navy-orange-blue-leaf-s81669",
+     "source": "Sid Mashburn",
+     "summary": "Vendor: Sid Mashburn Type: Sid Ties Price: 155.00 This tie is made in Italy just for us in our forever-go-to 8cm width: not too skinny, not too fat, and designed to sit in perfect\u2026",
+     "published": "2026-12-28T15:41:32+00:00",
+     "image": "https://cdn.shopify.com/s/files/1/0414/4532/6999/files/S81669_0073.jpg?v=1798040077",
+     "kind": "product",
+     "id": "8f99be1e2c2bbcbb",
+     "first_seen": "2026-12-31T17:40:59.702734+00:00",
+     "is_new": true
+    },
+    {
+     "title": "WM Brown Magazine - Issue No. 24",
+     "url": "https://shopmashburn.com/products/matt-hranek-wm-brown-magazine-issue-no-24-s82537",
+     "source": "Sid Mashburn",
+     "summary": "Vendor: Matt Hranek Type: Sid Magazines Price: 20.00 The Winter 2026 issue of our pal Matt Hranek's excellent seasonal magazine. It's a publication that speaks to \u201cthe guy who lov\u2026",
+     "published": "2026-12-28T15:41:31+00:00",
+     "image": "https://cdn.shopify.com/s/files/1/0414/4532/6999/files/S82537_1.jpg?v=1796395545",
+     "kind": "product",
+     "id": "bb45cc2cc6a8a8a1",
+     "first_seen": "2026-12-31T17:40:59.702734+00:00",
+     "is_new": true
+    }
+   ]
   },
   {
    "id": "dispatches",
@@ -247,15 +274,15 @@
      "score": 2
     },
     {
-     "title": "Review: TLB Mallorca 3D Customizer (and the Boots They Made)",
-     "url": "https://www.menswearmusings.com/review-tlb-mallorca-3d-customizer-and-the-boots-they-made/",
+     "title": "Workhorses, Showstoppers, and Unsung Heroes: My 2026 in Menswear",
+     "url": "https://www.menswearmusings.com/workhorses-showstoppers-and-unsung-heroes-my-2026-in-menswear/",
      "source": "Menswear Musings",
-     "summary": "I designed custom brogue boots with TLB Mallorca's new 3D customizer, then wore them for weeks. Here's my take on the sole, fit, comfort and break-in. The post Review: TLB Mallorc\u2026",
-     "published": "2026-12-30T22:20:36+00:00",
-     "image": "https://i0.wp.com/www.menswearmusings.com/wp-content/uploads/2026/12/IMG_7349-3.jpg?fit=768%2C1152&amp;ssl=1",
+     "summary": "2026 in review\u2014the workhorses, the spectacular standouts, and the unsung heroes. The post Workhorses, Showstoppers, and Unsung Heroes: My 2026 in Menswear first appeared on Menswe\u2026",
+     "published": "2026-12-31T13:54:37+00:00",
+     "image": "https://i0.wp.com/www.menswearmusings.com/wp-content/uploads/2026/12/besnard-suit-3.jpg?fit=768%2C1152&amp;ssl=1",
      "kind": "article",
-     "id": "eed4bf3bc38f1682",
-     "first_seen": "2026-12-30T22:55:58.415988+00:00",
+     "id": "92a0fec100d5e010",
+     "first_seen": "2026-12-31T17:40:59.702734+00:00",
      "is_new": true,
      "corroboration": 1,
      "also_in": [],
@@ -263,15 +290,15 @@
      "score": 1
     },
     {
-     "title": "Would You Spend It Again?",
-     "url": "https://www.thisnicelife.com/p/would-you-spend-it-again",
-     "source": "This Nice Life",
-     "summary": "Your Resources Are Time, Money and Attention. Here\u2019s A Few Examples Of Where Mine Went in 2026 and How I\u2019m Keeping An Eye On Them Going Forward.",
-     "published": "2026-12-30T17:02:07+00:00",
-     "image": "https://substackcdn.com/image/fetch/$s_!ZTYL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa954d37c-8351-42df-a090-2bfbe38d4a5c_800x676.jpeg",
+     "title": "Inside Track: December 20th \u2013 December 26th Edition",
+     "url": "https://www.putthison.com/inside-track-december-20th-december-26th-edition-2/",
+     "source": "Put This On",
+     "summary": "Here are our hand-selected favorites from eBay for this week, plus a heads-up on recommended sales. If you\u2019re a member... The post Inside Track: December 20th \u2013 December 26th Edit\u2026",
+     "published": "2026-12-31T06:14:05+00:00",
+     "image": null,
      "kind": "article",
-     "id": "9f2a2d37804a85de",
-     "first_seen": "2026-12-30T21:14:35.029367+00:00",
+     "id": "b3649b3e2e4b4f17",
+     "first_seen": "2026-12-31T17:40:59.702734+00:00",
      "is_new": true,
      "corroboration": 1,
      "also_in": [],
@@ -282,6 +309,8 @@
   }
  ],
  "errors": [
-  "Guardian: RuntimeError \u2014 https://www.theguardian.com/world/rss \u2192 HTTP 403"
+  "Guardian: RuntimeError \u2014 https://www.theguardian.com/world/rss \u2192 HTTP 403",
+  "Drake's: RuntimeError \u2014 /products.json \u2192 empty \u2014 this store may not be Shopify (check https://us.drakes.com/products.json in a browser)",
+  "Best Made: RuntimeError \u2014 /products.json \u2192 empty \u2014 this store may not be Shopify (check https://www.bestmadeco.com/products.json in a browser)"
  ]
 }
