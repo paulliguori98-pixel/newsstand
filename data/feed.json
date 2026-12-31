@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T17:40:59.702734+00:00",
+ "generated_at": "2026-12-31T23:06:09.741211+00:00",
  "sections": [
   {
    "id": "almanac",
@@ -10,14 +10,14 @@
    "more": 0,
    "items": [
     {
-     "title": "Partly Sunny",
-     "phrase": "Partly Sunny all day.",
-     "detail": "It reaches 35\u00b0 today and falls to 17\u00b0 overnight. The sun is up from 7:27 until 4:30.",
+     "title": "Mostly Cloudy",
+     "phrase": "Mostly Cloudy all day.",
+     "detail": "It reaches 34\u00b0 today and falls to 16\u00b0 overnight. The sun is up from 7:27 until 4:30.",
      "url": "https://forecast.weather.gov/MapClick.php?lat=43.08&lon=-73.78",
      "source": "Saratoga Springs",
-     "temp": 32,
-     "high": 35,
-     "low": 17,
+     "temp": 29,
+     "high": 34,
+     "low": 16,
      "sunrise": "7:27",
      "sunset": "4:30",
      "id": "bb806d72c86dcec1",
@@ -58,11 +58,11 @@
    "more": 0,
    "items": [
     {
-     "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+     "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
      "source": "BBC",
-     "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
-     "published": "2026-12-31T14:55:56+00:00",
+     "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+     "published": "2026-12-31T20:15:31+00:00",
      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
      "kind": "article",
      "id": "201de138a446744d",
@@ -94,15 +94,15 @@
      "score": 5
     },
     {
-     "title": "Jump in Oil Prices Serves as Reminder of Iran War\u2019s Economic Toll",
-     "url": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
+     "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
+     "url": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
      "source": "New York Times",
-     "summary": "Reports that President Trump is considering a resumption of attacks have jolted oil traders.",
-     "published": "2026-12-31T17:04:56+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31Biz-oil-01-lhck/31Biz-oil-01-lhck-mediumSquareAt3X.jpg",
+     "summary": "The move would fulfill a threat the president issued in August, and come as Democrats prepare to try to undo his duties.",
+     "published": "2026-12-31T22:58:52+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/31/multimedia/00dc-hfo-canada-tariffs-qjvh/00dc-hfo-canada-tariffs-qjvh-mediumSquareAt3X.jpg",
      "kind": "article",
-     "id": "03a5f6effd2e9f75",
-     "first_seen": "2026-12-31T17:40:59.702734+00:00",
+     "id": "e93a91870ddd10f8",
+     "first_seen": "2026-12-31T23:06:09.741211+00:00",
      "is_new": true,
      "corroboration": 1,
      "also_in": [],
@@ -110,15 +110,15 @@
      "score": 4
     },
     {
-     "title": "Iran \u2018Ready for War,\u2019 Foreign Minister Says, as Trump Considers Renewed Strikes",
-     "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
-     "source": "New York Times",
-     "summary": "The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.",
-     "published": "2026-12-31T15:08:32+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-Iran-Reaction-gthz/31int-Iran-Reaction-gthz-mediumSquareAt3X.jpg",
+     "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+     "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+     "source": "NPR",
+     "summary": "What the latest tariffs on Canadian imports will mean for the American car industry.",
+     "published": "2026-12-31T22:50:49+00:00",
+     "image": null,
      "kind": "article",
-     "id": "e6628fd06bc9ac70",
-     "first_seen": "2026-12-31T17:40:59.702734+00:00",
+     "id": "bd5e60df52e33f9e",
+     "first_seen": "2026-12-31T23:06:09.741211+00:00",
      "is_new": true,
      "corroboration": 1,
      "also_in": [],
@@ -136,15 +136,27 @@
    "more": 0,
    "items": [
     {
-     "title": "Paper Cup Holds a Tune",
-     "url": "https://hackaday.com/2026/12/31/paper-cup-holds-a-tune/",
+     "title": "Christmas Tree Evades Cat, Uses its Motors to Travel the World",
+     "url": "https://hackaday.com/2026/12/31/christmas-tree-evades-cat-uses-its-motors-to-travel-the-world/",
      "source": "Hackaday",
-     "summary": "Many of us may remember suspending a taut string between two paper cups or tin cans to make a string telephone. The back-and-forth motion of the transmitting cup\u2019s base is \u2026read m\u2026",
-     "published": "2026-12-31T15:00:58+00:00",
-     "image": "https://hackaday.com/wp-content/uploads/2026/12/stringraphy_3_pane.png",
+     "summary": "With a cat that wreaks havoc on Christmas trees by climbing everywhere, [yesotech] set out to protect the tree by making it into a mobile robot. Complete with simultaneous locatio\u2026",
+     "published": "2026-12-31T18:00:07+00:00",
+     "image": "https://hackaday.com/wp-content/uploads/2026/12/christmas_tree_robot_cat.jpg",
      "kind": "article",
-     "id": "336c8e45ce882d2a",
-     "first_seen": "2026-12-31T17:40:59.702734+00:00",
+     "id": "a3150fa74a990944",
+     "first_seen": "2026-12-31T23:06:09.741211+00:00",
+     "is_new": true
+    },
+    {
+     "title": "Make a simple wireless power supply with 4 parts",
+     "url": "https://www.hackster.io/electroniclovers/make-a-simple-wireless-power-supply-with-4-parts-97a4f2",
+     "source": "Hackster",
+     "summary": "Build a Simple Wireless Power Supply with Just 4 Parts",
+     "published": "2026-12-31T06:30:12+00:00",
+     "image": "https://hackster.imgix.net/uploads/attachments/2046941/_5D0SdL974L.blob",
+     "kind": "article",
+     "id": "7679abc91033327f",
+     "first_seen": "2026-12-31T23:06:09.741211+00:00",
      "is_new": true
     },
     {
@@ -172,18 +184,6 @@
      "is_new": true
     },
     {
-     "title": "BioVision Lock-your object becomes the \u201cVisual Key\u201d",
-     "url": "https://www.hackster.io/Thejas_AV/biovision-lock-your-object-becomes-the-visual-key-9871b1",
-     "source": "Hackster",
-     "summary": "AI-powered object recognition transforms personal objects into unique visual keys for secure, smart, and contactless access control.",
-     "published": "2026-12-29T20:57:15+00:00",
-     "image": "https://hackster.imgix.net/uploads/attachments/2046041/_tsEl1KtHcQ.blob",
-     "kind": "article",
-     "id": "99b78da620990d15",
-     "first_seen": "2026-12-30T21:14:35.029367+00:00",
-     "is_new": true
-    },
-    {
      "title": "Glowing Snowflake Ornament",
      "url": "https://learn.adafruit.com/glowing-snowflake-ornament",
      "source": "Adafruit",
@@ -204,32 +204,7 @@
    "lead_image": false,
    "row_detail": false,
    "more": 0,
-   "items": [
-    {
-     "title": "Silk Print Tie in Navy/Orange/Blue Leaf",
-     "url": "https://shopmashburn.com/products/sid-mashburn-silk-print-tie-navy-orange-blue-leaf-s81669",
-     "source": "Sid Mashburn",
-     "summary": "Vendor: Sid Mashburn Type: Sid Ties Price: 155.00 This tie is made in Italy just for us in our forever-go-to 8cm width: not too skinny, not too fat, and designed to sit in perfect\u2026",
-     "published": "2026-12-28T15:41:32+00:00",
-     "image": "https://cdn.shopify.com/s/files/1/0414/4532/6999/files/S81669_0073.jpg?v=1798040077",
-     "kind": "product",
-     "id": "8f99be1e2c2bbcbb",
-     "first_seen": "2026-12-31T17:40:59.702734+00:00",
-     "is_new": true
-    },
-    {
-     "title": "WM Brown Magazine - Issue No. 24",
-     "url": "https://shopmashburn.com/products/matt-hranek-wm-brown-magazine-issue-no-24-s82537",
-     "source": "Sid Mashburn",
-     "summary": "Vendor: Matt Hranek Type: Sid Magazines Price: 20.00 The Winter 2026 issue of our pal Matt Hranek's excellent seasonal magazine. It's a publication that speaks to \u201cthe guy who lov\u2026",
-     "published": "2026-12-28T15:41:31+00:00",
-     "image": "https://cdn.shopify.com/s/files/1/0414/4532/6999/files/S82537_1.jpg?v=1796395545",
-     "kind": "product",
-     "id": "bb45cc2cc6a8a8a1",
-     "first_seen": "2026-12-31T17:40:59.702734+00:00",
-     "is_new": true
-    }
-   ]
+   "items": []
   },
   {
    "id": "dispatches",
@@ -309,8 +284,6 @@
   }
  ],
  "errors": [
-  "Guardian: RuntimeError \u2014 https://www.theguardian.com/world/rss \u2192 HTTP 403",
-  "Drake's: RuntimeError \u2014 /products.json \u2192 empty \u2014 this store may not be Shopify (check https://us.drakes.com/products.json in a browser)",
-  "Best Made: RuntimeError \u2014 /products.json \u2192 empty \u2014 this store may not be Shopify (check https://www.bestmadeco.com/products.json in a browser)"
+  "Guardian: RuntimeError \u2014 https://www.theguardian.com/world/rss \u2192 HTTP 403"
  ]
 }
