@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T03:50:23.783130+00:00",
+ "generated_at": "2027-01-01T17:55:20.564456+00:00",
  "sections": [
   {
    "id": "almanac",
@@ -10,16 +10,16 @@
    "more": 0,
    "items": [
     {
-     "title": "Mostly Cloudy",
-     "phrase": "Mostly Cloudy all day.",
-     "detail": "It reaches 34\u00b0 today and falls to 16\u00b0 overnight. The sun is up from 7:27 until 4:30.",
+     "title": "Partly Sunny",
+     "phrase": "Partly Sunny all day.",
+     "detail": "It reaches 33\u00b0 today and falls to 21\u00b0 overnight. The sun is up from 7:27 until 4:31.",
      "url": "https://forecast.weather.gov/MapClick.php?lat=43.08&lon=-73.78",
      "source": "Saratoga Springs",
-     "temp": 24,
-     "high": 34,
-     "low": 16,
+     "temp": 30,
+     "high": 33,
+     "low": 21,
      "sunrise": "7:27",
-     "sunset": "4:30",
+     "sunset": "4:31",
      "id": "bb806d72c86dcec1",
      "first_seen": "2026-08-19T17:11:19.569450+00:00",
      "is_new": false
@@ -64,52 +64,33 @@
    "more": 0,
    "items": [
     {
-     "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
-     "url": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
-     "source": "New York Times",
-     "summary": "The move provoked a defiant response from Canada, raising the prospect of another damaging tit-for-tat escalation.",
-     "published": "2027-01-01T02:39:53+00:00",
-     "image": "https://static01.nyt.com/images/2025/01/29/multimedia/31DC-HFO-CANADA-TARIFFS-1/31DC-HFO-CANADA-TARIFFS-1-mediumSquareAt3X.jpg",
-     "kind": "article",
-     "id": "e93a91870ddd10f8",
-     "first_seen": "2026-12-31T23:06:09.741211+00:00",
-     "is_new": true,
-     "corroboration": 3,
-     "also_in": [
-      "BBC",
-      "NPR"
-     ],
-     "boosted": true,
-     "score": 6
-    },
-    {
-     "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
      "source": "BBC",
-     "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
-     "published": "2026-12-31T20:15:31+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+     "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+     "published": "2027-01-01T04:10:27+00:00",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
      "kind": "article",
-     "id": "201de138a446744d",
-     "first_seen": "2026-12-30T21:14:35.029367+00:00",
+     "id": "f98e7f950aeffa0b",
+     "first_seen": "2027-01-01T03:50:23.783130+00:00",
      "is_new": true,
      "corroboration": 2,
      "also_in": [
-      "NPR"
+      "New York Times"
      ],
      "boosted": true,
      "score": 5
     },
     {
-     "title": "As Trump Weighs Escalation Against Iran, Some Republicans Warn Him Not to",
-     "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-republicans-iran-war-divisions.html",
-     "source": "New York Times",
-     "summary": "The war has divided the party and was seen as a major liability in the midterm elections. Tensions are rising anew amid uncertainty about the president\u2019s next move.",
-     "published": "2027-01-01T02:10:06+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31pol-gop-iran-qkvg/31pol-gop-iran-qkvg-mediumSquareAt3X.jpg",
+     "title": "U.S. intelligence chiefs warn of Cuba's growing drone capabilities",
+     "url": "https://www.axios.com/2027/01/01/us-intelligence-chiefs-warn-cubas-drone-capabilities",
+     "source": "Axios",
+     "summary": "Cuba has been developing its military drone capabilities and strengthening security ties with U.S. adversaries in preparation for potential American military action, according to \u2026",
+     "published": "2027-01-01T16:33:54+00:00",
+     "image": "https://images.axios.com/VUd_NkfZVhD1kYTisTYh6gC7BEQ=/0x0:8256x4644/1366x768/2027/01/01/1798817041491.jpeg",
      "kind": "article",
-     "id": "fd0e580a44abdbdd",
-     "first_seen": "2027-01-01T03:50:23.783130+00:00",
+     "id": "4c79dc53a9b0ab50",
+     "first_seen": "2027-01-01T17:55:20.564456+00:00",
      "is_new": true,
      "corroboration": 1,
      "also_in": [],
@@ -117,15 +98,31 @@
      "score": 4
     },
     {
-     "title": "Chief Justice Warns of \u2018Inappropriate Political Influence\u2019 Over Supreme Court",
-     "url": "https://www.nytimes.com/2026/12/31/us/politics/chief-justice-roberts-supreme-court.html",
+     "title": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
+     "url": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
      "source": "New York Times",
-     "summary": "In his annual year-end report, Chief Justice Roberts drew on history to insist that the judiciary deserves respect from the other branches.",
-     "published": "2026-12-31T23:09:09+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31dc-scotus-mktv/31dc-scotus-mktv-mediumSquareAt3X.jpg",
+     "summary": "Indian rescuers have found five survivors and more than 40 bodies so far. Some residents of the area said the local government had ignored pleas to build barriers on a nearby ridg\u2026",
+     "published": "2027-01-01T16:06:53+00:00",
+     "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-india-avalanche-4-kbfm/01int-india-avalanche-4-kbfm-mediumSquareAt3X.jpg",
      "kind": "article",
-     "id": "01b87e92cb124c98",
-     "first_seen": "2027-01-01T03:50:23.783130+00:00",
+     "id": "4e2f5247ce6ba349",
+     "first_seen": "2027-01-01T17:55:20.564456+00:00",
+     "is_new": true,
+     "corroboration": 1,
+     "also_in": [],
+     "boosted": true,
+     "score": 4
+    },
+    {
+     "title": "Attacks Bring War Home to Saudi Arabia\u2019s Capital, Stirring Fear and Resolve",
+     "url": "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html",
+     "source": "New York Times",
+     "summary": "Missile and drone attacks by the Houthi militia of Yemen have killed and wounded dozens of people in Riyadh, and left scars on towers. Life, by necessity, goes on.",
+     "published": "2027-01-01T10:08:46+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/20/multimedia/00int-riyadh-dispatch01-photo-pwmg/00int-riyadh-dispatch01-photo-pwmg-mediumSquareAt3X.jpg",
+     "kind": "article",
+     "id": "304d7c45268d06c1",
+     "first_seen": "2027-01-01T17:55:20.564456+00:00",
      "is_new": true,
      "corroboration": 1,
      "also_in": [],
@@ -143,27 +140,39 @@
    "more": 0,
    "items": [
     {
-     "title": "Nanobots On The Brain",
-     "url": "https://hackaday.com/2026/12/31/nanobots-on-the-brain/",
-     "source": "Hackaday",
-     "summary": "Normally our brains do not want bits of the outside world wandering into them. For this reason brains are wrapped in a sturdy shell of bone, thickness dependent on the \u2026read more",
-     "published": "2027-01-01T03:00:27+00:00",
-     "image": "https://hackaday.com/wp-content/uploads/2026/12/Gao_Wei-SEM-of-BrainBots-WEB.88ed8b8f.width-450.jpg",
+     "title": "BlueTube: ESP32-C3 Bluetooth Tubelight Switch",
+     "url": "https://www.hackster.io/ombhatt066/bluetube-esp32-c3-bluetooth-tubelight-switch-34d0d5",
+     "source": "Hackster",
+     "summary": "Turn your ordinary tubelight into a phone-controlled light with an ESP32-C3, a relay and a BLE app. No Wi-Fi needed.",
+     "published": "2027-01-01T12:09:43+00:00",
+     "image": "https://hackster.imgix.net/uploads/attachments/2047422/_zfHzygxvCt.blob",
      "kind": "article",
-     "id": "bc4621760e10e8a9",
-     "first_seen": "2027-01-01T03:50:23.783130+00:00",
+     "id": "e3f673c77f72d27b",
+     "first_seen": "2027-01-01T17:55:20.564456+00:00",
      "is_new": true
     },
     {
-     "title": "RoboticsHub: A Self-Hosted Telemetry Hub for Your Robots",
-     "url": "https://www.hackster.io/techwithmatthewbusiness/roboticshub-a-self-hosted-telemetry-hub-for-your-robots-06126e",
-     "source": "Hackster",
-     "summary": "Bring all your robots together with a central dashboard for real-time telemetry and monitoring.",
-     "published": "2026-12-31T17:36:47+00:00",
-     "image": "https://hackster.imgix.net/uploads/attachments/2047166/_jRhCdmmq8P.blob",
+     "title": "Nanopositioner Precisely Slides to the Right, Slides to the Left",
+     "url": "https://hackaday.com/2027/01/01/nanopositioner-precisely-slides-to-the-right-slides-to-the-left/",
+     "source": "Hackaday",
+     "summary": "[Edwin En-Te Hwu] and collaborators noticed the growing applications that require devices with nanoscale resolution and long working distances, so they made a 3D printable, open s\u2026",
+     "published": "2027-01-01T12:00:55+00:00",
+     "image": "https://hackaday.com/wp-content/uploads/2026/12/xyz_nanopositioner.jpg",
      "kind": "article",
-     "id": "30b8aa59406c38aa",
-     "first_seen": "2027-01-01T03:50:23.783130+00:00",
+     "id": "23a64bedbdb74482",
+     "first_seen": "2027-01-01T17:55:20.564456+00:00",
+     "is_new": true
+    },
+    {
+     "title": "InkyCal V3 review",
+     "url": "https://magazine.raspberrypi.com/articles/inkycal-v3-review",
+     "source": "MagPi",
+     "summary": "Raspberry Pi Zero W\u2013powered e-paper information screen",
+     "published": "2027-01-01T00:00:00+00:00",
+     "image": "https://www.raspberrypi.com/app/uploads/2026/12/inkycal-hero.jpg",
+     "kind": "article",
+     "id": "591fabcf700aa97f",
+     "first_seen": "2027-01-01T17:55:20.564456+00:00",
      "is_new": true
     },
     {
@@ -175,18 +184,6 @@
      "image": "https://hackster.imgix.net/uploads/attachments/2046465/_7ri1av0jcd.blob",
      "kind": "article",
      "id": "45aeda965baf013c",
-     "first_seen": "2026-12-30T21:14:35.029367+00:00",
-     "is_new": true
-    },
-    {
-     "title": "Threepio",
-     "url": "https://magazine.raspberrypi.com/articles/threepio",
-     "source": "MagPi",
-     "summary": "May the Force be with this amazing recreation of C-3PO\u2019s head",
-     "published": "2026-12-30T00:00:00+00:00",
-     "image": "https://www.raspberrypi.com/app/uploads/2026/12/threepio-main.jpg",
-     "kind": "article",
-     "id": "aac5466a1b2fb306",
      "first_seen": "2026-12-30T21:14:35.029367+00:00",
      "is_new": true
     },
@@ -291,6 +288,9 @@
   }
  ],
  "errors": [
-  "Guardian: RuntimeError \u2014 https://www.theguardian.com/world/rss \u2192 HTTP 403"
+  "Guardian: RuntimeError \u2014 https://www.theguardian.com/world/rss \u2192 HTTP 403",
+  "Drake's: RuntimeError \u2014 /products.json \u2192 empty \u2014 this store may not be Shopify (check https://us.drakes.com/products.json in a browser)",
+  "Best Made: RuntimeError \u2014 /products.json \u2192 empty \u2014 this store may not be Shopify (check https://www.bestmadeco.com/products.json in a browser)",
+  "Permanent Style: RuntimeError \u2014 https://www.permanentstyle.com/feed \u2192 HTTP 415"
  ]
 }
