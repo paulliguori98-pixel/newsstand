@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T23:06:09.741211+00:00",
+ "generated_at": "2027-01-01T03:50:23.783130+00:00",
  "sections": [
   {
    "id": "almanac",
@@ -15,7 +15,7 @@
      "detail": "It reaches 34\u00b0 today and falls to 16\u00b0 overnight. The sun is up from 7:27 until 4:30.",
      "url": "https://forecast.weather.gov/MapClick.php?lat=43.08&lon=-73.78",
      "source": "Saratoga Springs",
-     "temp": 29,
+     "temp": 24,
      "high": 34,
      "low": 16,
      "sunrise": "7:27",
@@ -35,17 +35,23 @@
    "more": 0,
    "items": [
     {
-     "title": "Plan the rotation.",
-     "summary": "Brassicas off last year's brassica bed, alliums off the garlic, cucurbits somewhere new. Nothing to do outside, which is the point.",
-     "kicker": "Zone 5b \u00b7 16\u201331 December",
+     "title": "Order seed.",
+     "summary": "Catalogues are in and the good varieties sell out first. Order alliums ahead of everything else \u2014 they're sown before winter ends.",
+     "kicker": "Zone 5b \u00b7 1\u201315 January",
      "plantings": [],
-     "reading": [],
-     "url": "",
+     "reading": [
+      {
+       "source": "Margaret Roach",
+       "title": "The January garden chores",
+       "url": "https://awaytogarden.com/the-january-garden-chores/"
+      }
+     ],
+     "url": "https://awaytogarden.com/the-january-garden-chores/",
      "source": "Zone 5b",
      "kind": "garden",
-     "id": "d802dc06744fbda3",
-     "first_seen": "2026-12-16T04:38:24.101032+00:00",
-     "is_new": false
+     "id": "d7e702c73bfe1be6",
+     "first_seen": "2027-01-01T03:50:23.783130+00:00",
+     "is_new": true
     }
    ]
   },
@@ -57,6 +63,25 @@
    "row_detail": false,
    "more": 0,
    "items": [
+    {
+     "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
+     "url": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
+     "source": "New York Times",
+     "summary": "The move provoked a defiant response from Canada, raising the prospect of another damaging tit-for-tat escalation.",
+     "published": "2027-01-01T02:39:53+00:00",
+     "image": "https://static01.nyt.com/images/2025/01/29/multimedia/31DC-HFO-CANADA-TARIFFS-1/31DC-HFO-CANADA-TARIFFS-1-mediumSquareAt3X.jpg",
+     "kind": "article",
+     "id": "e93a91870ddd10f8",
+     "first_seen": "2026-12-31T23:06:09.741211+00:00",
+     "is_new": true,
+     "corroboration": 3,
+     "also_in": [
+      "BBC",
+      "NPR"
+     ],
+     "boosted": true,
+     "score": 6
+    },
     {
      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
@@ -76,33 +101,15 @@
      "score": 5
     },
     {
-     "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-     "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
-     "published": "2026-12-31T12:33:17+00:00",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b11e/live/8c8a9b50-053b-11f2-b462-6bbda1ac84cb.jpg",
-     "kind": "article",
-     "id": "fea2c35370b9a461",
-     "first_seen": "2026-12-31T17:40:59.702734+00:00",
-     "is_new": true,
-     "corroboration": 2,
-     "also_in": [
-      "New York Times"
-     ],
-     "boosted": true,
-     "score": 5
-    },
-    {
-     "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
-     "url": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
+     "title": "As Trump Weighs Escalation Against Iran, Some Republicans Warn Him Not to",
+     "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-republicans-iran-war-divisions.html",
      "source": "New York Times",
-     "summary": "The move would fulfill a threat the president issued in August, and come as Democrats prepare to try to undo his duties.",
-     "published": "2026-12-31T22:58:52+00:00",
-     "image": "https://static01.nyt.com/images/2026/12/31/multimedia/00dc-hfo-canada-tariffs-qjvh/00dc-hfo-canada-tariffs-qjvh-mediumSquareAt3X.jpg",
+     "summary": "The war has divided the party and was seen as a major liability in the midterm elections. Tensions are rising anew amid uncertainty about the president\u2019s next move.",
+     "published": "2027-01-01T02:10:06+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31pol-gop-iran-qkvg/31pol-gop-iran-qkvg-mediumSquareAt3X.jpg",
      "kind": "article",
-     "id": "e93a91870ddd10f8",
-     "first_seen": "2026-12-31T23:06:09.741211+00:00",
+     "id": "fd0e580a44abdbdd",
+     "first_seen": "2027-01-01T03:50:23.783130+00:00",
      "is_new": true,
      "corroboration": 1,
      "also_in": [],
@@ -110,15 +117,15 @@
      "score": 4
     },
     {
-     "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
-     "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
-     "source": "NPR",
-     "summary": "What the latest tariffs on Canadian imports will mean for the American car industry.",
-     "published": "2026-12-31T22:50:49+00:00",
-     "image": null,
+     "title": "Chief Justice Warns of \u2018Inappropriate Political Influence\u2019 Over Supreme Court",
+     "url": "https://www.nytimes.com/2026/12/31/us/politics/chief-justice-roberts-supreme-court.html",
+     "source": "New York Times",
+     "summary": "In his annual year-end report, Chief Justice Roberts drew on history to insist that the judiciary deserves respect from the other branches.",
+     "published": "2026-12-31T23:09:09+00:00",
+     "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31dc-scotus-mktv/31dc-scotus-mktv-mediumSquareAt3X.jpg",
      "kind": "article",
-     "id": "bd5e60df52e33f9e",
-     "first_seen": "2026-12-31T23:06:09.741211+00:00",
+     "id": "01b87e92cb124c98",
+     "first_seen": "2027-01-01T03:50:23.783130+00:00",
      "is_new": true,
      "corroboration": 1,
      "also_in": [],
@@ -136,27 +143,27 @@
    "more": 0,
    "items": [
     {
-     "title": "Christmas Tree Evades Cat, Uses its Motors to Travel the World",
-     "url": "https://hackaday.com/2026/12/31/christmas-tree-evades-cat-uses-its-motors-to-travel-the-world/",
+     "title": "Nanobots On The Brain",
+     "url": "https://hackaday.com/2026/12/31/nanobots-on-the-brain/",
      "source": "Hackaday",
-     "summary": "With a cat that wreaks havoc on Christmas trees by climbing everywhere, [yesotech] set out to protect the tree by making it into a mobile robot. Complete with simultaneous locatio\u2026",
-     "published": "2026-12-31T18:00:07+00:00",
-     "image": "https://hackaday.com/wp-content/uploads/2026/12/christmas_tree_robot_cat.jpg",
+     "summary": "Normally our brains do not want bits of the outside world wandering into them. For this reason brains are wrapped in a sturdy shell of bone, thickness dependent on the \u2026read more",
+     "published": "2027-01-01T03:00:27+00:00",
+     "image": "https://hackaday.com/wp-content/uploads/2026/12/Gao_Wei-SEM-of-BrainBots-WEB.88ed8b8f.width-450.jpg",
      "kind": "article",
-     "id": "a3150fa74a990944",
-     "first_seen": "2026-12-31T23:06:09.741211+00:00",
+     "id": "bc4621760e10e8a9",
+     "first_seen": "2027-01-01T03:50:23.783130+00:00",
      "is_new": true
     },
     {
-     "title": "Make a simple wireless power supply with 4 parts",
-     "url": "https://www.hackster.io/electroniclovers/make-a-simple-wireless-power-supply-with-4-parts-97a4f2",
+     "title": "RoboticsHub: A Self-Hosted Telemetry Hub for Your Robots",
+     "url": "https://www.hackster.io/techwithmatthewbusiness/roboticshub-a-self-hosted-telemetry-hub-for-your-robots-06126e",
      "source": "Hackster",
-     "summary": "Build a Simple Wireless Power Supply with Just 4 Parts",
-     "published": "2026-12-31T06:30:12+00:00",
-     "image": "https://hackster.imgix.net/uploads/attachments/2046941/_5D0SdL974L.blob",
+     "summary": "Bring all your robots together with a central dashboard for real-time telemetry and monitoring.",
+     "published": "2026-12-31T17:36:47+00:00",
+     "image": "https://hackster.imgix.net/uploads/attachments/2047166/_jRhCdmmq8P.blob",
      "kind": "article",
-     "id": "7679abc91033327f",
-     "first_seen": "2026-12-31T23:06:09.741211+00:00",
+     "id": "30b8aa59406c38aa",
+     "first_seen": "2027-01-01T03:50:23.783130+00:00",
      "is_new": true
     },
     {
